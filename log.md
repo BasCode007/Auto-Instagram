@@ -288,3 +288,4 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 28 Nov 20:50 UTC: quiet round, 5 previews await owner.
 - 28 Nov 21:51 UTC: quiet round, 5 previews await owner.
 - 28 Nov 22:50 UTC: quiet round, 5 previews await owner.
+- 28 Nov 23:50 UTC: quiet round, 5 previews await owner. Daily YouTube snapshot due next round (after 00:00).
