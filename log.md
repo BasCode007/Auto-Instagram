@@ -290,3 +290,4 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 28 Nov 22:50 UTC: quiet round, 5 previews await owner.
 - 28 Nov 23:50 UTC: quiet round, 5 previews await owner. Daily YouTube snapshot due next round (after 00:00).
 - 29 Nov 00:10 UTC: owner approved 5 previews. Published physics-tested, banks car flip, Loserfruit cop tackle, CaseOh grandma, Vinesauce kayak. IG 00:45/01:45/02:45/03:45/04:45, TT 01:00/02:30/04:00/05:30/07:00, YT private until 30 Nov 13:50/16:50/19:50/22:50 and 1 Dec 13:50 (all 5 YT uploads completed).
+- 29 Nov 00:51 UTC: daily YouTube snapshot (5 credits). 10 Shorts since 26 Nov 19:50 at 0-1 views; older ones fine. Physics Short live on IG (DgTkpHVAzMw).

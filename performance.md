@@ -150,3 +150,8 @@ Instagram page total 12,683 views, 2 followers. No new post has gone out since t
 - Six Shorts public since 26 Nov 19:50 all show 0 views (shovel 29 h, TV channels 26 h, scooter 11 h, Hamilton 1, Red Hulk 0, bridge 0).
 - Older counts frozen or slightly down: aliens 836 (same as 24 h ago), Kai crash 187 (was 189), car 1,249, apples 1,472.
 - Either vidIQ's view data is stale, or YouTube has stopped distributing new uploads (possible causes: reused-content / copyright claims on streamer footage, or a limit after the 25-26 Nov bulk uploads). Owner should check YouTube Studio > Content for Copyright/Restrictions notices.
+
+## 29 Nov 00:52 UTC YouTube snapshot (vidiq_user_videos, 5 credits)
+- Older Shorts still fine: Infinite Apples 1,472; Cows 1,340; Golf cart 1,299; $47K car 1,249; Lacy downtime 1,153; NPC 10 1,134; Bank app 1,052; Aliens 835; Kai crash 187; CaseOh wheelie 62 (was 0 on 28 Nov, so stats can lag); Peanut save-the-car 58.
+- 0-1 views on every Short public since 26 Nov 19:50: Bruce shovel, TV channels, Scooter, Hamilton (1), Red Hulk, Bridge, Drive-thru, Best Clips #1, Tminnzy plane, NPC chase. 10 in a row, some public 2+ days. Not just lag: YouTube looks to be holding back distribution (reused content/limited reach or the 25-26 Nov upload burst). Owner asked to check Studio > Content > Restrictions.
+- Long-form Funniest Moments #1: 1 view.
