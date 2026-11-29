@@ -169,30 +169,30 @@
    "tminnzy-stole-their-car",
    "PUj2rqOPpWs"
   ],
-  {
-   "slot": "2026-11-30T13:50:00Z",
-   "clip": "story-physics-tested",
-   "video_id": "XsazNC5T1Wg"
-  },
-  {
-   "slot": "2026-11-30T16:50:00Z",
-   "clip": "banks-car-flip-glitch",
-   "video_id": "zODCR-MQmhc"
-  },
-  {
-   "slot": "2026-11-30T19:50:00Z",
-   "clip": "loserfruit-cop-tackle",
-   "video_id": "pE7ZQLQ_xQs"
-  },
-  {
-   "slot": "2026-11-30T22:50:00Z",
-   "clip": "caseoh-grandma-talks-back",
-   "video_id": "C7CVht5jjSQ"
-  },
-  {
-   "slot": "2026-12-01T13:50:00Z",
-   "clip": "vinesauce-land-kayak",
-   "video_id": "7XpJOJazCCg"
-  }
+  [
+   "2026-11-30T13:50Z",
+   "story-physics-tested",
+   "XsazNC5T1Wg"
+  ],
+  [
+   "2026-11-30T16:50Z",
+   "banks-car-flip-glitch",
+   "zODCR-MQmhc"
+  ],
+  [
+   "2026-11-30T19:50Z",
+   "loserfruit-cop-tackle",
+   "pE7ZQLQ_xQs"
+  ],
+  [
+   "2026-11-30T22:50Z",
+   "caseoh-grandma-talks-back",
+   "C7CVht5jjSQ"
+  ],
+  [
+   "2026-12-01T13:50Z",
+   "vinesauce-land-kayak",
+   "7XpJOJazCCg"
+  ]
  ]
 }
