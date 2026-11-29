@@ -303,3 +303,4 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 29 Nov 10:50 UTC: cop-car glitch live on IG + TT.
 - 29 Nov ~12:00 UTC: scraped category/CaseOh/Lacy/JasonTheWeen/StableRonaldo. Built preview jason-helicopter-fight (27 s, story-mission rooftop fight vs helicopters, SPOILER label; game subtitle shows one uncensored swear ~1 s). Skipped Joe Bartolozzi "rough" (sexual talk), Lacy "break up" (off-game talk), ohnePixel GPU prices (off-game), CaseOh clips (short/low views/sexual flags).
 - 29 Nov 12:51 UTC: daily trends (5 credits): glitch Shorts #1 (6.5M on 11 s "Glitch Lucia"). Balance 1,540.
+- 29 Nov ~14:05 UTC: 7-day category scrape. Chose frametamer666 "kolliziya" (truck tied to a box flips over canal, flies across yard into a pool) for a narrated glitch Short (voiceover job job_9c43a323..., 28 credits). Skipped Tminnzy slide-cancel (just driving).
