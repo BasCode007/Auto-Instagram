@@ -299,3 +299,4 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 29 Nov ~07:05 UTC: scraped category/Speed/Kai/Peanut. Built preview banks-cop-car-glitch (14 s, police cars render as white blobs; cut weapon-wheel menu). Skipped Banks "curved by Lucia" (partly undressed NPC), Aleks plane (too close to Tminnzy plane), ohnePixel "set influencer on fire" (burning NPC), Speed clips (sexual-themes flags / low views).
 - 29 Nov 07:50 UTC: kayak TT live. All 5 IG+TT done. Cop-car glitch preview awaiting owner.
 - 29 Nov 08:51 UTC: quiet round; cop-car glitch preview + YouTube pause question await owner.
+- 29 Nov ~09:50 UTC: owner approved cop-car glitch. Published: IG 10:15, TT 10:30, YT private until 1 Dec 16:50 (197kSpvya7Y). YouTube pause question still open, kept normal grid.
