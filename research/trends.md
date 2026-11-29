@@ -80,3 +80,10 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
 - Memes/skits ("GTA 6 vs Girlfriend", "so... basically GTA 6") strong on big channels.
 - Action: physics-test Short (story-physics-tested) fits the #1 format; keep "test"/"experiment" titles. Car-flip glitch preview also fits "glitch".
 - Balance 1,555 credits (renews 18 Dec). Today: trends 5 + voiceover 28 = 33.
+
+## 29 Nov 12:51 UTC (vidiq_trending_videos, Shorts, "GTA 6", since 27 Nov, recentVph)
+- GLITCHES now #1: "Glitch Lucia GTA 6" (Anto2PR, 1.2K subs) 6.47M in ~38 h, 11 s, 181K vph; same channel's follow-ups 343K / 257K / 51K. Short (10-15 s) glitch clips with a plain title are exploding.
+- "Suspension Test: GTA 6 VS GTA 5" now 5.7M (test/experiment format still strong).
+- Memes on big channels (GelNox 230K, 7 s). "GTA 6 Punishes You" morality-system explainer 25K.
+- Action: prioritise short glitch clips (10-15 s) and plain "Glitch ... GTA 6" titles; our car-flip and cop-car glitch posts fit. Keep test/experiment format.
+- Balance 1,540 (renews 18 Dec). Today: snapshot 5 + trends 5 = 10.

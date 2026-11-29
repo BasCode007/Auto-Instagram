@@ -302,3 +302,4 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 29 Nov ~09:50 UTC: owner approved cop-car glitch. Published: IG 10:15, TT 10:30, YT private until 1 Dec 16:50 (197kSpvya7Y). YouTube pause question still open, kept normal grid.
 - 29 Nov 10:50 UTC: cop-car glitch live on IG + TT.
 - 29 Nov ~12:00 UTC: scraped category/CaseOh/Lacy/JasonTheWeen/StableRonaldo. Built preview jason-helicopter-fight (27 s, story-mission rooftop fight vs helicopters, SPOILER label; game subtitle shows one uncensored swear ~1 s). Skipped Joe Bartolozzi "rough" (sexual talk), Lacy "break up" (off-game talk), ohnePixel GPU prices (off-game), CaseOh clips (short/low views/sexual flags).
+- 29 Nov 12:51 UTC: daily trends (5 credits): glitch Shorts #1 (6.5M on 11 s "Glitch Lucia"). Balance 1,540.
