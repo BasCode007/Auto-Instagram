@@ -307,3 +307,4 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 29 Nov ~14:20 UTC: built preview story-truck-tow-glitch (15 s narrated glitch, voice only). Disk: deleted scanned audio_*.mp4 caches and posted *_yt.mp4 masters (~1.9 GB). Note: apad+loudnorm in the VO mix gives a bogus ENOSPC; mix without apad.
 - 29 Nov 14:51 UTC: quiet round; 2 previews await owner (truck glitch, Jason helicopter).
 - 29 Nov 15:51 UTC: quiet round; 2 previews await owner.
+- 29 Nov 16:51 UTC: quiet round; 2 previews await owner.
