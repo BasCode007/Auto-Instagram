@@ -87,3 +87,10 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
 - Memes on big channels (GelNox 230K, 7 s). "GTA 6 Punishes You" morality-system explainer 25K.
 - Action: prioritise short glitch clips (10-15 s) and plain "Glitch ... GTA 6" titles; our car-flip and cop-car glitch posts fit. Keep test/experiment format.
 - Balance 1,540 (renews 18 Dec). Today: snapshot 5 + trends 5 = 10.
+
+## 30 Nov 12:53 UTC (vidiq_trending_videos, Shorts, "GTA 6", since 28 Nov, recentVph)
+- "GTA 6 Graphics CONTROVERSY" (1.47M-sub channel) 592K in ~11 h, 24 s, 71K vph: graphics debate is today's hot topic.
+- "Did you know gta 6" on a 436-sub channel: 365K, 28 s, 20K vph. "Did you know" facts work even for tiny channels (our fact format).
+- Glitch Lucia follow-up now 668K; glitches still strong. Memes/parodies (Indian version, Roblox, Arthur Morgan hat) steady.
+- Action: next narrated pieces = "Did you know..." facts (verified on-screen) and glitches. Avoid speculation on graphics controversy (needs verified claims).
+- Balance 1,502 (renews 18 Dec). Today: snapshot 5 + trends 5 = 10.
