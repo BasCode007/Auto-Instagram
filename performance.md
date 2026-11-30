@@ -155,3 +155,7 @@ Instagram page total 12,683 views, 2 followers. No new post has gone out since t
 - Older Shorts still fine: Infinite Apples 1,472; Cows 1,340; Golf cart 1,299; $47K car 1,249; Lacy downtime 1,153; NPC 10 1,134; Bank app 1,052; Aliens 835; Kai crash 187; CaseOh wheelie 62 (was 0 on 28 Nov, so stats can lag); Peanut save-the-car 58.
 - 0-1 views on every Short public since 26 Nov 19:50: Bruce shovel, TV channels, Scooter, Hamilton (1), Red Hulk, Bridge, Drive-thru, Best Clips #1, Tminnzy plane, NPC chase. 10 in a row, some public 2+ days. Not just lag: YouTube looks to be holding back distribution (reused content/limited reach or the 25-26 Nov upload burst). Owner asked to check Studio > Content > Restrictions.
 - Long-form Funniest Moments #1: 1 view.
+
+## 30 Nov 00:51 UTC YouTube snapshot (vidiq_user_videos, 5 credits)
+- Every Short public since 26 Nov 19:50 is still at 0-4 views: now 14 in a row (newest: Tminnzy car 0, Hasan parachute 0, Kai vs Speed 0, NPC fight 2, NPC chase 4). Older Shorts unchanged (Apples 1,474; Cows ~1,340; $47K car 1,249; NPC 10 1,134; Aliens 833).
+- Pattern holds for 3+ days: YouTube is not distributing new Shorts from this channel. Likely reused-content / limited-reach flag after the 25-26 Nov upload burst. Owner still to check Studio > Content > Restrictions.
