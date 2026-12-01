@@ -415,3 +415,6 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 
 ## 1 Dec 19:50 round
 - Scrape: only 2 low-view caseoh clips new. Nothing built. Truck glitch YT went public 19:50. 5 previews waiting on owner.
+
+## 1 Dec 20:50 round
+- Scrape: only a Russian clip (bratishkinoff) and an off-game Lacy clip new. Nothing built. 5 previews waiting on owner.
