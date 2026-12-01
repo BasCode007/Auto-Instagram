@@ -352,3 +352,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 
 ## 1 Dec 05:18 UTC — owner rule change
 - Spoilers of any size, storyline posts and "did you know" videos (story/lore included) now allowed. SPOILER label kept on story captions. Playbook + hourly task updated.
+
+## 1 Dec 05:51 round
+- Truck glitch IG live: https://www.instagram.com/reel/DgZQkF6MPSt/ (TT 06:00, YT 19:50).
+- Scraped 24h Twitch clips (12 channels + category). Built 2 reaction previews: lacy-lucia-crane-escape (story spoiler, first under 1 Dec rule; subtitle band blurred), ironmouse-ghost-encounter (brightened, in-game swear subtitle blurred, 3 swears muted). Sent for approval.
+- Other leads: Speed "finale last mission" (just boat ride, skipped), Speed cheat-code fail (weak), ohnePixel zap (off-game).
+- Counts today: narrated 1, reactions 3, facts 0.
