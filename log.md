@@ -372,3 +372,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 1 Dec 08:50 round
 - Scraped xqc, ohnepixel, stableronaldo, loserfruit, ludwig, jynxzi + category. Only new GTA story clip: stableronaldo "Ron got the worst ending" (bad ending: Jason+Lucia killed on the bridge). Skipped: bloody close-ups (gore rule). Idea logged for a narrated "GTA 6 endings" Short using the wide bridge shots only.
 - Still waiting on owner: lacy-lucia-crane-escape, ironmouse-ghost-encounter.
+
+## 1 Dec 09:51 round
+- New preview: speed-robber-fights-back (24.6 s, weapon wheel cut). Sent for approval.
+- Checked lacy "gta end" clip: mostly stream dashboard + ending car ride, weak; skipped.
+- Waiting on owner: lacy-lucia-crane-escape, ironmouse-ghost-encounter, speed-robber-fights-back.
