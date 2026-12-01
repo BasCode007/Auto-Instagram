@@ -368,3 +368,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Jason TT live: https://www.tiktok.com/@vicecityreplayzvi/video/7714234594152811797
 - Rescraped 6 channels + category: only low-view new clips (<700 views, mostly non-GTA or vague). Nothing built.
 - Still waiting on owner: lacy-lucia-crane-escape, ironmouse-ghost-encounter.
+
+## 1 Dec 08:50 round
+- Scraped xqc, ohnepixel, stableronaldo, loserfruit, ludwig, jynxzi + category. Only new GTA story clip: stableronaldo "Ron got the worst ending" (bad ending: Jason+Lucia killed on the bridge). Skipped: bloody close-ups (gore rule). Idea logged for a narrated "GTA 6 endings" Short using the wide bridge shots only.
+- Still waiting on owner: lacy-lucia-crane-escape, ironmouse-ghost-encounter.
