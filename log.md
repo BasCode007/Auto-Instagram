@@ -394,3 +394,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Built narrated story Short story-gta6-bridge-ending (17.4 s): voiceover 28 credits (today total 38). Wide shots only, bloody close-ups excluded, facecam/chat cropped. Sent for approval.
 - Waiting on owner: lacy-lucia-crane-escape, ironmouse-ghost-encounter, speed-robber-fights-back, story-gta6-bridge-ending.
 - Counts today: narrated 2 (1 posted), reactions 5 (2 posted... truck=narrated; Jason posted), facts 0.
+
+## 1 Dec 14:50 round
+- Scrape: only non-English (BauPenner, NoiaDoCentro) and low-view Lacy clips new. Nothing built. BauPenner jump-fail clips noted as possible narrated glitch source.
+- 4 previews waiting on owner.
