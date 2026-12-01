@@ -405,3 +405,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 1 Dec 16:51 round
 - New preview: ohnepixel-wrecked-supercar (21 s, 10.2K-view clip). Sent.
 - 5 previews waiting on owner: lacy-lucia-crane-escape, ironmouse-ghost-encounter, speed-robber-fights-back, story-gta6-bridge-ending, ohnepixel-wrecked-supercar.
+
+## 1 Dec 17:50 round
+- Checked cohhcarnage "Florida Man" clip (1.1K): bloody hunter close-ups, swear subtitles, long map menu. Skipped. Nothing else new.
+- 5 previews waiting on owner.
