@@ -94,3 +94,12 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
 - Glitch Lucia follow-up now 668K; glitches still strong. Memes/parodies (Indian version, Roblox, Arthur Morgan hat) steady.
 - Action: next narrated pieces = "Did you know..." facts (verified on-screen) and glitches. Avoid speculation on graphics controversy (needs verified claims).
 - Balance 1,502 (renews 18 Dec). Today: snapshot 5 + trends 5 = 10.
+
+## 1 Dec 12:52 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 28 Nov)
+- "Glitch Lucia GTA 6" keeps dominating: 1.13M (4.5K-sub channel, 11-14 s), plus copies at 198K / 165K / 18K. Short glitch loops still #1.
+- "Did you know gta 6": 800K on an 852-sub channel (28 s). Fact format keeps winning for tiny channels.
+- "GTA 6 Graphics CONTROVERSY" 2.5M (big creator, 24 s). Still avoid unless claims are verifiable.
+- "GTA 6 Best Outfits!" 205K on a 25-sub channel (58 s): outfit/customisation compilations work.
+- GTA 5 vs GTA 6 comparisons (physics, falling): 20-46K each, 11-15 s.
+- Action: next narrated batch = 1 "did you know" (story/lore allowed now) + 1 glitch Short; consider an outfits compilation from stream footage. Keep Shorts 11-25 s.
+- vidIQ balance: 1,492 credits (1,362 renewable + 130 add-on), renews 18 Dec.
