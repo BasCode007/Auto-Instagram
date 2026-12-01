@@ -159,3 +159,7 @@ Instagram page total 12,683 views, 2 followers. No new post has gone out since t
 ## 30 Nov 00:51 UTC YouTube snapshot (vidiq_user_videos, 5 credits)
 - Every Short public since 26 Nov 19:50 is still at 0-4 views: now 14 in a row (newest: Tminnzy car 0, Hasan parachute 0, Kai vs Speed 0, NPC fight 2, NPC chase 4). Older Shorts unchanged (Apples 1,474; Cows ~1,340; $47K car 1,249; NPC 10 1,134; Aliens 833).
 - Pattern holds for 3+ days: YouTube is not distributing new Shorts from this channel. Likely reused-content / limited-reach flag after the 25-26 Nov upload burst. Owner still to check Studio > Content > Restrictions.
+
+## 1 Dec 00:51 UTC YouTube snapshot (vidiq_user_videos, 5 credits)
+- Still zero reach: now 18 Shorts in a row since 26 Nov 19:50 at 0-4 views. Yesterday's 4 (physics 2, car flip 0, cop tackle 0, grandma 0) same as the rest. Includes our own narrated physics Short, so not just reaction/reused clips.
+- YouTube distribution is blocked for new uploads. Recommend pausing YouTube until owner checks Studio > Content > Restrictions / channel status.
