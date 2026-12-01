@@ -358,3 +358,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraped 24h Twitch clips (12 channels + category). Built 2 reaction previews: lacy-lucia-crane-escape (story spoiler, first under 1 Dec rule; subtitle band blurred), ironmouse-ghost-encounter (brightened, in-game swear subtitle blurred, 3 swears muted). Sent for approval.
 - Other leads: Speed "finale last mission" (just boat ride, skipped), Speed cheat-code fail (weak), ohnePixel zap (off-game).
 - Counts today: narrated 1, reactions 3, facts 0.
+
+## 1 Dec 06:51 round
+- Live: truck TT https://www.tiktok.com/@vicecityreplayzvi/video/7714211385982405908 ; Jason IG https://www.instagram.com/reel/DgZXbjZAdBt/ (TT 07:30).
+- Checked 3 new category clips: chloeyummyyy (in-game nudity, banned), lilypichu (map menu, dull), yourragegaming (photo mode/stream ending). None usable.
+- Waiting on owner for lacy-lucia-crane-escape + ironmouse-ghost-encounter.
