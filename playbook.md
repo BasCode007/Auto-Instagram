@@ -34,7 +34,7 @@ Customized from "Faceless GTA 6 Clipping Page: Full Setup Prompt". GTA 6 only. N
 Mostly reactions and funny stream moments (they win: 1.2k to 1.6k views per Peanut Reel), plus **about 1 fact video for every 3 reactions**.
 
 Fact video recipe (`clips/fact-*.json`):
-1. A real discovery seen on stream (a feature, app, price, rule, mechanic). Every fact must be readable on screen in the footage or in an official Rockstar source; list them in the spec's `facts`. No rumours, no story or mission spoilers.
+1. A real discovery seen on stream (a feature, app, price, rule, mechanic). Every fact must be readable on screen in the footage or in an official Rockstar source; list them in the spec's `facts`. No rumours. Story and mission facts are allowed since 1 Dec (see "Owner rule, 1 Dec").
 2. Background footage from the creator's Twitch stream/VOD, credited on screen and in the caption exactly like a clip. Not other pages' reposts, and no YouTube downloads.
 3. Script: hook "Did you know..." line, 4 to 6 short lines, payoff, "Follow for more GTA 6 secrets." About 30 to 40 s.
 4. Voice: vidIQ `vidiq_voiceover_generate` with `scriptLines` (Liam, TX3LPaxmHKxFdv7VOQHJ; ~28 credits per video). Line timings set the scene cuts.
@@ -87,7 +87,7 @@ TikTok keeps four kinds of content out of For You (the "FYF eligibility standard
 2. 7 to 30 seconds. Cut dead air. End on the payoff.
 3. Burned-in text, large, inside the safe area (many people watch muted).
 4. Add value: a tip, labels, commentary, captions of dialogue. Instagram demotes plain reposts.
-5. No story spoilers in the hook or cover during launch week. Label story clips "SPOILER" in the caption.
+5. Story spoilers allowed since 1 Dec (see "Owner rule, 1 Dec"). Start the caption with "SPOILER" on story clips.
 6. M-rated game: skip nudity frames entirely. Skip strip-club and sexual content.
 7. Export 1080x1920, H.264 + AAC, 30 fps, MP4 (`make_clip.py` does this).
 
@@ -201,6 +201,20 @@ These override the older safety lists (21 Nov SAFETY line, launch-week spoiler r
 **Still banned (platform strikes)**: real or in-game nudity / explicit sexual content, slurs, real-world harm or animal harm, gore close-ups, self-harm jokes, off-game content, unverified claims, static menus, repeats.
 
 **Unchanged**: swears stay muted; preview first; 10+ hashtags; narrated/fact video rules (voice only, no facecam, never name the streamer, no credit line).
+
+### Owner rule, 1 Dec: spoilers, storyline posts and "did you know" videos allowed
+
+The game has been out long enough for players to get through the story, so these replace the spoiler limits above (25 Nov "Story and mission moments", launch-week rule, "no story spoilers" in the fact recipe).
+
+**Now allowed**
+- **Spoilers of any size**: twists, character deaths, endings, final missions, post-credits content. The hook and cover may show or tease them.
+- **Storyline posts**: narrated story recaps, "what happened to X", mission breakdowns, character explainers, endings explained, story moments compilations. Narrated rules apply (voice only, no facecam, never name the streamer, no credit line).
+- **"Did you know" videos** about anything in the game, story and lore included, alongside features, mechanics, prices and easter eggs.
+
+**Kept**
+- Caption, TikTok text and YouTube description still start with "SPOILER ⚠️" on story clips (a courtesy for late players; it also draws comments).
+- Every story claim must be shown in real GTA 6 footage or an official Rockstar source; no theories presented as fact, no made-up endings.
+- Preview first, 10+ hashtags (add #GTA6Story / #GTA6Ending / #GTA6Spoilers as topic tags), swears muted, all other bans unchanged.
 
 ### Owner rule, 25 Nov: YouTube Shorts 3 hours apart
 YouTube Shorts go out at least 3 h apart on a 13:50 / 16:50 / 19:50 / 22:50 UTC grid (max 4 a day). Long-form keeps its own slot. Instagram (hourly) and TikTok (90 min) unchanged. Owner is verifying the channel to raise YouTube's daily upload limit.

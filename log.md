@@ -349,3 +349,6 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - story-truck-tow-glitch: IG 05:45, TT 06:00, YT 19:50 (6TuzIRW7y-Q, private until slot). Post f16fa200.
 - jason-helicopter-fight (SPOILER captions, @jasontheween credit): IG 06:45, TT 07:30, YT 22:50 (AnW7jcpAk9A). Post 2127a8c8.
 - Next YT slots: 2 Dec 13:50 / 16:50.
+
+## 1 Dec 05:18 UTC — owner rule change
+- Spoilers of any size, storyline posts and "did you know" videos (story/lore included) now allowed. SPOILER label kept on story captions. Playbook + hourly task updated.
