@@ -401,3 +401,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 
 ## 1 Dec 15:50 round
 - Scrape: only low-view/non-English new clips. Nothing built. 4 previews waiting on owner.
+
+## 1 Dec 16:51 round
+- New preview: ohnepixel-wrecked-supercar (21 s, 10.2K-view clip). Sent.
+- 5 previews waiting on owner: lacy-lucia-crane-escape, ironmouse-ghost-encounter, speed-robber-fights-back, story-gta6-bridge-ending, ohnepixel-wrecked-supercar.
