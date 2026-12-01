@@ -344,3 +344,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 1 Dec 02:50 UTC: quiet round; 2 previews + YouTube pause question await owner.
 - 1 Dec 03:50 UTC: quiet round; 2 previews + YouTube pause question await owner.
 - 1 Dec 04:50 UTC: quiet round; 2 previews + YouTube pause question await owner.
+
+## 1 Dec 05:15 UTC — owner "Yes post all"
+- story-truck-tow-glitch: IG 05:45, TT 06:00, YT 19:50 (6TuzIRW7y-Q, private until slot). Post f16fa200.
+- jason-helicopter-fight (SPOILER captions, @jasontheween credit): IG 06:45, TT 07:30, YT 22:50 (AnW7jcpAk9A). Post 2127a8c8.
+- Next YT slots: 2 Dec 13:50 / 16:50.
