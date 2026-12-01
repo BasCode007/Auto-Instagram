@@ -363,3 +363,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Live: truck TT https://www.tiktok.com/@vicecityreplayzvi/video/7714211385982405908 ; Jason IG https://www.instagram.com/reel/DgZXbjZAdBt/ (TT 07:30).
 - Checked 3 new category clips: chloeyummyyy (in-game nudity, banned), lilypichu (map menu, dull), yourragegaming (photo mode/stream ending). None usable.
 - Waiting on owner for lacy-lucia-crane-escape + ironmouse-ghost-encounter.
+
+## 1 Dec 07:50 round
+- Jason TT live: https://www.tiktok.com/@vicecityreplayzvi/video/7714234594152811797
+- Rescraped 6 channels + category: only low-view new clips (<700 views, mostly non-GTA or vague). Nothing built.
+- Still waiting on owner: lacy-lucia-crane-escape, ironmouse-ghost-encounter.
