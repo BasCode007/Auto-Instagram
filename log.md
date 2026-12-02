@@ -436,3 +436,6 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 2 Dec 01:50 round
 - New preview: speed-alligator-ambush (15.5 s; cut before he fights/kills the gator; 1 swear muted, stream captions show "shit" in text). Sent.
 - 6 previews waiting on owner.
+
+## 2 Dec 02:51 round
+- Scrape: only low-view (<60) clips, Peanut likely on another game. Nothing built. 6 previews waiting on owner.
