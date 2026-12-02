@@ -432,3 +432,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 2 Dec 00:50 round
 - Daily YT snapshot (5 credits): all recent Shorts 0-13 views; YouTube still suppressed. Logged in performance.md.
 - 5 previews waiting on owner.
+
+## 2 Dec 01:50 round
+- New preview: speed-alligator-ambush (15.5 s; cut before he fights/kills the gator; 1 swear muted, stream captions show "shit" in text). Sent.
+- 6 previews waiting on owner.
