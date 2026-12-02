@@ -461,3 +461,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 2 Dec 09:30 owner "Post all" (6 clips)
 - Scheduled IG 10:00-15:00 hourly, TT 10:15-17:45 every 90 min, YT 2 Dec 13:50/16:50/19:50/22:50 + 3 Dec 13:50/16:50.
 - lacy-lucia-crane-escape AMYfX-H1AdQ; ironmouse-ghost-encounter lh9U5i9Gy9Y; speed-robber-fights-back vHQHHYICU3A; story-gta6-bridge-ending hK6a3ozV4-4; ohnepixel-wrecked-supercar -meMVFIfCUY; speed-alligator-ambush Ey96UWevkLs.
+
+## 2 Dec 09:50 round
+- Scrape: ohnePixel clips mostly off-game; "gta 6 lil scratch on car" likely same wrecked-supercar moment (repeat). Nothing built.
+- Queue: 6 clips scheduled (IG 10:00-15:00, TT to 17:45, YT to 3 Dec 16:50).
