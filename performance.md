@@ -163,3 +163,16 @@ Instagram page total 12,683 views, 2 followers. No new post has gone out since t
 ## 1 Dec 00:51 UTC YouTube snapshot (vidiq_user_videos, 5 credits)
 - Still zero reach: now 18 Shorts in a row since 26 Nov 19:50 at 0-4 views. Yesterday's 4 (physics 2, car flip 0, cop tackle 0, grandma 0) same as the rest. Includes our own narrated physics Short, so not just reaction/reused clips.
 - YouTube distribution is blocked for new uploads. Recommend pausing YouTube until owner checks Studio > Content > Restrictions / channel status.
+
+## 2 Dec 00:51 UTC YouTube snapshot (vidiq_user_videos, 5 credits)
+| Short | Published | Views |
+|---|---|---|
+| SPOILER: Helicopters Attacked Him (AnW7jcpAk9A) | 1 Dec 22:50 | 0 |
+| Glitch GTA 6 Truck Physics (6TuzIRW7y-Q) | 1 Dec 19:50 | 1 |
+| Why Do The COP CARS Look Like This (197kSpvya7Y) | 1 Dec 16:50 | 6 |
+| You Can KAYAK on Land (7XpJOJazCCg) | 1 Dec 13:50 | 1 |
+| This Grandma TALKED BACK (C7CVht5jjSQ) | 30 Nov 22:50 | 13 |
+| This Cop TACKLED Her (pE7ZQLQ_xQs) | 30 Nov 19:50 | 2 |
+| This Car Just FLIPPED Over (zODCR-MQmhc) | 30 Nov 16:50 | 0 |
+| GTA 6 Physics, TESTED (XsazNC5T1Wg) | 30 Nov 13:50 | 2 |
+- YouTube distribution still near zero for every Short since 26 Nov (now 22 in a row). Not a content issue (narrated, reaction, glitch all flat). Owner should check YouTube Studio > Content > Restrictions / copyright claims and channel status.
