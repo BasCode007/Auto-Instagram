@@ -103,3 +103,10 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
 - GTA 5 vs GTA 6 comparisons (physics, falling): 20-46K each, 11-15 s.
 - Action: next narrated batch = 1 "did you know" (story/lore allowed now) + 1 glitch Short; consider an outfits compilation from stream footage. Keep Shorts 11-25 s.
 - vidIQ balance: 1,492 credits (1,362 renewable + 130 add-on), renews 18 Dec.
+
+## 2 Dec 12:52 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 30 Nov)
+- Big creators crossing over: GothamChess "GOTHAM IN GTA 6" 848K (14 s), im_siowei 451K, Greg Renko "GTA 5 vs GTA 6" 75K.
+- Tips/settings rising: "Dicas GTA 6" (BR, wanted-level tips) 413K; "Best Aim Settings GTA 6" 20K on 15K-sub channel; "Stop Rushing GTA 6" 18.7K (high engagement 7%).
+- GTA 5 vs GTA 6 detail comparisons keep working for tiny channels (shooting details 21.6K on 36 subs; comparison 23K on 257 subs).
+- Glitch Lucia copies still pulling 160K.
+- Action: a narrated "GTA 5 vs GTA 6" detail Short (needs our own clean GTA 6 footage of bullet/glass/water details) and a "tips you missed" Short are the best next formats. Avoid graphics controversy.

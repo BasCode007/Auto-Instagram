@@ -473,3 +473,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 2 Dec 11:50 round
 - Ironmouse ghost live: IG https://www.instagram.com/reel/DgcZkupxBET/, TT https://www.tiktok.com/@vicecityreplayzvi/video/7714671389424258325.
 - Scrape: nothing worth clipping (low views; xQc on other games).
+
+## 2 Dec 12:51 round
+- Trends done (5 credits): tips/settings and GTA5 vs 6 detail comparisons rising; glitch loops still strong.
+- Speed robber IG live: https://www.instagram.com/reel/Dgcgpz2BG2c/
