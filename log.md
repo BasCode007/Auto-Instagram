@@ -485,3 +485,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 2 Dec 14:51 round
 - Live: ending TT https://www.tiktok.com/@vicecityreplayzvi/video/7714717768481869077 ; ohnePixel IG https://www.instagram.com/reel/DgcuXKVhTyN/.
 - Checked Speed "sign-or-postpone choice" (cutscene dialogue, weak) and saber2080 "bloodlusted Lucia" (likely gore). Skipped.
+
+## 2 Dec 15:50 round
+- Speed alligator IG live: https://www.instagram.com/reel/Dgc1QLthVuV/ (all 6 IG posts done).
+- Scrape: nothing usable (saber2080 off-game, low-view Jason clips).
