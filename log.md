@@ -477,3 +477,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 2 Dec 12:51 round
 - Trends done (5 credits): tips/settings and GTA5 vs 6 detail comparisons rising; glitch loops still strong.
 - Speed robber IG live: https://www.instagram.com/reel/Dgcgpz2BG2c/
+
+## 2 Dec 13:51 round
+- Live: Speed robber TT https://www.tiktok.com/@vicecityreplayzvi/video/7714694580989332757 ; GTA 6 ending IG https://www.instagram.com/reel/DgcnSRDAN6y/. Lacy YT public 13:50.
+- Checked happydies "Met Franklin" (818 views): the NPC is labelled "Victim" in subtitles, not verifiably Franklin; bodies/blood. Skipped (unverified claim).
