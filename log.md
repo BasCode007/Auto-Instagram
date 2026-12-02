@@ -465,3 +465,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 2 Dec 09:50 round
 - Scrape: ohnePixel clips mostly off-game; "gta 6 lil scratch on car" likely same wrecked-supercar moment (repeat). Nothing built.
 - Queue: 6 clips scheduled (IG 10:00-15:00, TT to 17:45, YT to 3 Dec 16:50).
+
+## 2 Dec 10:50 round
+- Lacy crane live: IG https://www.instagram.com/reel/DgcSp4rPuR1/ (2nd attempt ok), TT https://www.tiktok.com/@vicecityreplayzvi/video/7714648198039588117.
+- Scrape: nothing new worth clipping.
