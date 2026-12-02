@@ -493,3 +493,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 2 Dec 16:50 round
 - ohnePixel TT live: https://www.tiktok.com/@vicecityreplayzvi/video/7714740942045072660. Ironmouse YT public 16:50.
 - Scrape: Speed live off-GTA (sportswear brand), Rubius Spanish. Nothing built.
+
+## 2 Dec 17:50 round
+- Speed alligator TT live: https://www.tiktok.com/@vicecityreplayzvi/video/7714764157656075540 (all 6 TT posts done).
+- Scrape: only low-view/non-English. Nothing built. Queue empty except YT 19:50, 22:50, 3 Dec 13:50/16:50.
