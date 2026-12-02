@@ -454,3 +454,6 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 
 ## 2 Dec 07:50 round
 - Checked KaiCenat cop-chase crash clip (30 s): 24 s of dark highway driving, crash only in last 6 s, little reaction audio. Skipped. 6 previews waiting on owner.
+
+## 2 Dec 08:50 round
+- Scrape: only low-view clips; Peanut on other game (ARC Raiders rob runs). Nothing built. 6 previews waiting on owner.
