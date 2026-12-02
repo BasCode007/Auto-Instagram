@@ -489,3 +489,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 2 Dec 15:50 round
 - Speed alligator IG live: https://www.instagram.com/reel/Dgc1QLthVuV/ (all 6 IG posts done).
 - Scrape: nothing usable (saber2080 off-game, low-view Jason clips).
+
+## 2 Dec 16:50 round
+- ohnePixel TT live: https://www.tiktok.com/@vicecityreplayzvi/video/7714740942045072660. Ironmouse YT public 16:50.
+- Scrape: Speed live off-GTA (sportswear brand), Rubius Spanish. Nothing built.
