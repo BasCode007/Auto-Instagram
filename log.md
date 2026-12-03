@@ -537,3 +537,6 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 
 ## 3 Dec 06:50 round
 - Checked ohnePixel "Bonnie and Clyde ending" (319 views): same bridge ending we already posted + bloody close-ups. Skipped (repeat + gore). Logged mission name "The End of the Road".
+
+## 3 Dec 07:50 round
+- Scrape: nothing new. Kai alien preview waiting.
