@@ -519,3 +519,6 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 
 ## 3 Dec 00:51 round
 - Daily stats (10 credits): YT still 0-19 views per Short; IG Reels 120-260 views, best = truck glitch 258 (71% watched). Logged in performance.md.
+
+## 3 Dec 01:51 round
+- New preview: kai-alien-abduction-dream (35 s; white void, portal, glowing figures; chat calls it an easter egg). Sent.
