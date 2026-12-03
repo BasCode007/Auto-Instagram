@@ -30,3 +30,5 @@ Only **Funniest Moments #1** now. The others are saved for later; on 25 Nov (rem
 - Funniest #2 lead: Peanut car teetering on a canal edge, saved, then in the water anyway (twitch clip PrettiestApatheticCockroachVoteNay, 2-27 s + 52.5-59 s).
 
 - 1 Dec: stableronaldo clip CooperativeDifficultWasabiCharlietheUnicorn-IbnUN4mJCQTdzngs (38 s) = GTA 6 bad ending on the bridge (police roadblock, credits "Sam Houser" at end). Wide shots at ~19-38 s usable; 5-15 s are bloody close-ups (do not use). Idea: narrated "GTA 6 endings explained".
+
+- 3 Dec: "white room" dream scene seen on KaiCenat (clip AbstruseConfidentWormPanicBasket-MHb8_681XCJzpcXb) and stableronaldo (DependableTubularLorisHotPokket-zZAR_r_1UlfTg1JN, GrossFineAirGuitarTwitchRPG-RfyIkwRY08_DdaMk). Lucia walks white void -> portal -> lights -> glowing figures. Trigger unknown (do not claim).
