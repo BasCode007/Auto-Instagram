@@ -534,3 +534,6 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 
 ## 3 Dec 05:50 round
 - Scrape: nothing strong. Note: stableronaldo "white room" clips (34/18 views) = same white-void dream scene as Kai preview -> possible narrated "GTA 6 white room secret" Short later if owner likes the Kai clip.
+
+## 3 Dec 06:50 round
+- Checked ohnePixel "Bonnie and Clyde ending" (319 views): same bridge ending we already posted + bloody close-ups. Skipped (repeat + gore). Logged mission name "The End of the Road".
