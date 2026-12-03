@@ -176,3 +176,19 @@ Instagram page total 12,683 views, 2 followers. No new post has gone out since t
 | This Car Just FLIPPED Over (zODCR-MQmhc) | 30 Nov 16:50 | 0 |
 | GTA 6 Physics, TESTED (XsazNC5T1Wg) | 30 Nov 13:50 | 2 |
 - YouTube distribution still near zero for every Short since 26 Nov (now 22 in a row). Not a content issue (narrated, reaction, glitch all flat). Owner should check YouTube Studio > Content > Restrictions / copyright claims and channel status.
+
+## 3 Dec 00:51 UTC snapshot (vidiq_user_videos 5 cr + vidiq_instagram_my_post_analytics 5 cr)
+### YouTube (still suppressed)
+Ending 0, Speed robber 0, Ironmouse 2, Lacy crane 0, Jason heli 0, truck glitch 2, cop-car glitch 19, kayak 3. Every Short since 26 Nov is 0-19 views.
+### Instagram Reels (working)
+| Reel | Views | Avg watched | Skip |
+|---|---|---|---|
+| Truck tow glitch (narrated, 14 s) | 258 | 71% | 30% |
+| ohnePixel wrecked supercar (21 s) | 180 | 70% | 18% |
+| Speed robber (24 s) | 177 | 65% | 16% |
+| GTA 6 ending (narrated, 17 s) | 172 | 50% | 47% |
+| Jason helicopter (27 s) | 137 | 47% | 26% |
+| Ironmouse ghost (16 s) | 128 | 40% | 43% |
+| Kayak on land (29 Nov) | 122 | 30% | 21% |
+| Lacy crane, Speed alligator, grandma, cop tackle, cop-car glitch | 0 (Meta returned no data; Lacy needed 2 publish attempts) |
+- Takeaways: short glitch/physics and "funny NPC/money" reactions keep 65-71% watch; dark/horror and long story clips lose people early (40-50%). Keep reactions under ~25 s, hook in first second.

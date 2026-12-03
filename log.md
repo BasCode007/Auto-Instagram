@@ -516,3 +516,6 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 
 ## 2 Dec 23:51 round
 - Scrape: Lacy clips are Fortnite/off-game; nothing GTA worth clipping.
+
+## 3 Dec 00:51 round
+- Daily stats (10 credits): YT still 0-19 views per Short; IG Reels 120-260 views, best = truck glitch 258 (71% watched). Logged in performance.md.
