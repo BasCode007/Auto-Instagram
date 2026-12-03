@@ -555,3 +555,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 
 ## 3 Dec 12:51 round
 - Trends (5 cr): comparisons + tips + endings + radio songs. Balance 1,439. Kai alien preview waiting.
+
+## 3 Dec 13:51 UTC round
+- Scraped te7 (caseoh_, ishowspeed, kaicenat, lacy, xqc, GTA 6 category). Only one strong new clip: aryssa614 "Price of being kind" (976 views): she gives an NPC $500 at an ATM, the NPC asks for everything, then a fistfight.
+- Built preview aryssa-price-of-kindness (stack, 24.6 s, streamer's burned captions blurred, 11 swears muted). Waiting for owner approval.
+- Skipped: lru_rose (non-English), low-view xQc/caseoh/Kai clips.
+- Still waiting: kai-alien-abduction-dream. ohnePixel Short scheduled public 13:50.
