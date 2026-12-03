@@ -110,3 +110,11 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
 - GTA 5 vs GTA 6 detail comparisons keep working for tiny channels (shooting details 21.6K on 36 subs; comparison 23K on 257 subs).
 - Glitch Lucia copies still pulling 160K.
 - Action: a narrated "GTA 5 vs GTA 6" detail Short (needs our own clean GTA 6 footage of bullet/glass/water details) and a "tips you missed" Short are the best next formats. Avoid graphics controversy.
+
+## 3 Dec 12:52 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 1 Dec)
+- Comparisons dominate: "GTA 6 vs GTA SAN ANDREAS" 540K (12 s, 32K-sub channel); "GTA 6 vs GTA 5 main characters" 1.58M (big creator); details/water-physics comparisons 20-255K even on 4-21 sub channels.
+- Tips keep growing: "Dicas GTA 6" now 1.09M; wanted-system tips 90K.
+- Music/radio: "Best song in GTA 6" 97K, "GTA 6 the SOUND" 31K -> radio/soundtrack moments are a new angle.
+- Endings: "GTA 6 Ending" 4.5K in 4 h with 22% engagement (comments!) -> ending/spoiler posts drive comments.
+- Action: (1) narrated "GTA 6 vs GTA 5/San Andreas" detail Short needs both-game footage (we only have GTA 6; skip unless legal source), (2) short "white room" mystery Short, (3) radio/song moments from streams.
+- vidIQ balance: 1,439 credits (renews 18 Dec).
