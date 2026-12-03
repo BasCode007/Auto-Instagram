@@ -588,3 +588,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 3 Dec 19:50 UTC round
 - Scraped tf4. Only new clip above 50 views: MontanaBlack88 (German). No new preview.
 - Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong. Today: 0 narrated, 3 reactions pending, 0 fact.
+
+## 3 Dec 20:50 UTC round
+- Scraped tf5. Checked Emiru "?" (plain highway driving, no reaction) and RealKatieB "oh wow" (in-game phone app with explicit sexual joke, banned). Skipped "Good kitty!" (animal). No new preview.
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong. Today: 0 narrated, 3 reactions pending, 0 fact.
