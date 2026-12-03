@@ -571,3 +571,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraped te9 (12 channels + category). Checked ohnePixel "final mission rocket launcher fail" (too dark, mostly menus/map) and TheBurntPeanut "Cops confiscate 6M" (not GTA 6 footage). Both skipped and deleted. Jynxzi clips are R6, LRU_ROSE non-English.
 - No big English GTA 6 streamer live. No new preview.
 - Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream. Today: 0 narrated, 2 reactions pending, 0 fact.
+
+## 3 Dec 16:51 UTC round
+- Scraped tf1 (12 channels + category). Checked MissMikkaa "terrifies an NPC" (weak payoff: NPC just walks off, little reaction) and caseoh "heyyyy-AHHHHH" (real-world dashcam, off-game). Both skipped and deleted. Others non-English or low views.
+- No new preview. Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream. Today: 0 narrated, 2 reactions pending, 0 fact.
