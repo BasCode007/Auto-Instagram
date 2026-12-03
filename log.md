@@ -575,3 +575,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 3 Dec 16:51 UTC round
 - Scraped tf1 (12 channels + category). Checked MissMikkaa "terrifies an NPC" (weak payoff: NPC just walks off, little reaction) and caseoh "heyyyy-AHHHHH" (real-world dashcam, off-game). Both skipped and deleted. Others non-English or low views.
 - No new preview. Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream. Today: 0 narrated, 2 reactions pending, 0 fact.
+
+## 3 Dec 17:51 UTC round
+- Scraped tf2. New preview aryssa-selfie-gone-wrong (aryssa614 "selfie time went wrong", 12.4 s stack, car hits her mid-selfie and she ragdolls over the hood; 3 swears muted; cover moved off the low-cut selfie frame). Sent to owner.
+- Logged Loserfruit chimp-rescue mission in research/longform.md. Others non-English.
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong. Today: 0 narrated, 3 reactions pending, 0 fact.
