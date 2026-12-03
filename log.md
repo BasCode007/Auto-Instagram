@@ -540,3 +540,6 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 
 ## 3 Dec 07:50 round
 - Scrape: nothing new. Kai alien preview waiting.
+
+## 3 Dec 08:51 round
+- Scrape: nothing GTA worth clipping (caseoh horror game, xQc ARC Raiders). Kai alien preview waiting.
