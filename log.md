@@ -580,3 +580,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraped tf2. New preview aryssa-selfie-gone-wrong (aryssa614 "selfie time went wrong", 12.4 s stack, car hits her mid-selfie and she ragdolls over the hood; 3 swears muted; cover moved off the low-cut selfie frame). Sent to owner.
 - Logged Loserfruit chimp-rescue mission in research/longform.md. Others non-English.
 - Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong. Today: 0 narrated, 3 reactions pending, 0 fact.
+
+## 3 Dec 18:50 UTC round
+- Scraped tf3. Checked ohnePixel "genius play" (rooftop high-ground then wasted; too dark, death not visible, flat reaction) and "Wrong button" (final-mission SHOOT/TAKE DEAL choice; dark, logged in longform.md). Skipped "kick dog" (animal harm), an adult performer's channel, and non-English clips.
+- No new preview. Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong. Today: 0 narrated, 3 reactions pending, 0 fact.
