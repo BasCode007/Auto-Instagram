@@ -286,7 +286,7 @@
   "supertf": {
     "facecam": null,
     "priority": "normal",
-    "live": true,
+    "live": false,
     "title": "FUN AND AWESOME TIMES AWAIT IN THE STREAM TODAY WHO'S READY FOR AN EXCITING AND FANTASTIC STREAM!!! ME!!! >.<",
     "vod_access": "public",
     "vod_id": "2945787826",
@@ -412,11 +412,11 @@
   "cohhcarnage": {
     "facecam": null,
     "priority": "normal",
-    "live": false,
-    "title": "[Drops] GTA 6 IS AWESOME! - !SubGift - !Beanie is BACK in the store! - PS5 Pro - !Emberville (Jan 7th!)",
+    "live": true,
+    "title": "GTA 6! Chapter 4! \\o/ - Warhammer 40k: Dawn of War 4 at 10am ET! PC Gamer Show at 3pm ET! - !Beanie is back! \\o/ - !Emberville on Jan. 7th!",
     "vod_access": "public",
-    "vod_id": "2937256318",
-    "seen": "2026-11-22T15:51Z"
+    "vod_id": "2947950974",
+    "seen": "2026-12-03T14:54Z"
   },
   "youngmulti": {
     "facecam": null,
@@ -529,7 +529,7 @@
   "tonton": {
     "facecam": null,
     "priority": "normal",
-    "live": true,
+    "live": false,
     "title": "🟥 GTA VI || JOUR 13 || À LA RECHERCHE DE LA TESTAROSSA PERDUE [PS5PRO] || BACKSEATO-NO 🟥 !photo",
     "vod_access": "public",
     "vod_id": "2945925826",
@@ -574,7 +574,7 @@
   "cellbit": {
     "facecam": null,
     "priority": "normal",
-    "live": true,
+    "live": false,
     "title": "o primeiro streamer",
     "vod_access": "sub-only",
     "vod_id": "2945420163",
@@ -628,7 +628,7 @@
   "jltomy": {
     "facecam": null,
     "priority": "normal",
-    "live": true,
+    "live": false,
     "title": "[SUBATHON MIAMI] @Wati aux commandes ! | !subathon !holy !free !astro !bfd !submiami",
     "vod_access": "none",
     "vod_id": "2945969041",
@@ -655,11 +655,11 @@
   "missmikkaa": {
     "facecam": null,
     "priority": "normal",
-    "live": false,
-    "title": "DROPS ✅ [PS5 PRO] GOTY? GTA 6 FINALLY!! | Best reviewed game of ALL TIME?? Insane | @MissMikkaa on Socials",
+    "live": true,
+    "title": "Exploring ✨ EVERYTHING! ✨ 100+ Hours [PS5 PRO] | GOTY. Chapter 4 baby! | @MissMikkaa on Socials",
     "vod_access": "public",
-    "vod_id": "2936155770",
-    "seen": "2026-11-21T19:50Z"
+    "vod_id": "2948008137",
+    "seen": "2026-12-03T14:54Z"
   },
   "elajjaz": {
     "facecam": null,
@@ -682,7 +682,7 @@
   "thegrefg": {
     "facecam": null,
     "priority": "normal",
-    "live": true,
+    "live": false,
     "title": "TENGO 4 DÍAS PARA COMPLETAR GTA 6 🔥 HOY 50% 🔥 FULL FOCUS 🔥 LO VAMOS A CONSEGUIR 🔥",
     "vod_access": "public",
     "vod_id": "2945713068",
@@ -727,7 +727,7 @@
   "vinesauce": {
     "facecam": null,
     "priority": "normal",
-    "live": true,
+    "live": false,
     "title": "Grand Dad Auto VI",
     "vod_access": "public",
     "vod_id": "2944914152",
@@ -754,11 +754,11 @@
   "peter": {
     "facecam": null,
     "priority": "normal",
-    "live": false,
-    "title": "UP TO SOME ILLEGAL ANTICS🏖️Chapter 1🏖️🏖️ GTA VI [Day 4]",
+    "live": true,
+    "title": "Babbling + GTA 6 + Games⛄Happy Holidays⛄ GTA VI [Day 10]",
     "vod_access": "public",
-    "vod_id": "2936972834",
-    "seen": "2026-11-22T12:23Z"
+    "vod_id": "2947876075",
+    "seen": "2026-12-03T14:54Z"
   },
   "banduracartel": {
     "facecam": null,
@@ -862,7 +862,7 @@
   "lilypichu": {
     "facecam": null,
     "priority": "normal",
-    "live": true,
+    "live": false,
     "title": "[new vtube model!!] [more GTA!!] [if i abruptly leave it's cos there's a severe rainstorm in LA!!]",
     "vod_access": "public",
     "vod_id": "2945720127",
@@ -871,7 +871,7 @@
   "catsen": {
     "facecam": null,
     "priority": "normal",
-    "live": true,
+    "live": false,
     "title": "DROPS ✅ GTA 6 [PS5 PRO] CHAPTER 2 🌴🦩🌆🐊",
     "vod_access": "public",
     "vod_id": "2945893082",
@@ -880,7 +880,7 @@
   "uhn": {
     "facecam": null,
     "priority": "normal",
-    "live": true,
+    "live": false,
     "title": "🟢Grand Theft Auto VI Day 10 - Sponsored by !Razer 🟢!vod !youtube #ad",
     "vod_access": "public",
     "vod_id": "2945782593",
@@ -889,7 +889,7 @@
   "tray": {
     "facecam": null,
     "priority": "normal",
-    "live": true,
+    "live": false,
     "title": "NFL 🏈 reactions + day 11 of not taking a shower until i beat GTA 6 🚫🧼🚿 #DoYouSmellMyAuraBrehGoatRahh🤓 #Helloge&YogeGoatRahhCHILLS🤓",
     "vod_access": "public",
     "vod_id": "2944533271",
@@ -898,7 +898,7 @@
   "twaimzzz": {
     "facecam": null,
     "priority": "normal",
-    "live": true,
+    "live": false,
     "title": "SUPER SECRET STREAM SHHHHHHHHH",
     "vod_access": "public",
     "vod_id": "2945931079",
@@ -907,10 +907,91 @@
   "muvaellaivy": {
     "facecam": null,
     "priority": "normal",
-    "live": true,
+    "live": false,
     "title": "MY HEART IS BROKEN | JASON A CHEATER? | ILL CHEAT BACK! CHAPTER 3 VICE CITY | GTA6 | !sub !prime !discord !youtube",
     "vod_access": "sub-only",
     "vod_id": "2944969133",
     "seen": "2026-12-01T06:52Z"
+  },
+  "saruei": {
+    "facecam": null,
+    "priority": "normal",
+    "live": true,
+    "title": "❄️⌠NEW OUTFIT⌡ - BLBLABABLABLABAL - !gg !cheeky",
+    "vod_access": "public",
+    "vod_id": "2947086094",
+    "seen": "2026-12-03T14:54Z"
+  },
+  "bayonetta_tv": {
+    "facecam": null,
+    "priority": "normal",
+    "live": true,
+    "title": "on termine le chapitre 1",
+    "vod_access": "none",
+    "vod_id": null,
+    "seen": "2026-12-03T14:54Z"
+  },
+  "bonjwa": {
+    "facecam": null,
+    "priority": "normal",
+    "live": true,
+    "title": "AYAYA Aster",
+    "vod_access": "public",
+    "vod_id": "2947984959",
+    "seen": "2026-12-03T14:54Z"
+  },
+  "fregepaul": {
+    "facecam": null,
+    "priority": "normal",
+    "live": true,
+    "title": "Entspannte Streamung zu Hause, schnacken und GTA6",
+    "vod_access": "public",
+    "vod_id": "2947939587",
+    "seen": "2026-12-03T14:54Z"
+  },
+  "berticuss": {
+    "facecam": null,
+    "priority": "normal",
+    "live": true,
+    "title": "♡ We're baaacck!! ♡ GTA6 - Chapter 3 (day 12) ♡ !discord !wishlist !socials !communitysite !throne !newvlog !subway ♡",
+    "vod_access": "public",
+    "vod_id": "2947891055",
+    "seen": "2026-12-03T14:54Z"
+  },
+  "rainhoe": {
+    "facecam": null,
+    "priority": "normal",
+    "live": true,
+    "title": "heh.. is ur name crime cus im doing u... lol ❌🚨 gta 6 day (still in the beningging ☝️) | !ggsupps use code \"RAIN\" ✨ !socials !clippers",
+    "vod_access": "public",
+    "vod_id": "2947878555",
+    "seen": "2026-12-03T14:54Z"
+  },
+  "ricfazeres": {
+    "facecam": null,
+    "priority": "normal",
+    "live": true,
+    "title": "➡️ GTA 6 ESTÁ QUASE NO FIM ➡️ !loja ➡️ REACTS DAS BOAS",
+    "vod_access": "sub-only",
+    "vod_id": "2947870432",
+    "seen": "2026-12-03T14:54Z"
+  },
+  "fustler": {
+    "facecam": null,
+    "priority": "normal",
+    "live": true,
+    "title": "15ter Tag Fustler-Thon - GTA 6 Grind, später Koch-Stream! !fustlerthon !snocks !yfood !holy #werbung",
+    "vod_access": "public",
+    "vod_id": "2947269755",
+    "seen": "2026-12-03T14:54Z"
+  },
+  "sackzi": {
+    "facecam": null,
+    "priority": "normal",
+    "live": true,
+    "title": "🌴49% en 130h🦩MIAMI IRL DANS 500 SUBS",
+    "vod_access": "sub-only",
+    "vod_id": "2947842344",
+    "seen": "2026-12-03T14:54Z"
   }
 }

@@ -561,3 +561,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Built preview aryssa-price-of-kindness (stack, 24.6 s, streamer's burned captions blurred, 11 swears muted). Waiting for owner approval.
 - Skipped: lru_rose (non-English), low-view xQc/caseoh/Kai clips.
 - Still waiting: kai-alien-abduction-dream. ohnePixel Short scheduled public 13:50.
+
+## 3 Dec 14:51 UTC round
+- Scraped te8 (all 12 channels + GTA 6 category). New clips were non-English (BauPenner, bratishkin, LRU_ROSE, Freneh) or off-game (Ludwig CS2/IRL, deleted). No new preview.
+- Live GTA 6 streams: no big English streamers on (cohhcarnage, peter, berticuss, rainhoe mid-size). No VOD scan.
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream. Count today: 0 narrated, 2 reactions pending, 0 fact.
