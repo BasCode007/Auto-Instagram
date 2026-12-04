@@ -118,3 +118,12 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
 - Endings: "GTA 6 Ending" 4.5K in 4 h with 22% engagement (comments!) -> ending/spoiler posts drive comments.
 - Action: (1) narrated "GTA 6 vs GTA 5/San Andreas" detail Short needs both-game footage (we only have GTA 6; skip unless legal source), (2) short "white room" mystery Short, (3) radio/song moments from streams.
 - vidIQ balance: 1,439 credits (renews 18 Dec).
+
+## 4 Dec 12:52 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 2 Dec, all languages)
+- Comparisons still lead: "Physics Comparison: GTA 6 VS GTA 5" 104K (41 s, 128K-sub channel, 4.7K vph); "GTA 4 vs GTA 6" 12.8K on a 46-sub channel; "GTA 5 Vs GTA 6" 30.8K (FR, 10 s).
+- Memes and bugs work on tiny channels: "GTA 6 MEMES" 20K on 836 subs (11 s, 10% engagement); "BUGS IN GTA 6" 26K (14 s).
+- Comment bait: "comment GTA 6" 21K views with 2,099 comments (17 s), so an ending question drives comments.
+- Culture-war takes ("Gta 6 Is Woke?" 404K) are big but opinion-based; skip (not verifiable footage).
+- Russian "wires in GTA 6" / "fight in the ghetto" detail and fight clips 11-24K: detail + fight formats keep working.
+- Action: glitch/bug Shorts (11-15 s) and fight clips from streams; end every Short with a direct question. Comparisons still need legal GTA 5 footage (skip).
+- vidIQ balance: 1,429 credits (1,299 renewable + 130 add-on), renews 18 Dec. Today: trends 5.

@@ -656,3 +656,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 4 Dec 11:50 UTC round (tg11)
 - Scraped 12 channels + GTA 6 category: no new clips since tg10. Nothing built.
 - Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
+
+## 4 Dec 12:50 UTC round (tg12)
+- Scraped 12 channels + GTA 6 category. New: MissMikkaa "How to be a professional" (downloaded, checked: mostly a static character-profile menu, weak payoff; skipped), plus Spanish (djmariio), Japanese (kashi_neko) and Russian (adm1tr1pow) clips (skipped, non-English).
+- Trends run (5 credits): comparisons, memes, bugs, comment-bait questions lead; see research/trends.md. Balance 1,429.
+- Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
