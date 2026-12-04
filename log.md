@@ -614,3 +614,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraped tg1. New preview boba-highway-car-flip (dragonboba_vt "flip flop girl", 1.8K views, VTuber; car does a nose stand and flips on the highway; 17 s stack, avatar cropped to head, streamer's burned captions blurred, swears muted). Sent to owner.
 - Skipped Staryuuki (Spanish, 9 s).
 - Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip.
+
+## 4 Dec 02:50 UTC round
+- Scraped tg2. Checked SypherPK "lucia hand" (subtle arm-animation glitch during a store robbery with heavy blood splatter and bodies; glitch barely visible on a phone, skipped). Skipped adult performer channel, Russian clip, jasontheween off-game.
+- No new preview. Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip.
