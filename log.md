@@ -631,3 +631,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraped tg5. New preview swagg-npc-sniper-revenge (Swagg "bro", 659 views: snipes an NPC from a tower, the NPC climbs the tower and takes him out, wasted; 29 s stack, 4 swears muted). Sent to owner.
 - Skipped MontanaBlack88 (German).
 - Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip, swagg-npc-sniper-revenge.
+
+## 4 Dec 06:50 UTC round
+- Scraped tg6. Only new clip above 50 views: roger9527 (Chinese). No new preview.
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip, swagg-npc-sniper-revenge.
