@@ -192,3 +192,7 @@ Ending 0, Speed robber 0, Ironmouse 2, Lacy crane 0, Jason heli 0, truck glitch 
 | Kayak on land (29 Nov) | 122 | 30% | 21% |
 | Lacy crane, Speed alligator, grandma, cop tackle, cop-car glitch | 0 (Meta returned no data; Lacy needed 2 publish attempts) |
 - Takeaways: short glitch/physics and "funny NPC/money" reactions keep 65-71% watch; dark/horror and long story clips lose people early (40-50%). Keep reactions under ~25 s, hook in first second.
+
+## 4 Dec 00:50 UTC snapshot (vidiq_user_videos, 5 credits)
+- YouTube Shorts still 0-24 views each. ohnePixel -meMVFIfCUY public 3 Dec 13:50 (0 views); Speed alligator Ey96UWevkLs public 3 Dec 16:50 (2 views). Best remain Grandma (24) and cop cars (20) from 30 Nov/1 Dec. Distribution still suppressed.
+- vidIQ balance: 1,434 credits (1,304 renewable + 130 add-on), renews 18 Dec.

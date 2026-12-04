@@ -604,3 +604,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 3 Dec 23:50 UTC round
 - Scraped tf8. New clips all non-English (IlloJuan "gore", Cellbit, DinIceTea, MontanaBlack88). No new preview.
 - Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong. Next round (after 00:00 UTC) runs the daily vidiq_user_videos + balance check.
+
+## 4 Dec 00:50 UTC round
+- Daily vidiq_user_videos (5 credits) + balance (1,434). Both 3 Dec Shorts went public on schedule; YouTube views still 0-2. Snapshot in performance.md.
+- Scraped tf9: no new clips above 50 views. No new preview.
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong.
