@@ -635,3 +635,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 4 Dec 06:50 UTC round
 - Scraped tg6. Only new clip above 50 views: roger9527 (Chinese). No new preview.
 - Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip, swagg-npc-sniper-revenge.
+
+## 4 Dec 07:50 UTC round (tg7)
+- Scraped 12 channels + GTA 6 category. New since tg6: 7 Jynxzi clips (Rainbow Six, not GTA) and 1 caseoh_ clip (63 views, not GTA). No new GTA 6 gameplay candidates; nothing built.
+- Still awaiting owner yes on 5 previews: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip, swagg-npc-sniper-revenge. Next YouTube slot 4 Dec 13:50.
+- Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending approval.
