@@ -609,3 +609,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Daily vidiq_user_videos (5 credits) + balance (1,434). Both 3 Dec Shorts went public on schedule; YouTube views still 0-2. Snapshot in performance.md.
 - Scraped tf9: no new clips above 50 views. No new preview.
 - Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong.
+
+## 4 Dec 01:50 UTC round
+- Scraped tg1. New preview boba-highway-car-flip (dragonboba_vt "flip flop girl", 1.8K views, VTuber; car does a nose stand and flips on the highway; 17 s stack, avatar cropped to head, streamer's burned captions blurred, swears muted). Sent to owner.
+- Skipped Staryuuki (Spanish, 9 s).
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip.
