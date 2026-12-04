@@ -618,3 +618,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 4 Dec 02:50 UTC round
 - Scraped tg2. Checked SypherPK "lucia hand" (subtle arm-animation glitch during a store robbery with heavy blood splatter and bodies; glitch barely visible on a phone, skipped). Skipped adult performer channel, Russian clip, jasontheween off-game.
 - No new preview. Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip.
+
+## 4 Dec 03:50 UTC round
+- Scraped tg3. Lacy is live but on an IRL stream (Christmas decorations, friends), not GTA 6; both new Lacy clips off-game, deleted. No VOD scan. Others Spanish/Russian.
+- No new preview. Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip.
