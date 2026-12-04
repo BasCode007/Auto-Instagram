@@ -626,3 +626,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 4 Dec 04:50 UTC round
 - Scraped tg4. caseoh "God Bless America" = real-world dashcam react (off-game, deleted). Others Japanese, jasontheween/Ludwig/xQc off-game or low views. No new preview.
 - Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip.
+
+## 4 Dec 05:50 UTC round
+- Scraped tg5. New preview swagg-npc-sniper-revenge (Swagg "bro", 659 views: snipes an NPC from a tower, the NPC climbs the tower and takes him out, wasted; 29 s stack, 4 swears muted). Sent to owner.
+- Skipped MontanaBlack88 (German).
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip, swagg-npc-sniper-revenge.
