@@ -690,3 +690,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 4 Dec 19:50 UTC round (tg19)
 - Scraped 12 channels + GTA 6 category. New: Maximilian_DOOD "random ass hit and run" (daylight, clear: cop car hits Lucia mid-conversation, ragdoll) -> built preview **max-cop-car-hit-and-run** (stack, 18 s, facecam [0.012,0.75,0.24,0.23], swear muted, in-game innuendo subtitles blurred so they stay out of the cover). Sent to owner. djmariio (Spanish) skipped.
 - 19:50 YouTube slot passed unused. Awaiting owner yes on 6 previews. Counts 4 Dec: 0 narrated, 0 fact, 6 reactions pending.
+
+## 4 Dec 20:50 UTC round (tg20)
+- Scraped 12 channels + GTA 6 category. New: caseoh_ "straight whipping" (checked: indie driving game, not GTA; skipped), sashagrey (adult-performer channel; skipped). Nothing built.
+- Awaiting owner yes on 6 previews (next YouTube slot 22:50). Counts 4 Dec: 0 narrated, 0 fact, 6 reactions pending.
