@@ -682,3 +682,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 4 Dec 17:50 UTC round (tg17)
 - Scraped 12 channels + GTA 6 category. Only new clip: VooDooSh (Russian, 7 s; skipped). Nothing built.
 - Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
+
+## 4 Dec 18:50 UTC round (tg18)
+- Scraped 12 channels + GTA 6 category. New: MissMikkaa "WAIT FOR IT!" (checked: 30 s of photo-studio menu then dark payoff; skipped), Aryssa614 "headshot with trash" (checked: character appears unclothed/skin-tone outfit, 12 s, unclear hit; skipped for nudity risk), DinIceTea (Russian; skipped). Nothing built.
+- Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
