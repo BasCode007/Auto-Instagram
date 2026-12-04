@@ -686,3 +686,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 4 Dec 18:50 UTC round (tg18)
 - Scraped 12 channels + GTA 6 category. New: MissMikkaa "WAIT FOR IT!" (checked: 30 s of photo-studio menu then dark payoff; skipped), Aryssa614 "headshot with trash" (checked: character appears unclothed/skin-tone outfit, 12 s, unclear hit; skipped for nudity risk), DinIceTea (Russian; skipped). Nothing built.
 - Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
+
+## 4 Dec 19:50 UTC round (tg19)
+- Scraped 12 channels + GTA 6 category. New: Maximilian_DOOD "random ass hit and run" (daylight, clear: cop car hits Lucia mid-conversation, ragdoll) -> built preview **max-cop-car-hit-and-run** (stack, 18 s, facecam [0.012,0.75,0.24,0.23], swear muted, in-game innuendo subtitles blurred so they stay out of the cover). Sent to owner. djmariio (Spanish) skipped.
+- 19:50 YouTube slot passed unused. Awaiting owner yes on 6 previews. Counts 4 Dec: 0 narrated, 0 fact, 6 reactions pending.
