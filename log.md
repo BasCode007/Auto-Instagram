@@ -670,3 +670,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 4 Dec 14:50 UTC round (tg14)
 - Scraped 12 channels + GTA 6 category. New: caseoh_ "AAAAHHHH" (downloaded, checked: Roblox, not GTA; skipped), 3 BauPenner car clips (German stream; skipped). Nothing built.
 - Still awaiting owner yes on 5 previews (next YouTube slot 16:50). Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
+
+## 4 Dec 15:50 UTC round (tg15)
+- Scraped 12 channels + GTA 6 category. New: caseoh_ "call out" (same Roblox session as last round; skipped), VooDooSh (Russian; skipped). Nothing built.
+- Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
