@@ -678,3 +678,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 4 Dec 16:50 UTC round (tg16)
 - Scraped 12 channels + GTA 6 category. Only new clip: sashagrey "Angry NPC" (adult-performer channel, skipped per earlier policy). Nothing built.
 - 16:50 YouTube slot passed unused. Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
+
+## 4 Dec 17:50 UTC round (tg17)
+- Scraped 12 channels + GTA 6 category. Only new clip: VooDooSh (Russian, 7 s; skipped). Nothing built.
+- Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
