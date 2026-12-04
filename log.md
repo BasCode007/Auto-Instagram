@@ -694,3 +694,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 4 Dec 20:50 UTC round (tg20)
 - Scraped 12 channels + GTA 6 category. New: caseoh_ "straight whipping" (checked: indie driving game, not GTA; skipped), sashagrey (adult-performer channel; skipped). Nothing built.
 - Awaiting owner yes on 6 previews (next YouTube slot 22:50). Counts 4 Dec: 0 narrated, 0 fact, 6 reactions pending.
+
+## 4 Dec 21:50 UTC round (tg21)
+- Scraped 12 channels + GTA 6 category. New: Dumpert (Dutch), VooDooSh + 2 DinIceTea (Russian), MissMikkaa "message to Kojima" (off-game talk). All skipped. Nothing built.
+- Awaiting owner yes on 6 previews (next YouTube slot 22:50). Counts 4 Dec: 0 narrated, 0 fact, 6 reactions pending.
