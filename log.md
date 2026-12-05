@@ -711,3 +711,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraped 12 channels + GTA 6 category. New: Dumpert (Dutch, 6 s), ennaouii (Chinese). Skipped. Nothing built.
 - Daily YouTube snapshot (5 credits): unchanged, still suppressed; see performance.md.
 - Awaiting owner yes on 8 previews (first free YouTube slot 5 Dec 13:50). Counts 5 Dec so far: 0 narrated, 0 fact, 0 new reactions.
+
+## 5 Dec 01:50 UTC round (th2)
+- Scraped 12 channels + GTA 6 category. Only new clip: chowh1 (French stream, sponsor title). Skipped. Nothing built.
+- Awaiting owner yes on 8 previews. Counts 5 Dec: 0 narrated, 0 fact, 0 new reactions.
