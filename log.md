@@ -723,3 +723,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 5 Dec 03:50 UTC round (th4)
 - Scraped 12 channels + GTA 6 category. New: Maximilian_DOOD "When Ubers Fight Back" (dusk, readable: RydeMe driver fights Lucia, throws her out, drives off; on-screen "RydeMe - Temporarily suspended") -> built preview **max-rideshare-fight-suspended** (stack, 12-36 s, 2 segments with x 1.0 at the end so the notification is readable, no burned captions since the streamer is off-topic). Sent to owner. Skipped: stableronaldo x2 (IRL casino / 5 s), roger9527 (Chinese).
 - Awaiting owner yes on 9 previews. Counts 5 Dec: 0 narrated, 0 fact, 1 reaction pending.
+
+## 5 Dec 04:50 UTC round (th5)
+- Scraped 12 channels + GTA 6 category. New: Swagg "is he immortal" (checked: same sniper-tower session as the pending swagg-npc-sniper-revenge; mostly a static scope view of a downed NPC, then weapon menu; skipped as weak/near-repeat), caseoh_ "table full" (same non-GTA session; skipped). Nothing built.
+- Awaiting owner yes on 9 previews. Counts 5 Dec: 0 narrated, 0 fact, 1 reaction pending.
