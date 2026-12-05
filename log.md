@@ -803,3 +803,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - New clips: 5. Cellbit (Portuguese, 10 s) skipped; sashagrey skipped (adult-content creator, brand safety); 3 ohnePixel clips are 9-10 s, under the 12 s reaction minimum, skipped.
 - No new previews. Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike.
 - Counts today: narrated 0, reactions 9 posted + 3 previews, fact 0. Disk 16 GB free.
+
+## 5 Dec 21:50 UTC round (tj2)
+- New clips: 5. KaiCenat x3 are Fortnite; ohnePixel "WAS" 9 s; skipped.
+- Stormfall33 "WICKED" (GTA VI, 19 s): car jumps an opening drawbridge. Built preview clips/stormfall-drawbridge-jump.json (0-13 s, ends before a game-dialogue swear at ~18 s; facecam [0.79,0.52,0.18,0.33]; burn_captions false, stream already has captions; cover 4.5 s mid-air). Sent to owner.
+- Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump.
+- Counts today: narrated 0, reactions 9 posted + 4 previews, fact 0. Disk 16 GB free.
