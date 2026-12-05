@@ -754,3 +754,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 5 Dec 09:50 UTC round (ti0)
 - Scrape: 4 new. Skipped BauPenner (German), Joe_Bartolozzi "silent disco" (slur in audio), 2 stableronaldo (IRL). 0 new previews; MissMikkaa heli preview still awaiting approval.
 - Counts: 0 narrated, 0 new reactions, 0 fact.
+
+## 5 Dec 10:50 UTC round (ti1)
+- Scrape: 1 genuinely new GTA clip (saber2080 "g-wagon levitation", 14.7 s, dusk): G-wagon tips on its side mid-mission. Skipped: weak payoff, and this channel had a racist-titled clip last round, so not promoting it. Rest were repeats of skipped BauPenner (German) / Joe_Bartolozzi (slur) / stableronaldo (IRL).
+- 0 new previews; MissMikkaa heli preview still awaiting approval. Counts: 0 narrated, 0 new reactions, 0 fact.
