@@ -770,3 +770,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 5 Dec 13:50 UTC round (ti4)
 - Scrape: 2 new Stormfall33 clips. Built preview clips/stormfall-manual-wasted (13.2 s reaction, stack, swear muted, burned game/stream captions kept) and sent to owner. Skipped "bafta longlist" (crude sign innuendo, off-game).
 - Pending approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted. Counts: 0 narrated, 1 new reaction preview, 0 fact.
+
+## 5 Dec 14:50 UTC round (ti5)
+- Scrape: 7 new. Built preview clips/cohh-angry-cyclist-bike (33.3 s reaction, CohhCarnage, 2 segments, "F*** off" dialogue option blurred 0-14 s via cohh_cyclist_blur.mp4); sent to owner. Skipped caseoh_ (naked-song bit), saber2080 (channel policy + burning person), roger9527 (Chinese), dianarice (Russian), 2 jynxzi (non-GTA/IRL).
+- Pending approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike. Counts: 0 narrated, 1 new reaction preview, 0 fact.
