@@ -783,3 +783,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - New clips: 3. caseoh_ "face" and "the car" are Evil Among Shadows (not GTA), skipped. AdrianaChechik_ GTA VI clip skipped (channel is adult-content creator; brand-safety risk).
 - No new previews. Still awaiting owner approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike.
 - Counts today: narrated 0, reactions 9 posted + 3 previews, fact 0. Disk 16 GB free.
+
+## 5 Dec 17:50 UTC round (ti8)
+- New clips: 2. LRU_ROSE (Russian-language) skipped; Ludwig "Is Feinberg Back?" is Fast53, not GTA.
+- No new previews. Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike.
+- Counts today: narrated 0, reactions 9 posted + 3 previews, fact 0. Disk 16 GB free.
