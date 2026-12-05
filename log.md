@@ -766,3 +766,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 5 Dec 12:50 UTC round (ti3)
 - Scrape: 0 new usable clips. Trends run (see research/trends.md). Balance 1,419.
 - 0 new previews; MissMikkaa heli preview still awaiting approval. Counts: 0 narrated, 0 new reactions, 0 fact. First YouTube Short of the batch goes public 13:50.
+
+## 5 Dec 13:50 UTC round (ti4)
+- Scrape: 2 new Stormfall33 clips. Built preview clips/stormfall-manual-wasted (13.2 s reaction, stack, swear muted, burned game/stream captions kept) and sent to owner. Skipped "bafta longlist" (crude sign innuendo, off-game).
+- Pending approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted. Counts: 0 narrated, 1 new reaction preview, 0 fact.
