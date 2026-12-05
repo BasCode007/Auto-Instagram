@@ -1,0 +1,138 @@
+# GTA 6 Shorts trends (refresh every round)
+
+## 21 Nov 2026, 14:30 UTC (vidIQ trending + outliers, Shorts published since 18 Nov)
+
+| Format | Example (views) | Length | Notes |
+|---|---|---|---|
+| Fist fights / fight mechanics | "GTA6's fist fighting is Rockstar's best yet" 2M (34x channel avg), part 2 102K in 22 h; "GTA 6 Fights are Insane" 50K (112x) | 11-37 s | Raw fight footage, short title, often no voice. Biggest breakout topic. |
+| "Things I learned today" tips | "5 Things I Learned TODAY In GTA 6" 1.5M, 31.6K views/hour | 65 s | Listicle of new mechanics. |
+| GTA 6 vs GTA 5 | many channels; anjo 506K (2K subs); Moikano 69K (4.5K subs) | 7-85 s | Side-by-side comparisons. Small channels break out. |
+| Memes | GelNox "GTA 6" 1.4M, "GTA 6 before GTA 7" 1M | 8-15 s | Meme edits, very short. |
+| Driving / cinematic | Nirami "driving in GTA 6" 242K in ~1 day | 10 s | Pretty footage, tiny title. |
+| Physics / NPC detail | "NPC planes can crash" 22K (8x), "New GTA 6 crash physics" 61K, "Dog interaction" 18K | 6-27 s | Detail and physics. |
+| Random encounters | "Random NPCs challenge you to races" 27K (15x), "Random encounter goes wrong for the cops" 23K | 15-31 s | Fits our narrated-story format. |
+
+Patterns: very short (most 8-25 s), titles are 2-6 words, many titles carry hashtags (#gta6 #gta #gta6gameplay). Hashtag-heavy descriptions with 10-25 tags are common on the breakouts.
+
+Web: GTA 6 meme trends ("Can I play GTA 6 on my...", "6-7") and many AI-faked "leak" videos; Rockstar is issuing takedowns on AI fakes. We stay real-footage only.
+
+## 21 Nov 2026, 15:10 UTC: TikTok + Instagram funny GTA 6 (vidIQ outliers, 50K+ views since 17 Nov) and Twitch top clips
+
+Biggest funny moments on TikTok/IG (views, x creator median):
+- Loserfruit "OHH Infinite apples!" glitch: 4.7M (100x). Original Twitch clip "dual wielding apples" used in Funniest #1.
+- "Random NPC events and interactions are insane": 2.9M. "ITS CRAZY HOW NPCS REACT TO YOU": 93K (55x).
+- Lacy arrested after kicking a dog: 2.2M (8,333x). Animal harm: we skip it.
+- "Stopping the train in GTA 6": 1.6M (649x).
+- Bug/glitch compilations from many streamers: "13 years and $1 billion for this?!", "people are asking for a refund after bugs", "Rockstar's $2 billion masterpiece is already giving us pure comedy": 1.3-1.4M each. "STREAMER NEWS | GTA VI EDITION" 309K.
+- "First job in GTA 6" (power washing) 1.4M; "You can get a real job in GTA 6" (roofing) 585K.
+- "Don't miss the TOP GTA 6 MOMENTS" compilation 1.4M (572x); multi-streamer chaos compilation 778K (269x).
+- Traffic / crash physics reactions 463K; ohnePixel scooter theft 351K; Lacy shoe store "smile faded" 386K.
+
+Patterns: split-screen (facecam top, game bottom); "GTA 6 FUNNY MOMENTS" text in the first second; multi-streamer glitch compilations are the strongest repeatable format; captions short, emoji 😭💀😂.
+Common hashtags on the winners: #gta6 #gta #gtavi #gaming #gta6gameplay #gtaclips #funny #funnymoments #streamclips #twitch #fyp #viral #reels #grandtheftauto6 + streamer tag (#lacy #kaicenat #ishowspeed #n3on #ohnepixel).
+Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitch clips; NPC reaction moments; jobs (power washing, roofing).
+
+## 22 Nov 2026, 12:50 UTC (vidIQ trending Shorts since 20 Nov)
+- GothamChess "CHESS IN GTA 6": 5.3M views (15 s). There's a playable chess activity; a "GTA 6 has chess?!" discovery Short is worth hunting for in streams.
+- Memes still dominate the top (GelNox 782K in under a day, 8 s). DarkViperAU "Before GTA 6 meme in GTA 6" 160K.
+- GTA 5 vs GTA 6 keeps going (Danny 161K, Johnny GTA 78K).
+- "GTA 6 is broken" / "crazy bug" glitch Shorts 6-61K: the glitch/bug format is still growing.
+- GTA VI category, top Twitch clips of the last 24 h (reviewed 22 Nov):
+  - Skip: Peanut "Escalates a Situation" (club interior, nudity risk); Joe Bart "florida man" (a cop runs over a bird, which breaks our no-animal-harm rule); JshRobz (mostly a game-crash screen); Ludwig "assaulting the barber" (half the clip is the map menu).
+  - Lead: Ludwig "accumulating insurance fraud" (60 s of traffic-pileup chaos, almost no speech). The game doesn't show any payout, so we can't claim one in a narration. Possible "GTA 6 traffic chaos" narrated Short. Crop out the chat overlay.
+  - Lead: caseoh_ "kyle 1-4" series (15.6K views): check the next round.
+
+## 24 Nov 2026, 12:50 UTC (vidIQ trending GTA 6 Shorts since 22 Nov, sorted by views in the latest hour)
+- **"GTA 6 best clips"**: an 88 s compilation from a 133-subscriber channel has 936K views and 52K likes in about a day. A small channel can hit with a fast compilation of the best moments, which is exactly what we have in stock.
+- GTA 5 vs GTA 6 is still the biggest format: Dimucc 1.14M (29 s), Caylus 718K, Thayner 172K (14 s), Johnny GTA "GTA 5 after GTA 6" 78K.
+- Memes and "logic" Shorts: GelNox 477K, "GTA 6 logic" 649K (3K-subscriber channel).
+- "GTA 6 trailer vs gameplay comparison": 36K from a 53-subscriber channel.
+- IShowSpeed reaction re-uploads by other pages: 15K in 6 h.
+- Action: build a 60-90 s "GTA 6 Best Clips" compilation Short from our approved Shorts (Speed NPC, scooter crash, plane jump, flipped car, aliens, Red Hulk...) for the owner to preview. Consider a "trailer vs gameplay" side-by-side if we can source trailer frames legally (official Rockstar trailer, credited).
+
+## 25 Nov 12:55 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 22 Nov)
+- "GTA 6 best clips" (133-sub channel) now 1.75M views, 37.8K vph, still the fastest. Our Best Clips #1 goes out today (IG 16:00, TT 17:45, YT 28 Nov). Make Best Clips #2 next.
+- GTA 5 vs GTA 6 still huge: 14 s comparison 805K (15.5K-sub channel); Caylus comparison 967K.
+- New: "GTA 6 Happy Ending" (Zackrawrr Shorts, 354K, 717 comments): streamer reaction to the ending. Ending content stays off-limits for us (owner rule: no ending/final mission).
+- "GTA 6 Reviews Situation" (Metacritic critics vs users), 21K: review-discourse angle; needs verified numbers only.
+- "Evolution of GTA protagonists GTA 3 → GTA 6", 87K: series-history format, possible narrated Short.
+- Crash clips ("Joe Crash", "crash out") 15-19K on tiny channels: crash/physics still works.
+- Balance: 1,633 credits (1,503 renewable + 130 add-on), renews 18 Dec.
+
+## 26 Nov 12:55 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 23 Nov)
+- GTA 6 vs GTA 5 is now THE format: "GTA 6 vs GTA 5 Physics Comparison" 2.1M in ~27 h on a 32.7K channel (86K vph); "GTA 5 vs GTA 6 NPC's" 2.6M (68K vph); "GTA 6 vs GTA 5 Train Edit" 12.1M; Dimucc 3.4M. All 10-30 s, side-by-side or split-screen.
+- "GTA 6 best clips" (133 subs) now 2.09M, still climbing; Best Clips #2 is worth making.
+- "Realistic details" Shorts (Detalhes Realistas, 885K) and "GTA 6 Happy Ending" streamer ending reaction (707K, ending content stays off-limits for us).
+- Action: a 10-15 s GTA 6 vs GTA 5 physics/NPC comparison Short needs GTA 5 footage we do not have rights-clean; option is our own narrated "GTA 6 physics" Short with GTA 6 footage only (crash/ragdoll moments) titled "GTA 6 physics are insane". Raise with owner.
+
+## 27 Nov 12:53 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 24 Nov)
+- GTA 5 vs GTA 6 still leads but shifting to animated/meme formats (SuperOops 682K, "GTA 5 vs GTA 6!" 21K on a 5-sub channel).
+- "Important GTA 6 Experiment" (Ninye 6.3M subs) 365K: experiment/test format, like our physics idea.
+- "Strongest GTA 6 NPC" (Asmongold Shorts) 167K, 363 comments: NPC strength/fights still hot.
+- "GTA 6 Happy Ending" now 939K (ending content stays off-limits).
+- "GTA 6 Physics" (48K-sub channel) 9K in 14 h: physics clips steady, not explosive.
+- Action: keep discovery/experiment hooks ("You can X in GTA 6?!", "I tested X in GTA 6"). Kayak-on-land fits.
+
+## 28 Nov 12:51 UTC (vidiq_trending_videos, Shorts, "GTA 6", since 25 Nov, recentVph)
+- "Suspension Test: GTA 6 VS GTA 5" (Game Forensics, 119K subs) 3.2M in ~32 h, 10 s, 109K vph. Test/experiment format is the top Short right now.
+- "Important GTA 6 Experiment" (Ninye) 1.8M, 56 s. "GTA 5 vs GTA 6" 323K on a 1K-sub channel; "Tank GTA 6 vs GTA 5" 106K; "Convertible Comparison" 36K on 3.5K subs.
+- "Glitch Lucia GTA 6" 47K on a 1.2K-sub channel (11 s, 10% engagement): glitches still pull.
+- Memes/skits ("GTA 6 vs Girlfriend", "so... basically GTA 6") strong on big channels.
+- Action: physics-test Short (story-physics-tested) fits the #1 format; keep "test"/"experiment" titles. Car-flip glitch preview also fits "glitch".
+- Balance 1,555 credits (renews 18 Dec). Today: trends 5 + voiceover 28 = 33.
+
+## 29 Nov 12:51 UTC (vidiq_trending_videos, Shorts, "GTA 6", since 27 Nov, recentVph)
+- GLITCHES now #1: "Glitch Lucia GTA 6" (Anto2PR, 1.2K subs) 6.47M in ~38 h, 11 s, 181K vph; same channel's follow-ups 343K / 257K / 51K. Short (10-15 s) glitch clips with a plain title are exploding.
+- "Suspension Test: GTA 6 VS GTA 5" now 5.7M (test/experiment format still strong).
+- Memes on big channels (GelNox 230K, 7 s). "GTA 6 Punishes You" morality-system explainer 25K.
+- Action: prioritise short glitch clips (10-15 s) and plain "Glitch ... GTA 6" titles; our car-flip and cop-car glitch posts fit. Keep test/experiment format.
+- Balance 1,540 (renews 18 Dec). Today: snapshot 5 + trends 5 = 10.
+
+## 30 Nov 12:53 UTC (vidiq_trending_videos, Shorts, "GTA 6", since 28 Nov, recentVph)
+- "GTA 6 Graphics CONTROVERSY" (1.47M-sub channel) 592K in ~11 h, 24 s, 71K vph: graphics debate is today's hot topic.
+- "Did you know gta 6" on a 436-sub channel: 365K, 28 s, 20K vph. "Did you know" facts work even for tiny channels (our fact format).
+- Glitch Lucia follow-up now 668K; glitches still strong. Memes/parodies (Indian version, Roblox, Arthur Morgan hat) steady.
+- Action: next narrated pieces = "Did you know..." facts (verified on-screen) and glitches. Avoid speculation on graphics controversy (needs verified claims).
+- Balance 1,502 (renews 18 Dec). Today: snapshot 5 + trends 5 = 10.
+
+## 1 Dec 12:52 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 28 Nov)
+- "Glitch Lucia GTA 6" keeps dominating: 1.13M (4.5K-sub channel, 11-14 s), plus copies at 198K / 165K / 18K. Short glitch loops still #1.
+- "Did you know gta 6": 800K on an 852-sub channel (28 s). Fact format keeps winning for tiny channels.
+- "GTA 6 Graphics CONTROVERSY" 2.5M (big creator, 24 s). Still avoid unless claims are verifiable.
+- "GTA 6 Best Outfits!" 205K on a 25-sub channel (58 s): outfit/customisation compilations work.
+- GTA 5 vs GTA 6 comparisons (physics, falling): 20-46K each, 11-15 s.
+- Action: next narrated batch = 1 "did you know" (story/lore allowed now) + 1 glitch Short; consider an outfits compilation from stream footage. Keep Shorts 11-25 s.
+- vidIQ balance: 1,492 credits (1,362 renewable + 130 add-on), renews 18 Dec.
+
+## 2 Dec 12:52 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 30 Nov)
+- Big creators crossing over: GothamChess "GOTHAM IN GTA 6" 848K (14 s), im_siowei 451K, Greg Renko "GTA 5 vs GTA 6" 75K.
+- Tips/settings rising: "Dicas GTA 6" (BR, wanted-level tips) 413K; "Best Aim Settings GTA 6" 20K on 15K-sub channel; "Stop Rushing GTA 6" 18.7K (high engagement 7%).
+- GTA 5 vs GTA 6 detail comparisons keep working for tiny channels (shooting details 21.6K on 36 subs; comparison 23K on 257 subs).
+- Glitch Lucia copies still pulling 160K.
+- Action: a narrated "GTA 5 vs GTA 6" detail Short (needs our own clean GTA 6 footage of bullet/glass/water details) and a "tips you missed" Short are the best next formats. Avoid graphics controversy.
+
+## 3 Dec 12:52 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 1 Dec)
+- Comparisons dominate: "GTA 6 vs GTA SAN ANDREAS" 540K (12 s, 32K-sub channel); "GTA 6 vs GTA 5 main characters" 1.58M (big creator); details/water-physics comparisons 20-255K even on 4-21 sub channels.
+- Tips keep growing: "Dicas GTA 6" now 1.09M; wanted-system tips 90K.
+- Music/radio: "Best song in GTA 6" 97K, "GTA 6 the SOUND" 31K -> radio/soundtrack moments are a new angle.
+- Endings: "GTA 6 Ending" 4.5K in 4 h with 22% engagement (comments!) -> ending/spoiler posts drive comments.
+- Action: (1) narrated "GTA 6 vs GTA 5/San Andreas" detail Short needs both-game footage (we only have GTA 6; skip unless legal source), (2) short "white room" mystery Short, (3) radio/song moments from streams.
+- vidIQ balance: 1,439 credits (renews 18 Dec).
+
+## 4 Dec 12:52 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 2 Dec, all languages)
+- Comparisons still lead: "Physics Comparison: GTA 6 VS GTA 5" 104K (41 s, 128K-sub channel, 4.7K vph); "GTA 4 vs GTA 6" 12.8K on a 46-sub channel; "GTA 5 Vs GTA 6" 30.8K (FR, 10 s).
+- Memes and bugs work on tiny channels: "GTA 6 MEMES" 20K on 836 subs (11 s, 10% engagement); "BUGS IN GTA 6" 26K (14 s).
+- Comment bait: "comment GTA 6" 21K views with 2,099 comments (17 s), so an ending question drives comments.
+- Culture-war takes ("Gta 6 Is Woke?" 404K) are big but opinion-based; skip (not verifiable footage).
+- Russian "wires in GTA 6" / "fight in the ghetto" detail and fight clips 11-24K: detail + fight formats keep working.
+- Action: glitch/bug Shorts (11-15 s) and fight clips from streams; end every Short with a direct question. Comparisons still need legal GTA 5 footage (skip).
+- vidIQ balance: 1,429 credits (1,299 renewable + 130 add-on), renews 18 Dec. Today: trends 5.
+
+## 5 Dec 12:52 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 3 Dec, all languages)
+- Comparisons still top: Edzio "GTA 5 vs GTA 6" 357K in a day (22 s, 1.28M subs); "Physics Comparison: GTA 6 VS GTA 5" now 227K; "RUNNING IN GTA 5 VS GTA 6" 42K (9 s).
+- Rare cars / discoveries: RU "2 rare cars in GTA 6" 261K (58 s, 8.9K subs). Discovery Shorts with a specific item keep breaking out for small channels.
+- Memes: "GTA 6 MEMES" now 258K on an 836-sub channel (11 s, 336 comments) - short meme edits keep compounding.
+- Nostalgia: "San Andreas hood in GTA 6" 20K on 1.4K subs -> our DarkViperAU "get on the damn train" clip (out 13:30 IG today) fits this angle.
+- PC port news (RU) 404K: news, skip (unverified for us).
+- Action: (1) "rare car" / hidden-vehicle discovery Shorts from stream clips; (2) keep 9-15 s glitch/meme reactions; (3) San Andreas nostalgia angle in captions. Comparisons still need legal GTA 5 footage (skip).
+- vidIQ balance: 1,419 credits (1,289 renewable + 130 add-on), renews 18 Dec. Today: user_videos 5 (00:50) + trends 5 = 10.

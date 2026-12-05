@@ -1,0 +1,78 @@
+{
+  "id": "max-rideshare-fight-suspended",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/62436206__SmokyToughWallabyVoteNay-6Plnj8miIIdEfjU7.mp4",
+  "source_url": "https://www.twitch.tv/maximilian_dood/clip/SmokyToughWallabyVoteNay-6Plnj8miIIdEfjU7",
+  "creator": "maximilian_dood",
+  "hook": "SHE GOT *SUSPENDED* FROM GTA 6 UBER",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 12.0,
+      "end": 30.0,
+      "x": 0.52
+    },
+    {
+      "start": 30.0,
+      "end": 36.0,
+      "x": 1.0
+    }
+  ],
+  "facecam": [
+    0.012,
+    0.75,
+    0.24,
+    0.23
+  ],
+  "facecam_h": 640,
+  "gzoom": 1.08,
+  "burn_captions": false,
+  "words": [
+    [
+      "Those",
+      30.4,
+      30.9
+    ],
+    [
+      "are",
+      30.9,
+      31.4
+    ],
+    [
+      "about",
+      31.4,
+      31.5
+    ],
+    [
+      "to",
+      31.5,
+      31.6
+    ],
+    [
+      "get",
+      31.6,
+      31.8
+    ],
+    [
+      "ugly",
+      31.8,
+      32.3
+    ]
+  ],
+  "cover_at": 9.5,
+  "captions": {
+    "instagram": "Lucia tried to get in her ride... the driver fought her, threw her out and drove off. Then the app SUSPENDED HER 😭🚗 Who was wrong here? 👇\n🎥 @maximilian_dood on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Fight #Lucia #MaximilianDood",
+    "tiktok": "She got suspended from GTA 6 Uber 😭🚗 Who was wrong? #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Fight",
+    "youtube_title": "She Got SUSPENDED From GTA 6 Uber 😭 #Shorts",
+    "youtube_shorts": "The driver threw Lucia out of her own ride... and then RydeMe suspended HER 😭 Who was wrong? Clip: Maximilian_DOOD on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Fight #Shorts"
+  },
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ]
+}

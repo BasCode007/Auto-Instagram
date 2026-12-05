@@ -1,0 +1,768 @@
+# Post log
+
+Every post that went out. Newest first.
+
+| Date (local) | Time | Platform | Clip / post | Caption (first line) | Credit | Link |
+|---|---|---|---|---|---|---|
+| 2026-11-19 | 16:45 AEDT | Instagram Reels (@vicecityreplayz2026) | peanut-robbed-for-a-chain | scheduled via vidIQ | creator credit | postId e1df3ff2-c907-4c03-b595-9ad4ee56b5af |
+| 2026-11-19 | 17:15 AEDT | Instagram Reels (@vicecityreplayz2026) | kai-first-time-gta6 | scheduled via vidIQ | creator credit | postId d3dcedb8-0087-4772-a9aa-8fa33d6aa10c |
+| 2026-11-19 | 17:45 AEDT | Instagram Reels (@vicecityreplayz2026) | peanut-in-the-clink | scheduled via vidIQ | creator credit | postId e0aa80bf-adb5-41da-9b6f-953e8876d28e |
+| 2026-11-19 | 18:15 AEDT | Instagram Reels (@vicecityreplayz2026) | lacy-map-first-look | scheduled via vidIQ | creator credit | postId 46eb2cf8-cc2b-4e5d-909d-e97f46519686 |
+| 2026-11-19 | 18:45 AEDT | Instagram Reels (@vicecityreplayz2026) | peanut-dirt-bike-race | scheduled via vidIQ | creator credit | postId 7b960fbe-d270-4aff-b9b3-05a6b7c75f19 |
+| 2026-11-19 | 19:15 AEDT | Instagram Reels (@vicecityreplayz2026) | xqc-bbq-minigame | scheduled via vidIQ | creator credit | postId 0cc56c30-6625-4ba9-969d-bf0906dd4e43 |
+| 2026-11-19 | 19:45 AEDT | Instagram Reels (@vicecityreplayz2026) | peanut-flat-pack-furniture | scheduled via vidIQ | creator credit | postId 4ac3089f-96bb-49aa-8960-c10253e40c24 |
+| 2026-11-19 | 20:15 AEDT | Instagram Reels (@vicecityreplayz2026) | speed-home-gym-pullups | scheduled via vidIQ | creator credit | postId 5699a811-552a-4285-b10f-aae32e7dd110 |
+| 2026-11-19 | 20:45 AEDT | Instagram Reels (@vicecityreplayz2026) | peanut-return-policy | scheduled via vidIQ | creator credit | postId 50bf74f5-648e-4a72-b3e3-7cbe33b2f851 |
+| 2026-11-19 | 21:15 AEDT | Instagram Reels (@vicecityreplayz2026) | xqc-mirror-shave | scheduled via vidIQ | creator credit | postId a32e7dca-af25-4c35-8038-0acc61d1a10a |
+| 2026-11-19 | 17:40 AEDT | TikTok (Vice City Replayz) | tg-bridge-chase | scheduled via vidIQ | creator credit | batch 2 |
+| 2026-11-19 | 18:40 AEDT | TikTok (Vice City Replayz) | peanut-pool-minigame | scheduled via vidIQ | creator credit | batch 2 |
+| 2026-11-19 | 19:40 AEDT | TikTok (Vice City Replayz) | tg-paradise-taxi | scheduled via vidIQ | creator credit | batch 2 |
+| 2026-11-19 | 20:40 AEDT | TikTok (Vice City Replayz) | lacy-snake-dolores | scheduled via vidIQ | creator credit | batch 2 |
+| 2026-11-19 | ~13:00 AEDT | YouTube Shorts (Vice City Replayz) | peanut-bank-account | Trying to open a bank account (posted by hand) | @theburntpeanut | https://youtube.com/shorts/aYvcVHQBj0k |
+| 2026-11-19 | 13:10 AEDT (goes public) | YouTube Shorts (Vice City Replayz) | kai-first-time-gta6 | Kai Cenat starts GTA 6 for the first time | @kaicenat | https://www.youtube.com/watch?v=YRQ0j_Sp3ro |
+| 2026-11-19 | 13:40 AEDT (goes public) | YouTube Shorts (Vice City Replayz) | lacy-map-first-look | First look at the full GTA 6 map | @lacy | https://www.youtube.com/watch?v=Kb7ST4aOD5U |
+| 2026-11-19 | 15:05 AEDT (goes public) | YouTube Shorts (Vice City Replayz) | xqc-mirror-shave | You can shave Jason in GTA 6 | @xqc | refused: YouTube daily upload limit, retry 20 Nov |
+| 2026-11-19 | 14:10 AEDT (goes public) | YouTube Shorts (Vice City Replayz) | tg-bridge-chase | GTA 6 chases are insane | @typicalgamer | https://www.youtube.com/watch?v=tNmV6Xw1DJQ |
+| 2026-11-19 | 17:05 AEDT (goes public) | YouTube Shorts (Vice City Replayz) | lacy-cops-know-outfit | GTA 6 cops remember your outfit | @lacy | refused: YouTube daily upload limit, retry 20 Nov |
+| 2026-11-19 | 14:40 AEDT (goes public) | YouTube Shorts (Vice City Replayz) | tg-pet-the-dog | You can pet the dog in GTA 6 | @typicalgamer | https://www.youtube.com/watch?v=ZmUVjdNzp2A |
+| 2026-11-19 | 15:10 AEDT (goes public) | YouTube Shorts (Vice City Replayz) | xqc-gym-squats | GTA 6 has a gym minigame | @xqc | https://www.youtube.com/watch?v=A16W9uUJ0go |
+| 2026-11-19 | 15:40 AEDT (goes public) | YouTube Shorts (Vice City Replayz) | tg-only-9-percent | He's only 9% through GTA 6 | @typicalgamer | https://www.youtube.com/watch?v=XxWs4Yec8UI |
+| 2026-11-19 | 16:10 AEDT (goes public) | YouTube Shorts (Vice City Replayz) | tg-fix-up-the-house | You can fix up Jason's house in GTA 6 | @typicalgamer | https://www.youtube.com/watch?v=5vdqdrLQMBI |
+| 2026-11-19 | 16:40 AEDT (goes public) | YouTube Shorts (Vice City Replayz) | tg-paradise-taxi | You can call a taxi in GTA 6 | @typicalgamer | https://www.youtube.com/watch?v=qNGC-ZHKJiQ |
+| 2026-11-19 | 03:12 AEDT | TikTok (Vice City Replayz) | lacy-map-first-look | First look at the full GTA 6 map | @lacy | https://www.tiktok.com/@vicecityreplayzvi/video/7709548825223908629 |
+| 2026-11-19 | 04:40 AEDT | TikTok (Vice City Replayz) | kai-first-time-gta6 | Kai Cenat starts GTA 6 for the first time | @kaicenat | https://www.tiktok.com/@vicecityreplayzvi/video/7709567664884108562 |
+| 2026-11-19 | 06:10 AEDT | TikTok (Vice City Replayz) | xqc-mirror-shave | You can shave Jason in GTA 6 | @xqc | https://www.tiktok.com/@vicecityreplayzvi/video/7709590859775315220 |
+| 2026-11-19 | 07:40 AEDT | TikTok (Vice City Replayz) | tg-pet-the-dog | You can pet the dog in GTA 6 | @typicalgamer | https://www.tiktok.com/@vicecityreplayzvi/video/7709614050312850708 |
+| 2026-11-19 | 09:10 AEDT | TikTok (Vice City Replayz) | lacy-cops-know-outfit | GTA 6 cops remember your outfit | @lacy | https://www.tiktok.com/@vicecityreplayzvi/video/7709637226774154504 |
+| 2026-11-19 | 10:40 AEDT | TikTok (Vice City Replayz) | tg-fix-up-the-house | You can fix up Jason's house in GTA 6 | @typicalgamer | https://www.tiktok.com/@vicecityreplayzvi/video/7709660466062085397 |
+| 2026-11-20 | 07:05 AEDT | Instagram (@vicecityreplayz2026) | peanut-wins-street-race | Peanut won his first street race | @theburntpeanut | scheduled via vidIQ (post e1c8c22d) |
+| 2026-11-20 | 07:20 AEDT | TikTok (Vice City Replayz) | peanut-wins-street-race | Peanut won his first street race | @theburntpeanut | scheduled via vidIQ (post e1c8c22d) |
+| 2026-11-20 | 07:35 AEDT | Instagram (@vicecityreplayz2026) | lacy-alligator-wasted | Lacy tried to fight an alligator in GTA 6 | @lacy | scheduled via vidIQ (post 46921ac5) |
+| 2026-11-20 | 08:50 AEDT | TikTok (Vice City Replayz) | lacy-alligator-wasted | Lacy tried to fight an alligator in GTA 6 | @lacy | scheduled via vidIQ (post 46921ac5) |
+| 2026-11-20 | 08:05 AEDT | Instagram (@vicecityreplayz2026) | peanut-polite-carjacking | Peanut is the politest car thief in GTA 6 | @theburntpeanut | scheduled via vidIQ (post 774f3744) |
+| 2026-11-20 | 10:20 AEDT | TikTok (Vice City Replayz) | peanut-polite-carjacking | Peanut is the politest car thief in GTA 6 | @theburntpeanut | scheduled via vidIQ (post 774f3744) |
+| 2026-11-20 | 08:35 AEDT | Instagram (@vicecityreplayz2026) | lacy-snake-dolores | Jason has a pet snake named Dolores | @lacy | scheduled via vidIQ (post 642382d0) |
+| 2026-11-20 | 09:05 AEDT | Instagram (@vicecityreplayz2026) | peanut-pool-minigame | You can play pool in GTA 6 | @theburntpeanut | scheduled via vidIQ (post 42b40fa0) |
+| 2026-11-20 | 09:35 AEDT | Instagram (@vicecityreplayz2026) | lacy-hat-glasses-disguise | GTA 6 has disguises | @lacy | scheduled via vidIQ (post 09b34adb) |
+| 2026-11-20 | 11:50 AEDT | TikTok (Vice City Replayz) | lacy-hat-glasses-disguise | GTA 6 has disguises | @lacy | scheduled via vidIQ (post 09b34adb) |
+| 2026-11-20 | 10:05 AEDT | Instagram (@vicecityreplayz2026) | peanut-bank-account | You need a bank account in GTA 6 | @theburntpeanut | scheduled via vidIQ (post 4ec07f3d) |
+| 2026-11-20 | 13:20 AEDT | TikTok (Vice City Replayz) | peanut-bank-account | You need a bank account in GTA 6 | @theburntpeanut | scheduled via vidIQ (post 4ec07f3d) |
+| 2026-11-20 | 10:35 AEDT | Instagram (@vicecityreplayz2026) | lacy-fridge | Jason's fridge is too real | @lacy | scheduled via vidIQ (post 3d50cd0d) |
+| 2026-11-20 | 14:50 AEDT | TikTok (Vice City Replayz) | lacy-fridge | Jason's fridge is too real | @lacy | scheduled via vidIQ (post 3d50cd0d) |
+| 2026-11-20 | 11:05 AEDT | Instagram (@vicecityreplayz2026) | peanut-ammu-nation | Ammu-Nation is back in GTA 6 | @theburntpeanut | scheduled via vidIQ (post 8851237c) |
+| 2026-11-20 | 11:35 AEDT | Instagram (@vicecityreplayz2026) | lacy-cops-know-outfit | GTA 6 cops remember your outfit | @lacy | scheduled via vidIQ (post 01540ef0) |
+| 2026-11-20 | 12:05 AEDT | Instagram (@vicecityreplayz2026) | lacy-shoe-store | GTA 6 has real shoe stores | @lacy | scheduled via vidIQ (post 85c9e330) |
+| 2026-11-20 | 16:20 AEDT | TikTok (Vice City Replayz) | lacy-shoe-store | GTA 6 has real shoe stores | @lacy | scheduled via vidIQ (post 85c9e330) |
+| 2026-11-20 | 12:35 AEDT | Instagram (@vicecityreplayz2026) | peanut-please-dont-see-me | Peanut begging not to get caught in GTA 6 | @theburntpeanut | scheduled via vidIQ (post bc13d0a1) |
+| 2026-11-20 | 17:50 AEDT | TikTok (Vice City Replayz) | peanut-please-dont-see-me | Peanut begging not to get caught in GTA 6 | @theburntpeanut | scheduled via vidIQ (post bc13d0a1) |
+| 2026-11-20 | 13:05 AEDT | Instagram (@vicecityreplayz2026) | peanut-swat-raid | Peanut walked into a SWAT raid in GTA 6 | @theburntpeanut | scheduled via vidIQ (post 8b79932c) |
+| 2026-11-20 | 19:20 AEDT | TikTok (Vice City Replayz) | peanut-swat-raid | Peanut walked into a SWAT raid in GTA 6 | @theburntpeanut | scheduled via vidIQ (post 8b79932c) |
+| 2026-11-20 | 13:35 AEDT | Instagram (@vicecityreplayz2026) | fact-scooter-bros-app | Did you know GTA 6 delivers your car? | @theburntpeanut | scheduled via vidIQ (post 1f5ab2d8) |
+| 2026-11-20 | 20:50 AEDT | TikTok (Vice City Replayz) | fact-scooter-bros-app | Did you know GTA 6 delivers your car? | @theburntpeanut | scheduled via vidIQ (post 1f5ab2d8) |
+| 2026-11-20 | 14:35 AEDT | Instagram (@vicecityreplayz2026) | peanut-official-business | "Ma'am, I need this car. Official business." | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-20 | 22:20 AEDT | TikTok (Vice City Replayz) | peanut-official-business | "Ma'am, I need this car. Official business." | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-20 | 14:30 AEDT | YouTube (Vice City Replayz) | peanut-robbed-for-a-chain | Peanut robbed a store just to afford a chain in GTA 6 | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-20 | 15:30 AEDT | YouTube (Vice City Replayz) | peanut-return-policy | Peanut tried to return his shopping in GTA 6 | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-20 | 15:05 AEDT | Instagram (@vicecityreplayz2026) | fact-phone-key-cloner | Did you know your GTA 6 phone steals cars? | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-20 | 15:00 AEDT | YouTube (Vice City Replayz) | fact-phone-key-cloner | Your GTA 6 phone has a key cloner that steals cars | @theburntpeanut | https://www.youtube.com/watch?v=1bGHQyGr6Rc |
+| 2026-11-21 | 12:05 AEDT | Instagram (@vicecityreplayz2026) | peanut-randy-voicemail | Pick up the phone, Randy | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 12:15 AEDT | YouTube (Vice City Replayz) | peanut-randy-voicemail | Pick up the phone, Randy | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 12:20 AEDT | TikTok (Vice City Replayz) | peanut-randy-voicemail | Pick up the phone, Randy | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 12:35 AEDT | Instagram (@vicecityreplayz2026) | fact-car-stat-card | Did you know every GTA 6 car has a stat card? | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 12:45 AEDT | YouTube (Vice City Replayz) | fact-car-stat-card | Did you know every GTA 6 car has a stat card? | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 13:50 AEDT | TikTok (Vice City Replayz) | fact-car-stat-card | Did you know every GTA 6 car has a stat card? | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 13:05 AEDT | Instagram (@vicecityreplayz2026) | speed-mike-tyson-bouncer | Speed thinks this bouncer is Mike Tyson | @ishowspeed | scheduled via vidIQ |
+| 2026-11-21 | 13:15 AEDT | YouTube (Vice City Replayz) | speed-mike-tyson-bouncer | Speed thinks this bouncer is Mike Tyson | @ishowspeed | scheduled via vidIQ |
+| 2026-11-21 | 13:35 AEDT | Instagram (@vicecityreplayz2026) | fact-hunger | Did you know you can get hungry in GTA 6? | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 13:45 AEDT | YouTube (Vice City Replayz) | fact-hunger | Did you know you can get hungry in GTA 6? | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 15:20 AEDT | TikTok (Vice City Replayz) | fact-hunger | Did you know you can get hungry in GTA 6? | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 14:05 AEDT | Instagram (@vicecityreplayz2026) | speed-pool-rules | Speed vs the GTA 6 pool table | @ishowspeed | scheduled via vidIQ |
+| 2026-11-21 | 14:15 AEDT | YouTube (Vice City Replayz) | speed-pool-rules | Speed vs the GTA 6 pool table | @ishowspeed | scheduled via vidIQ |
+| 2026-11-21 | 16:50 AEDT | TikTok (Vice City Replayz) | speed-pool-rules | Speed vs the GTA 6 pool table | @ishowspeed | scheduled via vidIQ |
+| 2026-11-21 | 19:05 AEDT | Instagram (@vicecityreplayz2026) | fact-buckme-interest | Did you know GTA 6 has a bank app that pays interest? | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 19:15 AEDT | YouTube (Vice City Replayz) | fact-buckme-interest | Did you know GTA 6 has a bank app that pays interest? | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 20:00 AEDT | TikTok (Vice City Replayz) | fact-buckme-interest | Did you know GTA 6 has a bank app that pays interest? | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 19:35 AEDT | Instagram (@vicecityreplayz2026) | lacy-freed-cows-trampled | Lacy tried to free the cows | @lacy | scheduled via vidIQ |
+| 2026-11-21 | 19:45 AEDT | YouTube (Vice City Replayz) | lacy-freed-cows-trampled | Lacy tried to free the cows | @lacy | scheduled via vidIQ |
+| 2026-11-21 | 21:30 AEDT | TikTok (Vice City Replayz) | lacy-freed-cows-trampled | Lacy tried to free the cows | @lacy | scheduled via vidIQ |
+| 2026-11-21 | 21:35 AEDT | Instagram (@vicecityreplayz2026) | peanut-skunk-ape | Peanut saw Bigfoot in GTA 6 | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 21:45 AEDT | YouTube (Vice City Replayz) | peanut-skunk-ape | Peanut saw Bigfoot in GTA 6 | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 23:00 AEDT | TikTok (Vice City Replayz) | peanut-skunk-ape | Peanut saw Bigfoot in GTA 6 | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 22:05 AEDT | Instagram (@vicecityreplayz2026) | peanut-golf-cart-heist | Peanut stole a golf cart | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 22:15 AEDT | YouTube (Vice City Replayz) | peanut-golf-cart-heist | Peanut stole a golf cart | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 00:30 AEDT | TikTok (Vice City Replayz) | peanut-golf-cart-heist | Peanut stole a golf cart | @theburntpeanut | scheduled via vidIQ |
+| 2026-11-21 | 22:35 AEDT | Instagram (@vicecityreplayz2026) | lacy-downtime-rant | Lacy vs GTA 6 downtime | @lacy | scheduled via vidIQ |
+| 2026-11-21 | 22:45 AEDT | YouTube (Vice City Replayz) | lacy-downtime-rant | Lacy vs GTA 6 downtime | @lacy | scheduled via vidIQ |
+| 2026-11-21 | 02:00 AEDT | TikTok (Vice City Replayz) | lacy-downtime-rant | Lacy vs GTA 6 downtime | @lacy | scheduled via vidIQ |
+| 2026-11-22 | 04:05 AEDT | YouTube (Vice City Replayz) | story-skunk-ape | There's A Bigfoot Hiding In GTA 6?! | @theburntpeanut | scheduled via vidIQ (narrated story test) |
+| 2026-11-22 | 14:05 AEDT | Instagram (@vicecityreplayz2026) | loserfruit-infinite-apples | GTA 6 has infinite apples?! | @loserfruit | scheduled via vidIQ |
+| 2026-11-22 | 14:35 AEDT | TikTok (Vice City Replayz) | loserfruit-infinite-apples | GTA 6 has infinite apples?! | @loserfruit | scheduled via vidIQ |
+| 2026-11-22 | 14:35 AEDT | Instagram (@vicecityreplayz2026) | fact-47k-car | $47,000 on ONE car in GTA 6?! | (none) | scheduled via vidIQ |
+| 2026-11-22 | 16:05 AEDT | TikTok (Vice City Replayz) | fact-47k-car | $47,000 on ONE car in GTA 6?! | (none) | scheduled via vidIQ |
+
+## 22 Nov 13:50 UTC round
+- Live: OhnePixel (VOD 2937242599) scanned 0:00-1:20. Mostly chat trivia, nothing usable. Others live were sub-only or non-English.
+- Twitch top clips (24 h): Speed "slaps a delusional NPC" → built `speed-delusional-npc` (reaction, 33 s), sent for preview. Lacy "best driver" chase (heavy swearing, weak) and xQc crash clip (club footage + error screen) skipped.
+- Skipped for rules: Kai strip-club clip, Jynxzi sock/Lucia clips, every "ending/finale" clip (spoilers).
+- Counts awaiting approval: reactions 4 (Speed x3, CaseOh), narrated 0, fact 0.
+
+## 22 Nov 14:50 UTC round
+- Live: no new big English GTA 6 streams with public VODs (OhnePixel already scanned last round).
+- Twitch top clips (24 h), reviewed 5: built `peanut-canal-teeter` (reaction, 31 s, Peanut "still falls in"), sent for preview.
+- Skipped: Peanut monkey clip (dark, story scene), OhnePixel "instant karma" (night, too dark), Kai NPC clip (crude), Ludwig "side gig" (same traffic footage as the insurance-fraud lead).
+- Awaiting approval: reactions 5 (Speed x3, CaseOh, Peanut canal), narrated 0, fact 0.
+
+## 22 Nov 15:50 UTC round
+- vidIQ balance: 1,694 credits (1,564 renewable + 130 add-on), renews 18 Dec. Nothing spent since the morning check.
+- Live: only OhnePixel among big English channels (scanned already); the rest are non-English.
+- Category top clips (24 h): downloaded 4 new ones, none usable. Ludwig "highlights" is the same barber scene plus the map menu. WoolieVersus "QA POWERRR" (fence glitch) and Quin69 (night race) are too dark. Carola "timing" is all loading screens.
+- Awaiting approval: reactions 5, narrated 0, fact 0.
+
+## 22 Nov 16:50-21:50 UTC
+- Worker restarts cut off the 16:50-20:50 rounds before anything was done, so the YouTube queue slipped.
+- 21:52: published the apples Short to YouTube: https://www.youtube.com/watch?v=OaGbXLtDxto
+- Re-planned: the $47K car Short goes at the 22:50 round; Funniest Moments #1 moves to 23 Nov 17:50 (one YouTube upload an hour, long-form in prime time).
+
+## 22 Nov 22:50-23:50 UTC
+- The 22:50 round was lost to another worker restart. 23:50 falls outside the YouTube window, so the $47K car Short moves to 23 Nov 16:50 and Funniest #1 to 23 Nov 18:50.
+
+## 23 Nov 00:50 UTC round
+- Daily YouTube check (vidiq_user_videos, 5 credits): see performance.md.
+
+## 23 Nov 01:00-03:00 UTC
+- Owner: "Yes to all 5". Uploaded all 5 reaction Shorts to vidIQ and scheduled them for Instagram and TikTok (13-14 hashtags each, game-first captions):
+  - IG: NPC 04:30, Peanut canal 05:30, Lewis Hamilton 06:30, bridge jump 07:30, CaseOh drive-thru 08:30
+  - TT: 08:45, 10:15, 11:45, 13:15, 14:45
+  - Times were spaced out per vidIQ's pacing warnings.
+- YouTube drafts are ready, with game-first titles. Each one is published at its round (see queue_22nov.json): today 16:50 car fact, 17:50 NPC, 18:50 Funniest #1, 19:50 Peanut canal; 24 Nov 16:50 Lewis Hamilton, 17:50 bridge jump, 18:50 CaseOh.
+
+## 23 Nov ~04:00 UTC (owner: "keep making more clips")
+- Scraped top 24 h clips from 10 big channels and downloaded 8. Built `speed-ufo-alien` (reaction, 31 s: UFO beam, then the alien body; a side easter egg) and sent it for preview.
+- Skipped: CaseOh nude-NPC door scene and the story cutscene at the beach; Speed "human pig" (sexual jokes, dark); Peanut scooter app and heist (weak or dark); xQc camera roll (photo of a sunbathing woman).
+- make_clip: new `burn_captions: false` keeps the words for swear muting when the clip already has the streamer's own captions.
+- Bridge-jump Short had 2 unmuted swears (no transcript at cut time). Re-rendered with mutes, uploaded (a2023c00), swapped into the scheduled IG 07:30/TT 13:15 post and the YouTube draft.
+
+## 23 Nov 04:50 UTC round
+- NPC Short live on Instagram: https://www.instagram.com/reel/DgEhoAFEmLY/
+- Live: moistcr1tikal is on GTA 6 with a public VOD (2937957915), scan running in the background. xQc is "beating the game", so his scan is skipped for story spoilers.
+- Category clips: Jerma (unclear trunk scene) skipped. BauPenner "Crash Power" (German audio): car flips into a parking garage at 01:23:3x in the clip; possible narrated crash-physics Short (game audio 0).
+
+## 23 Nov 05:50 UTC round
+- Peanut canal Reel live: https://www.instagram.com/reel/DgEofiDEjkj/
+- The moistcr1tikal scan was killed by a worker restart. Restarted it detached (setsid) so it survives.
+
+## 23 Nov 06:50 UTC round
+- moistcr1tikal VOD 2937957915: the full-stream scan kept dying on worker restarts, so it now runs in 45-min chunks. Chunk 0:00-0:45 reviewed: nothing usable. Most of it is night driving or map screens; the "ghost attack" moment (0:40:34) is too dark and its in-game subtitles contain a slur; the bike road-rage moment (0:27) is weak and dark. Next round: 0:45-1:30.
+
+## 23 Nov 07:50 UTC round
+- moistcr1tikal 0:45-1:30 scanned. Built `moist-scooter-crash` (reaction, 31 s, 0:56:42-0:57:13): e-scooter wipeout, then he takes a stranger's motorbike. Sent for preview. Skipped mission dialogue with drug references (1:12) and night scenes.
+- Next round: 1:30-2:15.
+
+## 23 Nov 08:50 UTC round
+- moistcr1tikal 1:30-2:15 scanned. Built `moist-npc-chase` (reaction, 36 s, 1:36:26-1:36:41 + 1:37:01-1:37:22): he slaps a pushy NPC, then she sprints after his SUV through traffic. Sent for preview. Skipped mission cutscenes (1:44, 1:54) and the vaping line (1:41).
+- Awaiting approval: speed-ufo-alien, moist-scooter-crash, moist-npc-chase (3 reactions, 0 narrated, 0 fact).
+- Next: 2:15-3:50.
+
+## 23 Nov 09:50-10:50 UTC
+- 09:50 round lost: the auto-mode safety check returned no verdict.
+- 10:50: moistcr1tikal 2:15-3:00 scanned. Built `moist-flipped-car-fight` (reaction, 33 s, 2:35:51-2:36:24): flipped car, a random NPC attacks him, he takes her truck. Sent for preview. The rest is mission dialogue and menus.
+- Awaiting approval: speed-ufo-alien, moist-scooter-crash, moist-npc-chase, moist-flipped-car-fight (4 reactions, 0 narrated, 0 fact).
+
+## 23 Nov 11:50 UTC round
+- moistcr1tikal 3:00-3:50 scanned: all night races and missions (too dark). VOD done; 3 Shorts came from it.
+- Awaiting approval: 4 reactions (Speed UFO/alien, Charlie scooter crash, NPC chase, flipped-car fight), 0 narrated, 0 fact.
+approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-flipped-car-fight
+
+## 23 Nov 16:50-21:50 UTC
+- Publishing now needs the owner to approve each post in the app. Two attempts (16:50, 17:50) closed unanswered. Held all posts and asked the owner.
+- YouTube queue moved one day: 24 Nov 16:50 car fact, 17:50 NPC, 18:50 Funniest #1, 19:50 Peanut canal; 25 Nov Lewis Hamilton, bridge jump, CaseOh. The batch-2 IG/TT drafts (UFO plus 3 moistcr1tikal) still need scheduling.
+
+## 23 Nov 22:06 UTC (owner: "post now")
+- YouTube: $47K car Short live https://www.youtube.com/watch?v=oFHigz-Igp8; NPC Short live https://www.youtube.com/watch?v=V_BuSFIgPm0
+- Batch-2 scheduled on IG/TT: UFO IG 22:30/TT 22:45; scooter IG 23:30/TT 00:15; NPC chase IG 00:30/TT 01:45; flipped car IG 01:30/TT 03:15.
+- Remaining YouTube: Peanut canal 24 Nov 16:50, Funniest #1 24 Nov 18:50; Lewis/bridge/CaseOh 25 Nov.
+- 22:50: UFO Short live on IG (https://www.instagram.com/reel/DgGdOD9FUbo/) and TikTok. YouTube drafts made for UFO and the 3 moistcr1tikal clips. YouTube plan: 24 Nov 16:50 Peanut canal, 17:50 UFO, 18:50 Funniest #1, 19:50 scooter; 25 Nov Lewis, bridge, CaseOh, NPC chase; 26 Nov 16:50 flipped car.
+
+## 23 Nov 23:50 UTC round
+- Top clips (24 h): built `speed-red-hulk` (reaction, 30 s, a red-painted NPC in a barn, "Hug" prompt) and sent it for preview. Skipped: Kai bridge clip (mostly menus), JasonTheWeen pool (dark), Peanut roof jump (ends in a death screen), xQc ending/rating clips (spoilers).
+- Live with public VODs: jynxzi (2938664561, GTA 6 day 4), zackrawrr (2938575130). Scan next round.
+
+## 24 Nov 00:50 UTC round
+- Daily YouTube check: the new Shorts are taking off (NPC 873, car 850 in under 3 h); see performance.md.
+- Jynxzi VOD 2938664561, last 45 min: nothing usable (phone texts, chat talk, story calls).
+
+## 24 Nov 01:50 UTC round
+- Category top clips: checked xQc relationship rant (off-game talk, rude), CaseOh "get away"/"nice scooter" (just driving, weak visuals), LIRIK NPC dialogue (no facecam, weak). Nothing built.
+
+## 24 Nov 02:50 UTC round
+- Peanut live VOD 2938886234, 0:00-2:32 scanned: a mystery hunt (phone "nearby scan detected", a pulsing spot under stairs, 1:42-1:45). Dark, and no payoff yet ("this does nothing"). Lead only: re-check later chunks for a reveal.
+
+## 24 Nov 03:50 UTC round
+- Peanut VOD 2938886234, 2:31-3:30: the mystery quest continues ("you need a dead body", 2:40). Time-locked side content rant at 2:39 (he just runs, then it goes dark). Car tuning at 3:21 repeats our $47K car topic. Nothing built.
+
+## 24 Nov 04:50 UTC round
+- Peanut VOD 2938886234, 3:30-4:30: gym (3:34; we already did a gym Short), vape talk (3:45, skip), mission texts. Nothing built.
+
+## 24 Nov 05:50 UTC round
+- Peanut VOD 2938886234, 4:31-5:30: hunting clues from a "serial killer" photo (water tower, junkyard). Side-quest mystery with no payoff yet, and part of a story arc (spoiler risk). Nothing built.
+
+## 24 Nov 06:50 UTC round
+- Built `speed-tv-channels` (reaction/discovery, 29 s, in-game TV channel surf) and sent for preview. Skipped Peanut jump-scare clips (dark, pause menu).
+- Awaiting approval: speed-red-hulk, speed-tv-channels (2 reactions).
+
+## 24 Nov 07:50 UTC round
+- Peanut VOD 2938886234, 5:30-7:30: story/mission dialogue and a crude line (5:57). Nothing built.
+
+## 24 Nov 08:50 UTC round
+- Category top clip: built `tminnzy-plane-jump` (reaction, 20 s, Jason jumps out of the plane, mission FAILED; 43.5K-view clip) and sent for preview. Skipped AvoidingThePuddle (relationship dialogue) and Joe Bart (mostly map).
+- Awaiting approval: speed-red-hulk, speed-tv-channels, tminnzy-plane-jump (3 reactions).
+
+## 24 Nov 10:50 UTC round
+- Top clips from Speed, Kai, Lacy, Jynxzi and StableRonaldo. Downloaded 2: Kai radio crash (mostly the radio menu, plus a drug lyric) and Speed Rocco mission (black screens, story mission). Nothing built.
+
+## 24 Nov 12:50 UTC round
+- Daily trends check (5 credits): a best-clips compilation (936K from a 133-subscriber channel) and GTA 5 vs 6 dominate. Logged in research/trends.md.
+
+## 24 Nov 13:50 UTC round
+- Built `gta6-best-clips-1` (77 s vertical compilation from 6 approved Shorts with a yellow "GTA 6 BEST CLIPS" banner) following the trend of a best-clips Short hitting 936K on a 133-subscriber channel. Sent for preview. Segments: speed-delusional-npc 6-19, moist-scooter-crash 12-24, speed-ufo-alien 12-25, moist-flipped-car-fight 4-16, moist-npc-chase 18-32, peanut-canal-teeter 18-31.4.
+
+## 24 Nov 16:50-21:50 UTC
+- No posts today: the one publish attempt (Peanut canal, 17:50) closed unanswered. YouTube queue shifted a day (25 Nov: Peanut canal, aliens, Funniest #1, scooter; 26 Nov: Lewis, bridge, CaseOh, NPC chase; 27 Nov: flipped car).
+
+## 24 Nov 22:00 UTC: long-form check-in (owner reminder)
+- Balance 1,643 credits (1,513 renewable + 130 add-on), renews 18 Dec. About 24 days at ~40/day for routine work is ~960, leaving ~680 spare for long-form.
+- Asked the owner which long-form to make from the saved list. Recommended Funniest Moments #2 (~30-50 credits), but only after #1 is live and has a few days of data.
+
+## 25 Nov 00:50 UTC round
+- Daily YouTube check (5 credits): see performance.md. Channel growth slowing without new uploads.
+
+- 25 Nov 10:51 UTC round: scraped GTA VI category clips (24h). Built preview caseoh-wheelie-crash (26-56 s of SneakyZanyReindeerGrammarKing, words for mutes only). Skipped BruceGreene shoveler (dark footage, knife) and KaiCenat crash (19 s, under the 20 s reaction minimum). Waiting on owner yes/no.
+- 25 Nov 11:51 UTC round: scraped ishowspeed (no clips listed), theburntpeanut, jasontheween. Rejected Peanut "Oopsie" (dark, swimsuit focus, crude line) and "caught in 4k" (mostly static map menu). Jason clips under 40 views. No new preview.
+- 25 Nov 12:30 UTC: owner relaxed content rules (dark footage, edgy humour, in-game drug/alcohol refs [no TikTok], reactions from 12 s, story/mission moments with SPOILER label). Playbook + hourly task prompt updated. Built previews kai-cop-crash (19 s) and bruce-shovel-fight (brightened night alley fight; NPC subtitles show uncensored swears on screen, audio muted).
+- 25 Nov 12:45-12:55 UTC: owner said post all 7 new clips. Uploaded 7, one draft each (IG+TT+YT). IG 13:00-19:00 hourly, TT 13:15-22:15 every 90 min, YT private with publishAt 27-28 Nov. Discovered YouTube accepts publishAt in drafts: set times on the 9 queued YT drafts and published. 3 of those uploaded (peanut canal, UFO, funniest #1 in progress); 6 refused by YouTube daily upload limit, retry from 13:53 one per round.
+- 25 Nov 12:55 UTC: daily trends check done (5 credits). Best-clips compilations and GTA 5 vs 6 still lead. Balance 1,633.
+- 25 Nov 13:05 UTC: owner asked for 3 h gaps between YouTube Shorts. Moved 5 uploaded Shorts with vidiq_update_video (25 credits); 6 retries get new slots. Funniest #1 long-form uploaded (iPI_4V7yZHo), public 18:50 today.
+- 25 Nov 22:55 UTC: retried scooter YouTube upload (new slot 27 Nov 13:50): still YouTube daily upload limit. Next retry after 05:00 UTC 26 Nov. Several rounds today were cut short by worker restarts.
+- 25 Nov 23:52 UTC: all 7 new clips live on Instagram and TikTok (14/14 completed). YouTube retry waits until after 05:00 UTC.
+- 26 Nov 00:52 UTC: daily YouTube engagement check (5 credits). UFO 345 views in 2 h; Funniest #1 long-form 1 view after 6 h.
+- 26 Nov 01:55 UTC: category scrape. Built preview hasan-no-parachute (14 s). Skipped Tminnzy old-lady kidnap (dark/black screen, story scene) and Lilypichu Hold Square (mostly blurred pause menu).
+- 26 Nov 03:05 UTC: scraped kaicenat/xqc/lacy. Built preview kai-speed-million-race (Kai vs Speed first-to-$1M challenge, 25 s). xQc 5-star getaway skipped (35 views, repetitive audio). SleepyIntelligentSamosa (race end) kept for Best Clips #2 / follow-up.
+- 26 Nov 03:52 UTC: quiet round. 2 previews awaiting owner (kai-speed-million-race, hasan-no-parachute). YouTube retry due after 05:00.
+- 26 Nov 05:52 UTC: YouTube retry (scooter) failed again, daily upload limit. Next try after 12:00 UTC. Channel likely unverified.
+- 26 Nov 09:58 UTC: category scrape. Built preview tminnzy-stole-their-car (23 s). Skipped shroud grenade clip (flat). 3 previews now await owner.
+- 26 Nov 12:52 UTC: YouTube upload limit lifted. Scooter Short uploaded (Fl47sYt4wcQ, public 27 Nov 13:50). 5 retries left, one per round.
+- 26 Nov 12:56 UTC: daily trends (5 credits). GTA 6 vs GTA 5 comparisons dominate (2-12M views).
+- 26 Nov 13:53 UTC: Lewis Hamilton YouTube Short uploading (slot 27 Nov 16:50). Confirm URL next round.
+- 26 Nov 14:52 UTC: Hamilton Short uploaded (H9MjN1C91X4, public 27 Nov 16:50). Bridge jump publish sent (slot 27 Nov 22:50).
+- 26 Nov 15:51 UTC: bridge jump uploaded (TV6c7IbcNTU, public 27 Nov 22:50). Drive-thru draft_update hit an approval prompt that went unanswered; retry next round.
+- 26 Nov 17:51 UTC: drive-thru draft_update needs an approval prompt in the app; went unanswered twice (15:51, 16:51). Holding the last 3 YouTube retries until the owner is present.
+- 27 Nov 00:05 UTC: owner "Yes to all" for kai-speed-million-race, hasan-no-parachute, tminnzy-stole-their-car. Uploads 607423f6 / 09bd4e88 / 5c0e5d35.
+- 27 Nov 00:12 UTC: published 3 approved clips (IG 01/02/03:00, TT 01:15/02:45/04:15, YT 29 Nov 16:50/19:50/22:50).
+- 27 Nov 00:50 UTC: 5 YouTube uploads done (3 new + drive-thru + NPC chase), flipped-car uploading. No limit errors.
+- 27 Nov 00:51 UTC: flipped-car Short uploaded (_TPcs0XwzBQ). YouTube retry list empty.
+- 27 Nov 00:53 UTC: daily YouTube snapshot (5 credits). Aliens 836, Kai crash 189.
+- 27 Nov 01:58 UTC: category scrape (mostly non-English). Built preview vinesauce-land-kayak (25 s, discovery hook). Skipped "hard r" (slur title) and an adult-performer channel clip.
+- 27 Nov 09:58 UTC: scraped ishowspeed/kaicenat/caseoh_/jynxzi. Rejected Speed "fights 2 gang members" (story mission in burning house, heavy blood) and Kai "witness flying kick" (beating women NPCs, brand risk). No new preview.
+- 27 Nov 12:53 UTC: daily trends (5 credits). Experiment/test and NPC-strength formats rising.
+- 27 Nov 16:00 UTC: built preview banks-car-flip-glitch (21.5 s, car flips on its side during a carjack).
+- 28 Nov 00:52 UTC: YouTube snapshot shows 0 views on all six Shorts published since 26 Nov evening; flagged to owner.
+- 28 Nov 02:50 UTC: category scrape. Rejected CohhCarnage "GTA NPCs" (NPC dialogue includes a slur), ohnePixel "almost almost" (dark bathroom scene, underwear), Quin69 bike escape (very dark, murky action). No new preview.
+- 28 Nov 03:50 UTC: scraped ishowspeed/kaicenat/xqc (+ jasontheween/peanut/lacy cut short). Speed "Lucia jumps off train bridge" clip was deleted; rest were repeats, off-game talk or sexual-themes flags. No new preview.
+- 28 Nov 04:51 UTC: scrape of jasontheween/theburntpeanut/lacy/caseoh_ timed out (Twitch page slow, quiet overnight hours). No new preview.
+- 28 Nov 05:51 UTC: scraped jasontheween/theburntpeanut/lacy/caseoh_. Peanut "red mist" deleted. Built preview caseoh-grandma-talks-back (33 s, random encounter: old lady NPC argues with Jason).
+- 28 Nov 06:50 UTC: scraped kaicenat/stableronaldo/loserfruit/ludwig/jynxzi. Kai top clip = IRL giveaway (off-game, rejected). Jynxzi top clips flagged sexual/nudity titles (skipped). Found my print truncated clip IDs at 45 chars, so earlier "no longer available" results (Speed train bridge, Peanut red mist) were likely false; print full URLs from now on.
+- 28 Nov 07:51 UTC: re-fetched the 4 clips with full IDs (all downloaded fine). Speed train bridge = dark story mission (skip); Peanut "red mist" = not GTA 6 footage (skip); Loserfruit houses = flat. Built preview loserfruit-cop-tackle (22 s, cop chases on foot and tackles her, busted).
+- 28 Nov 08:51 UTC: quiet round. 4 previews await owner yes/no (cop tackle, grandma, kayak, car flip); holding new builds so the queue does not pile up. Next: trends after 12:00 UTC, drive-thru Short live 13:50 UTC.
+- 28 Nov 09:50 UTC: quiet round, holding new builds (4 previews awaiting owner).
+- 28 Nov 10:50 UTC: quiet round, holding new builds (4 previews awaiting owner).
+- 28 Nov 11:50 UTC: quiet round, holding new builds (4 previews awaiting owner). Trends check due next round (after 12:00).
+- 28 Nov ~12:10 UTC: owner said yes to the physics Short. Built preview story-physics-tested (28 s narrated, voice only, 5 tests from 5 Twitch clips; voiceover 28 credits). Fixed car scene timing so the flip lands on screen and cropped out a burned-in stream caption on the rooftop jump.
+- 28 Nov 12:51 UTC: daily trends (5 credits): physics/suspension TEST format is #1 (3.2M). Balance 1,555.
+- 28 Nov 13:51 UTC: quiet round; drive-thru Short (lS9sgsqrkeg) scheduled public 13:50. 5 previews await owner (physics, cop tackle, grandma, kayak, car flip).
+- 28 Nov 14:50 UTC: quiet round, 5 previews await owner.
+- 28 Nov 15:51 UTC: quiet round, 5 previews await owner. Best-clips 16:50 Short (ForG1TpyHpg) scheduled.
+- 28 Nov 16:50 UTC: quiet round, 5 previews await owner.
+- 28 Nov 17:50 UTC: quiet round, 5 previews await owner.
+- 28 Nov 18:50 UTC: quiet round, 5 previews await owner.
+- 28 Nov 19:50 UTC: quiet round, 5 previews await owner.
+- 28 Nov 20:50 UTC: quiet round, 5 previews await owner.
+- 28 Nov 21:51 UTC: quiet round, 5 previews await owner.
+- 28 Nov 22:50 UTC: quiet round, 5 previews await owner.
+- 28 Nov 23:50 UTC: quiet round, 5 previews await owner. Daily YouTube snapshot due next round (after 00:00).
+- 29 Nov 00:10 UTC: owner approved 5 previews. Published physics-tested, banks car flip, Loserfruit cop tackle, CaseOh grandma, Vinesauce kayak. IG 00:45/01:45/02:45/03:45/04:45, TT 01:00/02:30/04:00/05:30/07:00, YT private until 30 Nov 13:50/16:50/19:50/22:50 and 1 Dec 13:50 (all 5 YT uploads completed).
+- 29 Nov 00:51 UTC: daily YouTube snapshot (5 credits). 10 Shorts since 26 Nov 19:50 at 0-1 views; older ones fine. Physics Short live on IG (DgTkpHVAzMw).
+- 29 Nov 01:51 UTC: physics TikTok live, car-flip IG live. No new builds (waiting on owner re YouTube pause).
+- 29 Nov 02:51 UTC: car-flip TikTok live, cop-tackle IG live (2nd attempt). No new builds.
+- 29 Nov 03:51 UTC: grandma IG live. No new builds.
+- 29 Nov 04:51 UTC: cop-tackle TT live, kayak IG live (all 5 IG done). Left: grandma TT 05:30, kayak TT 07:00, YT 30 Nov-1 Dec.
+- 29 Nov 05:50 UTC: grandma TT live. Kayak TT at 07:00 left.
+- 29 Nov ~07:05 UTC: scraped category/Speed/Kai/Peanut. Built preview banks-cop-car-glitch (14 s, police cars render as white blobs; cut weapon-wheel menu). Skipped Banks "curved by Lucia" (partly undressed NPC), Aleks plane (too close to Tminnzy plane), ohnePixel "set influencer on fire" (burning NPC), Speed clips (sexual-themes flags / low views).
+- 29 Nov 07:50 UTC: kayak TT live. All 5 IG+TT done. Cop-car glitch preview awaiting owner.
+- 29 Nov 08:51 UTC: quiet round; cop-car glitch preview + YouTube pause question await owner.
+- 29 Nov ~09:50 UTC: owner approved cop-car glitch. Published: IG 10:15, TT 10:30, YT private until 1 Dec 16:50 (197kSpvya7Y). YouTube pause question still open, kept normal grid.
+- 29 Nov 10:50 UTC: cop-car glitch live on IG + TT.
+- 29 Nov ~12:00 UTC: scraped category/CaseOh/Lacy/JasonTheWeen/StableRonaldo. Built preview jason-helicopter-fight (27 s, story-mission rooftop fight vs helicopters, SPOILER label; game subtitle shows one uncensored swear ~1 s). Skipped Joe Bartolozzi "rough" (sexual talk), Lacy "break up" (off-game talk), ohnePixel GPU prices (off-game), CaseOh clips (short/low views/sexual flags).
+- 29 Nov 12:51 UTC: daily trends (5 credits): glitch Shorts #1 (6.5M on 11 s "Glitch Lucia"). Balance 1,540.
+- 29 Nov ~14:05 UTC: 7-day category scrape. Chose frametamer666 "kolliziya" (truck tied to a box flips over canal, flies across yard into a pool) for a narrated glitch Short (voiceover job job_9c43a323..., 28 credits). Skipped Tminnzy slide-cancel (just driving).
+- 29 Nov ~14:20 UTC: built preview story-truck-tow-glitch (15 s narrated glitch, voice only). Disk: deleted scanned audio_*.mp4 caches and posted *_yt.mp4 masters (~1.9 GB). Note: apad+loudnorm in the VO mix gives a bogus ENOSPC; mix without apad.
+- 29 Nov 14:51 UTC: quiet round; 2 previews await owner (truck glitch, Jason helicopter).
+- 29 Nov 15:51 UTC: quiet round; 2 previews await owner.
+- 29 Nov 16:51 UTC: quiet round; 2 previews await owner.
+- 29 Nov 17:50 UTC: quiet round; 2 previews await owner.
+- 29 Nov 18:51 UTC: quiet round; 2 previews await owner.
+- 29 Nov 19:50 UTC: quiet round; 2 previews await owner.
+- 29 Nov 20:50 UTC: quiet round; 2 previews await owner.
+- 29 Nov 21:50 UTC: quiet round; re-sent truck glitch + Jason helicopter previews at owner request, awaiting yes/no.
+- 29 Nov 22:50 UTC: quiet round; 2 previews await owner.
+- 29 Nov 23:50 UTC: quiet round; 2 previews await owner. Daily YouTube snapshot due next round.
+- 30 Nov 00:51 UTC: daily YouTube snapshot (5 credits): 14 straight Shorts since 26 Nov at 0-4 views. Recommending a YouTube pause; IG/TT unaffected.
+- 30 Nov 01:50 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 02:51 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 03:50 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 04:50 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 05:50 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 06:52 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 07:51 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 08:50 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 09:51 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 10:51 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 11:50 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 12:53 UTC: daily trends (5 credits): graphics controversy + "Did you know" (365K on 436-sub channel) + glitches. Balance 1,502.
+- 30 Nov 13:51 UTC: quiet round; physics Short (XsazNC5T1Wg) scheduled public 13:50. 2 previews + YouTube pause question await owner.
+- 30 Nov 14:51 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 15:51 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 16:51 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 17:50 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 18:51 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 19:50 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 20:50 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 21:50 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 22:50 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 30 Nov 23:51 UTC: quiet round; 2 previews + YouTube pause question await owner. Daily YouTube snapshot due next round.
+- 1 Dec 00:51 UTC: daily YouTube snapshot (5 credits): 18 straight Shorts at 0-4 views incl. narrated physics Short.
+- 1 Dec 01:51 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 1 Dec 02:50 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 1 Dec 03:50 UTC: quiet round; 2 previews + YouTube pause question await owner.
+- 1 Dec 04:50 UTC: quiet round; 2 previews + YouTube pause question await owner.
+
+## 1 Dec 05:15 UTC — owner "Yes post all"
+- story-truck-tow-glitch: IG 05:45, TT 06:00, YT 19:50 (6TuzIRW7y-Q, private until slot). Post f16fa200.
+- jason-helicopter-fight (SPOILER captions, @jasontheween credit): IG 06:45, TT 07:30, YT 22:50 (AnW7jcpAk9A). Post 2127a8c8.
+- Next YT slots: 2 Dec 13:50 / 16:50.
+
+## 1 Dec 05:18 UTC — owner rule change
+- Spoilers of any size, storyline posts and "did you know" videos (story/lore included) now allowed. SPOILER label kept on story captions. Playbook + hourly task updated.
+
+## 1 Dec 05:51 round
+- Truck glitch IG live: https://www.instagram.com/reel/DgZQkF6MPSt/ (TT 06:00, YT 19:50).
+- Scraped 24h Twitch clips (12 channels + category). Built 2 reaction previews: lacy-lucia-crane-escape (story spoiler, first under 1 Dec rule; subtitle band blurred), ironmouse-ghost-encounter (brightened, in-game swear subtitle blurred, 3 swears muted). Sent for approval.
+- Other leads: Speed "finale last mission" (just boat ride, skipped), Speed cheat-code fail (weak), ohnePixel zap (off-game).
+- Counts today: narrated 1, reactions 3, facts 0.
+
+## 1 Dec 06:51 round
+- Live: truck TT https://www.tiktok.com/@vicecityreplayzvi/video/7714211385982405908 ; Jason IG https://www.instagram.com/reel/DgZXbjZAdBt/ (TT 07:30).
+- Checked 3 new category clips: chloeyummyyy (in-game nudity, banned), lilypichu (map menu, dull), yourragegaming (photo mode/stream ending). None usable.
+- Waiting on owner for lacy-lucia-crane-escape + ironmouse-ghost-encounter.
+
+## 1 Dec 07:50 round
+- Jason TT live: https://www.tiktok.com/@vicecityreplayzvi/video/7714234594152811797
+- Rescraped 6 channels + category: only low-view new clips (<700 views, mostly non-GTA or vague). Nothing built.
+- Still waiting on owner: lacy-lucia-crane-escape, ironmouse-ghost-encounter.
+
+## 1 Dec 08:50 round
+- Scraped xqc, ohnepixel, stableronaldo, loserfruit, ludwig, jynxzi + category. Only new GTA story clip: stableronaldo "Ron got the worst ending" (bad ending: Jason+Lucia killed on the bridge). Skipped: bloody close-ups (gore rule). Idea logged for a narrated "GTA 6 endings" Short using the wide bridge shots only.
+- Still waiting on owner: lacy-lucia-crane-escape, ironmouse-ghost-encounter.
+
+## 1 Dec 09:51 round
+- New preview: speed-robber-fights-back (24.6 s, weapon wheel cut). Sent for approval.
+- Checked lacy "gta end" clip: mostly stream dashboard + ending car ride, weak; skipped.
+- Waiting on owner: lacy-lucia-crane-escape, ironmouse-ghost-encounter, speed-robber-fights-back.
+
+## 1 Dec 10:50 round
+- Scraped 7 channels + category; only new GTA candidate missmikkaa truck-in-tree (unclear payoff, mostly driving) skipped.
+- Waiting on owner: lacy-lucia-crane-escape, ironmouse-ghost-encounter, speed-robber-fights-back.
+
+## 1 Dec 11:51 round
+- Scraped 4 channels + category: nothing new worth clipping (1 low-view Lacy chat clip).
+- Waiting on owner: lacy-lucia-crane-escape, ironmouse-ghost-encounter, speed-robber-fights-back. Trends check due next round (after 12:00).
+
+## 1 Dec 12:51 round
+- Daily trends done (5 credits): glitch loops, "did you know", outfits, GTA5 vs 6 comparisons lead. Balance 1,492.
+- Waiting on owner: lacy-lucia-crane-escape, ironmouse-ghost-encounter, speed-robber-fights-back.
+
+## 1 Dec 13:51 round
+- Built narrated story Short story-gta6-bridge-ending (17.4 s): voiceover 28 credits (today total 38). Wide shots only, bloody close-ups excluded, facecam/chat cropped. Sent for approval.
+- Waiting on owner: lacy-lucia-crane-escape, ironmouse-ghost-encounter, speed-robber-fights-back, story-gta6-bridge-ending.
+- Counts today: narrated 2 (1 posted), reactions 5 (2 posted... truck=narrated; Jason posted), facts 0.
+
+## 1 Dec 14:50 round
+- Scrape: only non-English (BauPenner, NoiaDoCentro) and low-view Lacy clips new. Nothing built. BauPenner jump-fail clips noted as possible narrated glitch source.
+- 4 previews waiting on owner.
+
+## 1 Dec 15:50 round
+- Scrape: only low-view/non-English new clips. Nothing built. 4 previews waiting on owner.
+
+## 1 Dec 16:51 round
+- New preview: ohnepixel-wrecked-supercar (21 s, 10.2K-view clip). Sent.
+- 5 previews waiting on owner: lacy-lucia-crane-escape, ironmouse-ghost-encounter, speed-robber-fights-back, story-gta6-bridge-ending, ohnepixel-wrecked-supercar.
+
+## 1 Dec 17:50 round
+- Checked cohhcarnage "Florida Man" clip (1.1K): bloody hunter close-ups, swear subtitles, long map menu. Skipped. Nothing else new.
+- 5 previews waiting on owner.
+
+## 1 Dec 18:51 round
+- Scrape: no new clips. 5 previews waiting on owner.
+
+## 1 Dec 19:50 round
+- Scrape: only 2 low-view caseoh clips new. Nothing built. Truck glitch YT went public 19:50. 5 previews waiting on owner.
+
+## 1 Dec 20:50 round
+- Scrape: only a Russian clip (bratishkinoff) and an off-game Lacy clip new. Nothing built. 5 previews waiting on owner.
+
+## 1 Dec 21:50 round
+- Scrape: only very low-view JasonTheWeen clips (<10 views; "didnt autosave" noted). Nothing built. 5 previews waiting on owner.
+
+## 1 Dec 22:50 round
+- Scrape: nothing new worth clipping. Jason helicopter YT public 22:50. 5 previews waiting on owner.
+
+## 1 Dec 23:51 round
+- Scrape: only <20-view clips new. Nothing built.
+- Day summary 1 Dec: posted truck glitch (narrated) + Jason helicopter (reaction) on IG/TT/YT. 5 previews built and waiting on owner (4 reactions, 1 narrated story). Credits used 38 (balance ~1,464).
+
+## 2 Dec 00:50 round
+- Daily YT snapshot (5 credits): all recent Shorts 0-13 views; YouTube still suppressed. Logged in performance.md.
+- 5 previews waiting on owner.
+
+## 2 Dec 01:50 round
+- New preview: speed-alligator-ambush (15.5 s; cut before he fights/kills the gator; 1 swear muted, stream captions show "shit" in text). Sent.
+- 6 previews waiting on owner.
+
+## 2 Dec 02:51 round
+- Scrape: only low-view (<60) clips, Peanut likely on another game. Nothing built. 6 previews waiting on owner.
+
+## 2 Dec 03:51 round
+- Scrape: only <20-view clips new. Nothing built. 6 previews waiting on owner.
+
+## 2 Dec 04:50 round
+- Scrape: only <20-view clips new. Nothing built. 6 previews waiting on owner.
+
+## 2 Dec 05:50 round
+- Scrape: only very low-view xQc clips new. Nothing built. 6 previews waiting on owner.
+
+## 2 Dec 06:51 round
+- Checked caseoh "haircut" (1.2K): horror game, not GTA 6. Skipped. Nothing else new. 6 previews waiting on owner.
+
+## 2 Dec 07:50 round
+- Checked KaiCenat cop-chase crash clip (30 s): 24 s of dark highway driving, crash only in last 6 s, little reaction audio. Skipped. 6 previews waiting on owner.
+
+## 2 Dec 08:50 round
+- Scrape: only low-view clips; Peanut on other game (ARC Raiders rob runs). Nothing built. 6 previews waiting on owner.
+
+## 2 Dec 09:30 owner "Post all" (6 clips)
+- Scheduled IG 10:00-15:00 hourly, TT 10:15-17:45 every 90 min, YT 2 Dec 13:50/16:50/19:50/22:50 + 3 Dec 13:50/16:50.
+- lacy-lucia-crane-escape AMYfX-H1AdQ; ironmouse-ghost-encounter lh9U5i9Gy9Y; speed-robber-fights-back vHQHHYICU3A; story-gta6-bridge-ending hK6a3ozV4-4; ohnepixel-wrecked-supercar -meMVFIfCUY; speed-alligator-ambush Ey96UWevkLs.
+
+## 2 Dec 09:50 round
+- Scrape: ohnePixel clips mostly off-game; "gta 6 lil scratch on car" likely same wrecked-supercar moment (repeat). Nothing built.
+- Queue: 6 clips scheduled (IG 10:00-15:00, TT to 17:45, YT to 3 Dec 16:50).
+
+## 2 Dec 10:50 round
+- Lacy crane live: IG https://www.instagram.com/reel/DgcSp4rPuR1/ (2nd attempt ok), TT https://www.tiktok.com/@vicecityreplayzvi/video/7714648198039588117.
+- Scrape: nothing new worth clipping.
+
+## 2 Dec 11:50 round
+- Ironmouse ghost live: IG https://www.instagram.com/reel/DgcZkupxBET/, TT https://www.tiktok.com/@vicecityreplayzvi/video/7714671389424258325.
+- Scrape: nothing worth clipping (low views; xQc on other games).
+
+## 2 Dec 12:51 round
+- Trends done (5 credits): tips/settings and GTA5 vs 6 detail comparisons rising; glitch loops still strong.
+- Speed robber IG live: https://www.instagram.com/reel/Dgcgpz2BG2c/
+
+## 2 Dec 13:51 round
+- Live: Speed robber TT https://www.tiktok.com/@vicecityreplayzvi/video/7714694580989332757 ; GTA 6 ending IG https://www.instagram.com/reel/DgcnSRDAN6y/. Lacy YT public 13:50.
+- Checked happydies "Met Franklin" (818 views): the NPC is labelled "Victim" in subtitles, not verifiably Franklin; bodies/blood. Skipped (unverified claim).
+
+## 2 Dec 14:51 round
+- Live: ending TT https://www.tiktok.com/@vicecityreplayzvi/video/7714717768481869077 ; ohnePixel IG https://www.instagram.com/reel/DgcuXKVhTyN/.
+- Checked Speed "sign-or-postpone choice" (cutscene dialogue, weak) and saber2080 "bloodlusted Lucia" (likely gore). Skipped.
+
+## 2 Dec 15:50 round
+- Speed alligator IG live: https://www.instagram.com/reel/Dgc1QLthVuV/ (all 6 IG posts done).
+- Scrape: nothing usable (saber2080 off-game, low-view Jason clips).
+
+## 2 Dec 16:50 round
+- ohnePixel TT live: https://www.tiktok.com/@vicecityreplayzvi/video/7714740942045072660. Ironmouse YT public 16:50.
+- Scrape: Speed live off-GTA (sportswear brand), Rubius Spanish. Nothing built.
+
+## 2 Dec 17:50 round
+- Speed alligator TT live: https://www.tiktok.com/@vicecityreplayzvi/video/7714764157656075540 (all 6 TT posts done).
+- Scrape: only low-view/non-English. Nothing built. Queue empty except YT 19:50, 22:50, 3 Dec 13:50/16:50.
+
+## 2 Dec 18:50 round
+- Checked 2 stableronaldo clips (1.4K, 298 views): off-game AI-chat stream, deleted. caseoh clips are horror game. Nothing built.
+
+## 2 Dec 19:51 round
+- Scrape: only <10-view clips new. Nothing built. Speed robber YT public 19:50.
+
+## 2 Dec 20:51 round
+- Scrape: only 1 new 12-view Kai clip. Nothing built.
+
+## 2 Dec 21:50 round
+- Scrape: alanzoka (Portuguese), low-view Jason/Lacy (Lacy on Fortnite). Nothing built.
+
+## 2 Dec 22:51 round
+- Scrape: nothing usable. GTA 6 ending YT public 22:50.
+- Day 2 Dec: 6 approved clips posted on IG + TT; YT 4 public today (Lacy, Ironmouse, Speed robber, ending), 2 queued for 3 Dec. Credits today: 5 (user_videos) + 5 (trends) = 10.
+
+## 2 Dec 23:51 round
+- Scrape: Lacy clips are Fortnite/off-game; nothing GTA worth clipping.
+
+## 3 Dec 00:51 round
+- Daily stats (10 credits): YT still 0-19 views per Short; IG Reels 120-260 views, best = truck glitch 258 (71% watched). Logged in performance.md.
+
+## 3 Dec 01:51 round
+- New preview: kai-alien-abduction-dream (35 s; white void, portal, glowing figures; chat calls it an easter egg). Sent.
+
+## 3 Dec 02:51 round
+- Scrape: IlloJuan (Spanish) + 6-view Speed clip. Nothing built. Kai alien preview waiting.
+
+## 3 Dec 03:50 round
+- Scrape: Lacy on Fortnite/off-game, caseoh on horror game. Nothing built. Kai alien preview waiting.
+
+## 3 Dec 04:50 round
+- Scrape: Peanut on ARC Raiders, others low-view. Nothing built. Kai alien preview waiting.
+
+## 3 Dec 05:50 round
+- Scrape: nothing strong. Note: stableronaldo "white room" clips (34/18 views) = same white-void dream scene as Kai preview -> possible narrated "GTA 6 white room secret" Short later if owner likes the Kai clip.
+
+## 3 Dec 06:50 round
+- Checked ohnePixel "Bonnie and Clyde ending" (319 views): same bridge ending we already posted + bloody close-ups. Skipped (repeat + gore). Logged mission name "The End of the Road".
+
+## 3 Dec 07:50 round
+- Scrape: nothing new. Kai alien preview waiting.
+
+## 3 Dec 08:51 round
+- Scrape: nothing GTA worth clipping (caseoh horror game, xQc ARC Raiders). Kai alien preview waiting.
+
+## 3 Dec 09:50 round
+- Scrape: only <30-view clips. Nothing built. Kai alien preview waiting.
+
+## 3 Dec 10:50 round
+- Scrape: only <50-view clips, Peanut off GTA. Nothing built. Kai alien preview waiting.
+
+## 3 Dec 11:51 round
+- Scrape: nothing new. Kai alien preview waiting. Trends due next round.
+
+## 3 Dec 12:51 round
+- Trends (5 cr): comparisons + tips + endings + radio songs. Balance 1,439. Kai alien preview waiting.
+
+## 3 Dec 13:51 UTC round
+- Scraped te7 (caseoh_, ishowspeed, kaicenat, lacy, xqc, GTA 6 category). Only one strong new clip: aryssa614 "Price of being kind" (976 views): she gives an NPC $500 at an ATM, the NPC asks for everything, then a fistfight.
+- Built preview aryssa-price-of-kindness (stack, 24.6 s, streamer's burned captions blurred, 11 swears muted). Waiting for owner approval.
+- Skipped: lru_rose (non-English), low-view xQc/caseoh/Kai clips.
+- Still waiting: kai-alien-abduction-dream. ohnePixel Short scheduled public 13:50.
+
+## 3 Dec 14:51 UTC round
+- Scraped te8 (all 12 channels + GTA 6 category). New clips were non-English (BauPenner, bratishkin, LRU_ROSE, Freneh) or off-game (Ludwig CS2/IRL, deleted). No new preview.
+- Live GTA 6 streams: no big English streamers on (cohhcarnage, peter, berticuss, rainhoe mid-size). No VOD scan.
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream. Count today: 0 narrated, 2 reactions pending, 0 fact.
+
+## 3 Dec 15:51 UTC round
+- Scraped te9 (12 channels + category). Checked ohnePixel "final mission rocket launcher fail" (too dark, mostly menus/map) and TheBurntPeanut "Cops confiscate 6M" (not GTA 6 footage). Both skipped and deleted. Jynxzi clips are R6, LRU_ROSE non-English.
+- No big English GTA 6 streamer live. No new preview.
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream. Today: 0 narrated, 2 reactions pending, 0 fact.
+
+## 3 Dec 16:51 UTC round
+- Scraped tf1 (12 channels + category). Checked MissMikkaa "terrifies an NPC" (weak payoff: NPC just walks off, little reaction) and caseoh "heyyyy-AHHHHH" (real-world dashcam, off-game). Both skipped and deleted. Others non-English or low views.
+- No new preview. Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream. Today: 0 narrated, 2 reactions pending, 0 fact.
+
+## 3 Dec 17:51 UTC round
+- Scraped tf2. New preview aryssa-selfie-gone-wrong (aryssa614 "selfie time went wrong", 12.4 s stack, car hits her mid-selfie and she ragdolls over the hood; 3 swears muted; cover moved off the low-cut selfie frame). Sent to owner.
+- Logged Loserfruit chimp-rescue mission in research/longform.md. Others non-English.
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong. Today: 0 narrated, 3 reactions pending, 0 fact.
+
+## 3 Dec 18:50 UTC round
+- Scraped tf3. Checked ohnePixel "genius play" (rooftop high-ground then wasted; too dark, death not visible, flat reaction) and "Wrong button" (final-mission SHOOT/TAKE DEAL choice; dark, logged in longform.md). Skipped "kick dog" (animal harm), an adult performer's channel, and non-English clips.
+- No new preview. Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong. Today: 0 narrated, 3 reactions pending, 0 fact.
+
+## 3 Dec 19:50 UTC round
+- Scraped tf4. Only new clip above 50 views: MontanaBlack88 (German). No new preview.
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong. Today: 0 narrated, 3 reactions pending, 0 fact.
+
+## 3 Dec 20:50 UTC round
+- Scraped tf5. Checked Emiru "?" (plain highway driving, no reaction) and RealKatieB "oh wow" (in-game phone app with explicit sexual joke, banned). Skipped "Good kitty!" (animal). No new preview.
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong. Today: 0 narrated, 3 reactions pending, 0 fact.
+
+## 3 Dec 21:50 UTC round
+- Scraped tf6. Checked VeeSylva "Dayum" (camera ogling NPCs, no action; skipped). Skipped an adult performer's channel. No new preview.
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong. Today: 0 narrated, 3 reactions pending, 0 fact.
+
+## 3 Dec 22:50 UTC round
+- Scraped tf7. New clips: stableronaldo 5 s (too short), xQc "viewbottahs" (off-game chat), xQc reacting to another streamer's clip (re-upload of someone else's footage). All skipped, no new preview.
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong. Day total 3 Dec: 0 narrated, 3 reactions pending, 0 fact.
+
+## 3 Dec 23:50 UTC round
+- Scraped tf8. New clips all non-English (IlloJuan "gore", Cellbit, DinIceTea, MontanaBlack88). No new preview.
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong. Next round (after 00:00 UTC) runs the daily vidiq_user_videos + balance check.
+
+## 4 Dec 00:50 UTC round
+- Daily vidiq_user_videos (5 credits) + balance (1,434). Both 3 Dec Shorts went public on schedule; YouTube views still 0-2. Snapshot in performance.md.
+- Scraped tf9: no new clips above 50 views. No new preview.
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong.
+
+## 4 Dec 01:50 UTC round
+- Scraped tg1. New preview boba-highway-car-flip (dragonboba_vt "flip flop girl", 1.8K views, VTuber; car does a nose stand and flips on the highway; 17 s stack, avatar cropped to head, streamer's burned captions blurred, swears muted). Sent to owner.
+- Skipped Staryuuki (Spanish, 9 s).
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip.
+
+## 4 Dec 02:50 UTC round
+- Scraped tg2. Checked SypherPK "lucia hand" (subtle arm-animation glitch during a store robbery with heavy blood splatter and bodies; glitch barely visible on a phone, skipped). Skipped adult performer channel, Russian clip, jasontheween off-game.
+- No new preview. Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip.
+
+## 4 Dec 03:50 UTC round
+- Scraped tg3. Lacy is live but on an IRL stream (Christmas decorations, friends), not GTA 6; both new Lacy clips off-game, deleted. No VOD scan. Others Spanish/Russian.
+- No new preview. Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip.
+
+## 4 Dec 04:50 UTC round
+- Scraped tg4. caseoh "God Bless America" = real-world dashcam react (off-game, deleted). Others Japanese, jasontheween/Ludwig/xQc off-game or low views. No new preview.
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip.
+
+## 4 Dec 05:50 UTC round
+- Scraped tg5. New preview swagg-npc-sniper-revenge (Swagg "bro", 659 views: snipes an NPC from a tower, the NPC climbs the tower and takes him out, wasted; 29 s stack, 4 swears muted). Sent to owner.
+- Skipped MontanaBlack88 (German).
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip, swagg-npc-sniper-revenge.
+
+## 4 Dec 06:50 UTC round
+- Scraped tg6. Only new clip above 50 views: roger9527 (Chinese). No new preview.
+- Waiting for owner: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip, swagg-npc-sniper-revenge.
+
+## 4 Dec 07:50 UTC round (tg7)
+- Scraped 12 channels + GTA 6 category. New since tg6: 7 Jynxzi clips (Rainbow Six, not GTA) and 1 caseoh_ clip (63 views, not GTA). No new GTA 6 gameplay candidates; nothing built.
+- Still awaiting owner yes on 5 previews: aryssa-price-of-kindness, kai-alien-abduction-dream, aryssa-selfie-gone-wrong, boba-highway-car-flip, swagg-npc-sniper-revenge. Next YouTube slot 4 Dec 13:50.
+- Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending approval.
+
+## 4 Dec 08:50 UTC round (tg8)
+- Scraped 12 channels + GTA 6 category. Only new clip: aldo_geo "JAJAJAJA" (Spanish stream, skipped). Nothing built.
+- Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
+
+## 4 Dec 09:50 UTC round (tg9)
+- Scraped 12 channels + GTA 6 category. Only new clip: bratishkinoff easter-egg clip (Russian stream, skipped). Nothing built.
+- Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
+
+## 4 Dec 10:50 UTC round (tg10)
+- Scraped 12 channels + GTA 6 category. New: PatStaresAt "Jason accidentally the whole waterfall" (downloaded, checked: night footage too dark, mostly walking, no visible payoff; skipped), plus two Russian streams (Stray228, TUSOVED; skipped). Nothing built.
+- Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
+
+## 4 Dec 11:50 UTC round (tg11)
+- Scraped 12 channels + GTA 6 category: no new clips since tg10. Nothing built.
+- Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
+
+## 4 Dec 12:50 UTC round (tg12)
+- Scraped 12 channels + GTA 6 category. New: MissMikkaa "How to be a professional" (downloaded, checked: mostly a static character-profile menu, weak payoff; skipped), plus Spanish (djmariio), Japanese (kashi_neko) and Russian (adm1tr1pow) clips (skipped, non-English).
+- Trends run (5 credits): comparisons, memes, bugs, comment-bait questions lead; see research/trends.md. Balance 1,429.
+- Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
+
+## 4 Dec 13:50 UTC round (tg13)
+- Scraped 12 channels + GTA 6 category. Only new clip: Aryssa614 "IRL lucia" (downloaded, checked: half the clip is the paused menu, dark scene, weak payoff; skipped). Nothing built.
+- 13:50 YouTube slot passed unused (no approval yet). Next free slots 16:50 / 19:50 / 22:50.
+- Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
+
+## 4 Dec 14:50 UTC round (tg14)
+- Scraped 12 channels + GTA 6 category. New: caseoh_ "AAAAHHHH" (downloaded, checked: Roblox, not GTA; skipped), 3 BauPenner car clips (German stream; skipped). Nothing built.
+- Still awaiting owner yes on 5 previews (next YouTube slot 16:50). Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
+
+## 4 Dec 15:50 UTC round (tg15)
+- Scraped 12 channels + GTA 6 category. New: caseoh_ "call out" (same Roblox session as last round; skipped), VooDooSh (Russian; skipped). Nothing built.
+- Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
+
+## 4 Dec 16:50 UTC round (tg16)
+- Scraped 12 channels + GTA 6 category. Only new clip: sashagrey "Angry NPC" (adult-performer channel, skipped per earlier policy). Nothing built.
+- 16:50 YouTube slot passed unused. Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
+
+## 4 Dec 17:50 UTC round (tg17)
+- Scraped 12 channels + GTA 6 category. Only new clip: VooDooSh (Russian, 7 s; skipped). Nothing built.
+- Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
+
+## 4 Dec 18:50 UTC round (tg18)
+- Scraped 12 channels + GTA 6 category. New: MissMikkaa "WAIT FOR IT!" (checked: 30 s of photo-studio menu then dark payoff; skipped), Aryssa614 "headshot with trash" (checked: character appears unclothed/skin-tone outfit, 12 s, unclear hit; skipped for nudity risk), DinIceTea (Russian; skipped). Nothing built.
+- Still awaiting owner yes on 5 previews. Counts 4 Dec: 0 narrated, 0 fact, 5 reactions pending.
+
+## 4 Dec 19:50 UTC round (tg19)
+- Scraped 12 channels + GTA 6 category. New: Maximilian_DOOD "random ass hit and run" (daylight, clear: cop car hits Lucia mid-conversation, ragdoll) -> built preview **max-cop-car-hit-and-run** (stack, 18 s, facecam [0.012,0.75,0.24,0.23], swear muted, in-game innuendo subtitles blurred so they stay out of the cover). Sent to owner. djmariio (Spanish) skipped.
+- 19:50 YouTube slot passed unused. Awaiting owner yes on 6 previews. Counts 4 Dec: 0 narrated, 0 fact, 6 reactions pending.
+
+## 4 Dec 20:50 UTC round (tg20)
+- Scraped 12 channels + GTA 6 category. New: caseoh_ "straight whipping" (checked: indie driving game, not GTA; skipped), sashagrey (adult-performer channel; skipped). Nothing built.
+- Awaiting owner yes on 6 previews (next YouTube slot 22:50). Counts 4 Dec: 0 narrated, 0 fact, 6 reactions pending.
+
+## 4 Dec 21:50 UTC round (tg21)
+- Scraped 12 channels + GTA 6 category. New: Dumpert (Dutch), VooDooSh + 2 DinIceTea (Russian), MissMikkaa "message to Kojima" (off-game talk). All skipped. Nothing built.
+- Awaiting owner yes on 6 previews (next YouTube slot 22:50). Counts 4 Dec: 0 narrated, 0 fact, 6 reactions pending.
+
+## 4 Dec 22:50 UTC round (tg22)
+- Scraped 12 channels + GTA 6 category. New: SnapsCube "pathfinding is hard" (daylight; AI-driven Lucia weaves the motorbike across highway lanes and past a truck) -> built preview **snaps-lucia-ai-bike-chaos** (stack, 19.5-53.3 s = 34 s, VTuber avatar [0.008,0.77,0.15,0.23], ends before the swear, cover = truck near-miss). Sent to owner. Skipped: VooDooSh x3, SHEVRONIN (Russian), kaiking1101 (Japanese), Cellbit (Portuguese, 5 s).
+- 22:50 YouTube slot passed unused. Awaiting owner yes on 7 previews. Counts 4 Dec: 0 narrated, 0 fact, 7 reactions pending. Disk 17 GB free.
+
+## 4 Dec 23:50 UTC round (tg23)
+- Scraped 12 channels + GTA 6 category. New: DarkViperAU "GTA SA Reference in GTA 6" (daylight; Lucia misses the metro, in-game line "All you had to do was get on the damn train", streamer reacts) -> built preview **dva-missed-the-train-reference** (stack, 21 s, facecam [0.815,0.185,0.165,0.19], burned-in stream captions blurred, own captions with sh*t starred + muted). Sent to owner.
+- Day total 4 Dec: 0 narrated, 0 fact, 8 reactions pending approval (none posted; all four YouTube slots unused).
+
+## 5 Dec 00:50 UTC round (th1)
+- Scraped 12 channels + GTA 6 category. New: Dumpert (Dutch, 6 s), ennaouii (Chinese). Skipped. Nothing built.
+- Daily YouTube snapshot (5 credits): unchanged, still suppressed; see performance.md.
+- Awaiting owner yes on 8 previews (first free YouTube slot 5 Dec 13:50). Counts 5 Dec so far: 0 narrated, 0 fact, 0 new reactions.
+
+## 5 Dec 01:50 UTC round (th2)
+- Scraped 12 channels + GTA 6 category. Only new clip: chowh1 (French stream, sponsor title). Skipped. Nothing built.
+- Awaiting owner yes on 8 previews. Counts 5 Dec: 0 narrated, 0 fact, 0 new reactions.
+
+## 5 Dec 02:50 UTC round (th3)
+- Scraped 12 channels + GTA 6 category. New: CohhCarnage "I swear it wasn't there" (checked: night bike-into-pole crash, only ~3 s readable, rest dark dialogue; facecam blocked by plushie; skipped as weak), MontanaBlack88 ragdoll clip (German; skipped). Nothing built.
+- Awaiting owner yes on 8 previews. Counts 5 Dec: 0 narrated, 0 fact, 0 new reactions.
+
+## 5 Dec 03:50 UTC round (th4)
+- Scraped 12 channels + GTA 6 category. New: Maximilian_DOOD "When Ubers Fight Back" (dusk, readable: RydeMe driver fights Lucia, throws her out, drives off; on-screen "RydeMe - Temporarily suspended") -> built preview **max-rideshare-fight-suspended** (stack, 12-36 s, 2 segments with x 1.0 at the end so the notification is readable, no burned captions since the streamer is off-topic). Sent to owner. Skipped: stableronaldo x2 (IRL casino / 5 s), roger9527 (Chinese).
+- Awaiting owner yes on 9 previews. Counts 5 Dec: 0 narrated, 0 fact, 1 reaction pending.
+
+## 5 Dec 04:50 UTC round (th5)
+- Scraped 12 channels + GTA 6 category. New: Swagg "is he immortal" (checked: same sniper-tower session as the pending swagg-npc-sniper-revenge; mostly a static scope view of a downed NPC, then weapon menu; skipped as weak/near-repeat), caseoh_ "table full" (same non-GTA session; skipped). Nothing built.
+- Awaiting owner yes on 9 previews. Counts 5 Dec: 0 narrated, 0 fact, 1 reaction pending.
+
+## 5 Dec 05:50 UTC — Posted all 9 approved clips (owner: "post all the clips to all the required platforms")
+- One vidIQ draft per clip (IG + TikTok + YouTube), all checks passed, 0 credits. Record: media/edits/drafts_5dec.json.
+- Instagram hourly 06:30–14:30 UTC; TikTok every 90 min 06:45–18:45 UTC.
+- YouTube: all 9 uploaded (no daily-limit refusal), private until publishAt: 5 Dec 13:50/16:50/19:50/22:50, 6 Dec 13:50/16:50/19:50/22:50, 7 Dec 13:50.
+- Pending previews queue now empty.
+
+## 5 Dec 05:50 UTC round (th6)
+- Scrape: 1 new clip (stableronaldo "junko", IRL limo stream, not GTA; skipped). 0 new previews.
+- Posting queue: 9 approved clips scheduled this morning (see entry above). Counts today: 0 narrated, 9 reactions scheduled, 0 fact videos.
+
+## 5 Dec 06:50 UTC round (th7)
+- Scrape: 1 new clip (MissMikkaa "The Great Escape", 414 views). Built reaction preview clips/mikkaa-easy-heli-getaway (26 s, stack; facecam cropped to face only; stream captions + in-game swear subtitle blurred via mikka_heli_blur.mp4). Sent to owner; awaiting approval.
+- Counts: 0 narrated, 1 reaction preview, 0 fact. 9 approved clips scheduled (first IG 06:30 went out per schedule).
+- Verified: aryssa-price-of-kindness live on IG https://www.instagram.com/reel/Dgjo-IdRUC0/ (06:30) and TikTok https://www.tiktok.com/@vicecityreplayzvi/video/7715707328951094548 (06:45).
+
+## 5 Dec 07:50 UTC round (th8)
+- Scrape: 0 new clips (all channels + category). 0 new previews. MissMikkaa heli preview still awaiting owner approval.
+- Counts: 0 narrated, 0 new reactions, 0 fact.
+
+## 5 Dec 08:50 UTC round (th9)
+- Scrape: 3 new. Skipped saber2080 (racist title, 9 s) and 2 stableronaldo (same IRL limo stream, not GTA). 0 new previews; MissMikkaa heli preview still awaiting approval.
+- Counts: 0 narrated, 0 new reactions, 0 fact.
+
+## 5 Dec 09:50 UTC round (ti0)
+- Scrape: 4 new. Skipped BauPenner (German), Joe_Bartolozzi "silent disco" (slur in audio), 2 stableronaldo (IRL). 0 new previews; MissMikkaa heli preview still awaiting approval.
+- Counts: 0 narrated, 0 new reactions, 0 fact.
+
+## 5 Dec 10:50 UTC round (ti1)
+- Scrape: 1 genuinely new GTA clip (saber2080 "g-wagon levitation", 14.7 s, dusk): G-wagon tips on its side mid-mission. Skipped: weak payoff, and this channel had a racist-titled clip last round, so not promoting it. Rest were repeats of skipped BauPenner (German) / Joe_Bartolozzi (slur) / stableronaldo (IRL).
+- 0 new previews; MissMikkaa heli preview still awaiting approval. Counts: 0 narrated, 0 new reactions, 0 fact.
+
+## 5 Dec 11:50 UTC round (ti2)
+- Scrape: 1 new (VEGETTA777, Spanish stream; skipped). Others were repeats already skipped. 0 new previews; MissMikkaa heli preview still awaiting approval.
+- Counts: 0 narrated, 0 new reactions, 0 fact.
+
+## 5 Dec 12:50 UTC round (ti3)
+- Scrape: 0 new usable clips. Trends run (see research/trends.md). Balance 1,419.
+- 0 new previews; MissMikkaa heli preview still awaiting approval. Counts: 0 narrated, 0 new reactions, 0 fact. First YouTube Short of the batch goes public 13:50.
