@@ -809,3 +809,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Stormfall33 "WICKED" (GTA VI, 19 s): car jumps an opening drawbridge. Built preview clips/stormfall-drawbridge-jump.json (0-13 s, ends before a game-dialogue swear at ~18 s; facecam [0.79,0.52,0.18,0.33]; burn_captions false, stream already has captions; cover 4.5 s mid-air). Sent to owner.
 - Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump.
 - Counts today: narrated 0, reactions 9 posted + 4 previews, fact 0. Disk 16 GB free.
+
+## 5 Dec 22:50 UTC round (tj3)
+- New clips: 6. jasontheween + KaiCenat "Lacy" are Just Chatting; 2 ohnePixel are Fortnite; ohnePixel PGL co-stream not GTA.
+- ohnePixel "gta6" (60 s, GTA VI Audacity mission stunt off the tennis-complex awning): skipped; streamer barely reacts and the game dialogue has 5+ swears across the beat (too many mutes). Logged for longform reference only.
+- Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump.
+- Counts today: narrated 0, reactions 9 posted + 4 previews, fact 0. Disk 16 GB free.
