@@ -715,3 +715,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 5 Dec 01:50 UTC round (th2)
 - Scraped 12 channels + GTA 6 category. Only new clip: chowh1 (French stream, sponsor title). Skipped. Nothing built.
 - Awaiting owner yes on 8 previews. Counts 5 Dec: 0 narrated, 0 fact, 0 new reactions.
+
+## 5 Dec 02:50 UTC round (th3)
+- Scraped 12 channels + GTA 6 category. New: CohhCarnage "I swear it wasn't there" (checked: night bike-into-pole crash, only ~3 s readable, rest dark dialogue; facecam blocked by plushie; skipped as weak), MontanaBlack88 ragdoll clip (German; skipped). Nothing built.
+- Awaiting owner yes on 8 previews. Counts 5 Dec: 0 narrated, 0 fact, 0 new reactions.
