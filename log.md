@@ -737,3 +737,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 5 Dec 05:50 UTC round (th6)
 - Scrape: 1 new clip (stableronaldo "junko", IRL limo stream, not GTA; skipped). 0 new previews.
 - Posting queue: 9 approved clips scheduled this morning (see entry above). Counts today: 0 narrated, 9 reactions scheduled, 0 fact videos.
+
+## 5 Dec 06:50 UTC round (th7)
+- Scrape: 1 new clip (MissMikkaa "The Great Escape", 414 views). Built reaction preview clips/mikkaa-easy-heli-getaway (26 s, stack; facecam cropped to face only; stream captions + in-game swear subtitle blurred via mikka_heli_blur.mp4). Sent to owner; awaiting approval.
+- Counts: 0 narrated, 1 reaction preview, 0 fact. 9 approved clips scheduled (first IG 06:30 went out per schedule).
