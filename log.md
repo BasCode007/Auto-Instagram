@@ -742,3 +742,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scrape: 1 new clip (MissMikkaa "The Great Escape", 414 views). Built reaction preview clips/mikkaa-easy-heli-getaway (26 s, stack; facecam cropped to face only; stream captions + in-game swear subtitle blurred via mikka_heli_blur.mp4). Sent to owner; awaiting approval.
 - Counts: 0 narrated, 1 reaction preview, 0 fact. 9 approved clips scheduled (first IG 06:30 went out per schedule).
 - Verified: aryssa-price-of-kindness live on IG https://www.instagram.com/reel/Dgjo-IdRUC0/ (06:30) and TikTok https://www.tiktok.com/@vicecityreplayzvi/video/7715707328951094548 (06:45).
+
+## 5 Dec 07:50 UTC round (th8)
+- Scrape: 0 new clips (all channels + category). 0 new previews. MissMikkaa heli preview still awaiting owner approval.
+- Counts: 0 narrated, 0 new reactions, 0 fact.
