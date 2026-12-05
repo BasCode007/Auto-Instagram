@@ -762,3 +762,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 5 Dec 11:50 UTC round (ti2)
 - Scrape: 1 new (VEGETTA777, Spanish stream; skipped). Others were repeats already skipped. 0 new previews; MissMikkaa heli preview still awaiting approval.
 - Counts: 0 narrated, 0 new reactions, 0 fact.
+
+## 5 Dec 12:50 UTC round (ti3)
+- Scrape: 0 new usable clips. Trends run (see research/trends.md). Balance 1,419.
+- 0 new previews; MissMikkaa heli preview still awaiting approval. Counts: 0 narrated, 0 new reactions, 0 fact. First YouTube Short of the batch goes public 13:50.

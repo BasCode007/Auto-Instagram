@@ -127,3 +127,12 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
 - Russian "wires in GTA 6" / "fight in the ghetto" detail and fight clips 11-24K: detail + fight formats keep working.
 - Action: glitch/bug Shorts (11-15 s) and fight clips from streams; end every Short with a direct question. Comparisons still need legal GTA 5 footage (skip).
 - vidIQ balance: 1,429 credits (1,299 renewable + 130 add-on), renews 18 Dec. Today: trends 5.
+
+## 5 Dec 12:52 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 3 Dec, all languages)
+- Comparisons still top: Edzio "GTA 5 vs GTA 6" 357K in a day (22 s, 1.28M subs); "Physics Comparison: GTA 6 VS GTA 5" now 227K; "RUNNING IN GTA 5 VS GTA 6" 42K (9 s).
+- Rare cars / discoveries: RU "2 rare cars in GTA 6" 261K (58 s, 8.9K subs). Discovery Shorts with a specific item keep breaking out for small channels.
+- Memes: "GTA 6 MEMES" now 258K on an 836-sub channel (11 s, 336 comments) - short meme edits keep compounding.
+- Nostalgia: "San Andreas hood in GTA 6" 20K on 1.4K subs -> our DarkViperAU "get on the damn train" clip (out 13:30 IG today) fits this angle.
+- PC port news (RU) 404K: news, skip (unverified for us).
+- Action: (1) "rare car" / hidden-vehicle discovery Shorts from stream clips; (2) keep 9-15 s glitch/meme reactions; (3) San Andreas nostalgia angle in captions. Comparisons still need legal GTA 5 footage (skip).
+- vidIQ balance: 1,419 credits (1,289 renewable + 130 add-on), renews 18 Dec. Today: user_videos 5 (00:50) + trends 5 = 10.
