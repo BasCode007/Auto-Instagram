@@ -706,3 +706,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 4 Dec 23:50 UTC round (tg23)
 - Scraped 12 channels + GTA 6 category. New: DarkViperAU "GTA SA Reference in GTA 6" (daylight; Lucia misses the metro, in-game line "All you had to do was get on the damn train", streamer reacts) -> built preview **dva-missed-the-train-reference** (stack, 21 s, facecam [0.815,0.185,0.165,0.19], burned-in stream captions blurred, own captions with sh*t starred + muted). Sent to owner.
 - Day total 4 Dec: 0 narrated, 0 fact, 8 reactions pending approval (none posted; all four YouTube slots unused).
+
+## 5 Dec 00:50 UTC round (th1)
+- Scraped 12 channels + GTA 6 category. New: Dumpert (Dutch, 6 s), ennaouii (Chinese). Skipped. Nothing built.
+- Daily YouTube snapshot (5 credits): unchanged, still suppressed; see performance.md.
+- Awaiting owner yes on 8 previews (first free YouTube slot 5 Dec 13:50). Counts 5 Dec so far: 0 narrated, 0 fact, 0 new reactions.
