@@ -778,3 +778,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 5 Dec 15:50 UTC round (ti6)
 - Scrape: 6 new. Skipped 2 caseoh_ (indie house game, not GTA), 2 MissMikkaa (cant-reach-money: weak + weapon menus; cave catch: dark, no clear payoff), Staryuuki + Roier (Spanish). 0 new previews.
 - Pending approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike. Counts: 0 narrated, 0 new reactions, 0 fact.
+
+## 5 Dec 16:50 UTC round (ti7)
+- New clips: 3. caseoh_ "face" and "the car" are Evil Among Shadows (not GTA), skipped. AdrianaChechik_ GTA VI clip skipped (channel is adult-content creator; brand-safety risk).
+- No new previews. Still awaiting owner approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike.
+- Counts today: narrated 0, reactions 9 posted + 3 previews, fact 0. Disk 16 GB free.
