@@ -733,3 +733,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Instagram hourly 06:30–14:30 UTC; TikTok every 90 min 06:45–18:45 UTC.
 - YouTube: all 9 uploaded (no daily-limit refusal), private until publishAt: 5 Dec 13:50/16:50/19:50/22:50, 6 Dec 13:50/16:50/19:50/22:50, 7 Dec 13:50.
 - Pending previews queue now empty.
+
+## 5 Dec 05:50 UTC round (th6)
+- Scrape: 1 new clip (stableronaldo "junko", IRL limo stream, not GTA; skipped). 0 new previews.
+- Posting queue: 9 approved clips scheduled this morning (see entry above). Counts today: 0 narrated, 9 reactions scheduled, 0 fact videos.
