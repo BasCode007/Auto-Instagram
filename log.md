@@ -727,3 +727,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 5 Dec 04:50 UTC round (th5)
 - Scraped 12 channels + GTA 6 category. New: Swagg "is he immortal" (checked: same sniper-tower session as the pending swagg-npc-sniper-revenge; mostly a static scope view of a downed NPC, then weapon menu; skipped as weak/near-repeat), caseoh_ "table full" (same non-GTA session; skipped). Nothing built.
 - Awaiting owner yes on 9 previews. Counts 5 Dec: 0 narrated, 0 fact, 1 reaction pending.
+
+## 5 Dec 05:50 UTC — Posted all 9 approved clips (owner: "post all the clips to all the required platforms")
+- One vidIQ draft per clip (IG + TikTok + YouTube), all checks passed, 0 credits. Record: media/edits/drafts_5dec.json.
+- Instagram hourly 06:30–14:30 UTC; TikTok every 90 min 06:45–18:45 UTC.
+- YouTube: all 9 uploaded (no daily-limit refusal), private until publishAt: 5 Dec 13:50/16:50/19:50/22:50, 6 Dec 13:50/16:50/19:50/22:50, 7 Dec 13:50.
+- Pending previews queue now empty.
