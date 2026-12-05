@@ -746,3 +746,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 5 Dec 07:50 UTC round (th8)
 - Scrape: 0 new clips (all channels + category). 0 new previews. MissMikkaa heli preview still awaiting owner approval.
 - Counts: 0 narrated, 0 new reactions, 0 fact.
+
+## 5 Dec 08:50 UTC round (th9)
+- Scrape: 3 new. Skipped saber2080 (racist title, 9 s) and 2 stableronaldo (same IRL limo stream, not GTA). 0 new previews; MissMikkaa heli preview still awaiting approval.
+- Counts: 0 narrated, 0 new reactions, 0 fact.
