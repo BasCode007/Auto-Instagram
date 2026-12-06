@@ -916,3 +916,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - YouTube: max-cop-car-hit-and-run (Mws-fkQu1w4) public at 16:50 UTC.
 - Awaiting owner approval (6): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback.
 - Counts: narrated 0, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
+
+## 6 Dec 17:50 UTC round (tl2)
+- GTA VI category: Shylily "YEET" (585 views, 18 s) skipped: only ~7 s of gameplay before it sits on the static map menu (under the 12 s minimum), plus swears in the game dialogue.
+- Nothing else new at 50+ views on the 12 channels. No preview this round.
+- YouTube: snaps (BbA_hX9ZlmE) public 19:50 UTC, dva (FzY3xegLZDg) 22:50.
+- Awaiting owner approval (6): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback.
+- Counts: narrated 0, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
