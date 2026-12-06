@@ -897,3 +897,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - New clips: 1. Ludwig "Leslie <3" is Fast53. Skipped.
 - Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
 - Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
+
+## 6 Dec 14:50 UTC round (tk9)
+- New clips: 2. Ludwig "Squeex flashback" is Fast53. Aryssa614 "jason tried to fly" (GTA VI, 13 s): 11 of 13 s are the static map screen, the "fly" moment happens off-screen in about 1 s of mall footage. Skipped (static menu).
+- Correction: the 6 Dec 13:50 UTC YouTube slot was swagg-npc-sniper-revenge (QToVCuKqvMI), not the cop-car clip. max-cop-car-hit-and-run (Mws-fkQu1w4) goes public 16:50 UTC.
+- Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
+- Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
