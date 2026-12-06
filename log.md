@@ -827,3 +827,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Balance 1,414 (1,284 renewable + 130 add-on), resets 18 Dec. Credits used today: 5.
 - Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump.
 - Counts: narrated 0, reactions 9 posted + 4 previews, fact 0. Disk 16 GB free.
+
+## 6 Dec 01:50 UTC round (tj6)
+- New clips: 9. jasontheween x2 Just Chatting; Loserfruit Fortnite; Ludwig x4 Fast53/off-game; ohnePixel 8 s. Skipped.
+- RomiRain "NO Restarts" (GTA VI, 27 s): truck misses the turn and flies off the overpass into the river. Built preview clips/romi-no-restarts-river.json: segments 0-8.2 + 11.3-24.5 (21.4 s; dark underwater stretch and closing map menu cut), facecam cropped face-only [0.805,0.668,0.135,0.142] to keep the low-cut top out of frame, burn_captions false (stream captions), no swears. Sent to owner.
+- Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
+- Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
