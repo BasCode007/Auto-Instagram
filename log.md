@@ -892,3 +892,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Daily trends (5 credits) logged in research/trends.md: Easter egg / returning-character Shorts (Lance Vance, Mandy) breaking out; comparisons, tricks and ending Shorts still steady.
 - Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
 - Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Credits used today: 10. Disk 16 GB free.
+
+## 6 Dec 13:50 UTC round (tk8)
+- New clips: 1. Ludwig "Leslie <3" is Fast53. Skipped.
+- Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
+- Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
