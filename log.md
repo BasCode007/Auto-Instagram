@@ -820,3 +820,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - New clips: 9. yaritaiji (Japanese, 9 s); 7 ohnePixel all Fortnite / off-game (vibe code); xQc "Wholesome dad momento" is Just Chatting. All skipped.
 - Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump.
 - Day total 5 Dec: narrated 0, reactions 9 posted + 4 previews, fact 0. Disk 16 GB free.
+
+## 6 Dec 00:50 UTC round (tj5)
+- New clips: 5. ohnePixel x2 Fortnite; xQc "gas leak" Just Chatting; Ludwig "score" (GTA VI category) is giveaway/off-game talk; Jill "JILL'S IN GTA 6" is a static shot of an NPC's back, first frame shows a bare-backed character, plus a sponsor overlay on screen. All skipped.
+- Daily engagement (vidiq_user_videos, 5 credits): the 4 Shorts that went public 5 Dec (6x2IQkiH16E, tMutpAdP6zw, naq5F3PBz2k, X_NtNN95tpQ) all 0 views. Best channel Shorts still C7CVht5jjSQ (28) and 197kSpvya7Y (20). Every Short since 28 Nov is at 0-4 views: YouTube distribution still looks suppressed. Note: the vidIQ-drafted uploads carry no tags (tags []).
+- Balance 1,414 (1,284 renewable + 130 add-on), resets 18 Dec. Credits used today: 5.
+- Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump.
+- Counts: narrated 0, reactions 9 posted + 4 previews, fact 0. Disk 16 GB free.
