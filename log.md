@@ -953,3 +953,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - YouTube: dva (FzY3xegLZDg) public 22:50 UTC. Next: rideshare (u4c8H6-4kvs) 7 Dec 13:50.
 - Awaiting owner approval (6): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback.
 - Counts: narrated 0, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
+
+## 6 Dec 23:50 UTC round (tl8)
+- Only new 50+ view clip: Ludwig "evil neuro" (Fast53 category), not GTA. Skipped. No preview this round.
+- YouTube: next Short is rideshare (u4c8H6-4kvs) 7 Dec 13:50 UTC.
+- Awaiting owner approval (6): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback.
+- Counts: narrated 0, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free. Next round (00:50) runs the daily vidiq_user_videos + balance check.
