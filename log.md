@@ -855,3 +855,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - New clips: 2. MontanaBlack88 (German) and Loserfruit (Fortnite). Skipped.
 - Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
 - Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
+
+## 6 Dec 06:50 UTC round (tk1)
+- New clips: 2 (GTA VI category). vei "o7 Jason" (VTuber): 4 s of gameplay with a blood pool, then 25 s of static pause menu; skipped (static menu, gore). notandierhoe "STREAMAS DAY3": off-game talk and political swearing over a menu; skipped.
+- Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
+- Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
