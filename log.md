@@ -876,3 +876,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - MissMikkaa "pancaked by truck" (GTA VI, 51 s): bike crash into WASTED in the first 4 s with no on-camera reaction, then 40 s of black/loading/respawn/menu while she explains it afterwards. Skipped (static/loading, reaction comes after the action).
 - Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
 - Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
+
+## 6 Dec 10:50 UTC round (tk5)
+- New clips: 2, both Loserfruit Fortnite. Skipped.
+- Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
+- Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
