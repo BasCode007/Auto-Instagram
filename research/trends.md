@@ -136,3 +136,11 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
 - PC port news (RU) 404K: news, skip (unverified for us).
 - Action: (1) "rare car" / hidden-vehicle discovery Shorts from stream clips; (2) keep 9-15 s glitch/meme reactions; (3) San Andreas nostalgia angle in captions. Comparisons still need legal GTA 5 footage (skip).
 - vidIQ balance: 1,419 credits (1,289 renewable + 130 add-on), renews 18 Dec. Today: user_videos 5 (00:50) + trends 5 = 10.
+
+## 6 Dec 12:52 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 4 Dec, all languages)
+- Easter eggs / returning characters are the new breakout: ZacCoxTV "GTA 6 LANCE VANCE EASTER EGG (RETURNING CHARACTERS)" 15K in 5 h (20 s, 3.3K vph); GronkhReacts "Mandy in GTA 6!" 80K (39 s). Idea: "Did you know" Shorts on returning-character cameos, only where we have real footage.
+- Comparisons still steady: "GTA 5 VS GTA 6 ARMY COMPARISON" 25K on 6.7K subs; "gta 6 vs gta 5" 21.5K on 1.5K subs (30 s).
+- Hidden message / tricks: PL "UKRYTY PRZEKAZ GTA 6" (hidden message) 133K (13 s); HR "GTA 6 TRIKOVI" 102K. Tips/tricks Shorts travel across languages.
+- Ending Shorts still pull on tiny channels: "The GTA 6 Ending." 23K on 628 subs (27 s).
+- Memes keep working on zero-sub channels: "GTA 6 Memes" 30K on 9 subs.
+- Balance after this call: ~1,409. Credits used today: 10.
