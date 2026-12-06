@@ -833,3 +833,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - RomiRain "NO Restarts" (GTA VI, 27 s): truck misses the turn and flies off the overpass into the river. Built preview clips/romi-no-restarts-river.json: segments 0-8.2 + 11.3-24.5 (21.4 s; dark underwater stretch and closing map menu cut), facecam cropped face-only [0.805,0.668,0.135,0.142] to keep the low-cut top out of frame, burn_captions false (stream captions), no swears. Sent to owner.
 - Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
 - Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
+
+## 6 Dec 02:50 UTC round (tj7)
+- New clips: 6. IlloJuan (Spanish, 6 s); jasontheween x3 Just Chatting. Skipped.
+- IShowSpeed "speed is traumatized 34" (GTA VI, 60 s): reaction to the bridge ending cutscene. Skipped: same scene as the already-posted story-gta6-bridge-ending (hK6a3ozV4-4), so a repeat, and the first 30 s are blood-covered character close-ups (gore close-up rule); the remaining wide shots run into the end credits.
+- KaiCenat "gta" (GTA VI, 46 s): Kingfishers shootout mission. Skipped: Kai barely reacts on camera, game dialogue opens with a swear, mostly mission objective footage. Noted for longform (mission set piece, truck explosion ~38 s).
+- Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
+- Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
