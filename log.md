@@ -909,3 +909,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Posted schedule: YouTube max-cop-car-hit-and-run (Mws-fkQu1w4) goes public 16:50 UTC; snaps 19:50; dva 22:50.
 - Still awaiting owner approval (5): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
 - Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
+
+## 6 Dec 16:50 UTC round (tl1)
+- GTA VI category: Zearxy "How in the world did that happen?" (688 views, 13.7 s, English). Street race, a bump flips the car and it drops from 8th to 16th. Built clips/zearxy-race-flip-comeback.json (stack, face-only facecam [0.79,0.245,0.143,0.15] to keep the low-cut top out, game y 1.0 to cut the stream banner, cover 4.9 s mid-flip). Preview sent.
+- Nothing else new at 50+ views on the 12 channels.
+- YouTube: max-cop-car-hit-and-run (Mws-fkQu1w4) public at 16:50 UTC.
+- Awaiting owner approval (6): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback.
+- Counts: narrated 0, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
