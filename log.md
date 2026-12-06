@@ -870,3 +870,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - New clips: 3. xQc "LMFAOOO" Just Chatting. Aryssa614 "classic littering" (GTA VI, 14 s): walking through a park lining up a throw, no visible payoff; skipped. Saruei "NEW OUTFIT" (GTA VI, 30 s, VTuber): motorbike hits a lamp post and the rider is thrown, but there's almost no voice reaction and 2/3 of the clip is just riding; skipped.
 - Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
 - Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
+
+## 6 Dec 09:50 UTC round (tk4)
+- New clips: 6. KaiCenat, Loserfruit, xQc all Fortnite; Ludwig 6 s; nyanners off-game crude bit. Skipped.
+- MissMikkaa "pancaked by truck" (GTA VI, 51 s): bike crash into WASTED in the first 4 s with no on-camera reaction, then 40 s of black/loading/respawn/menu while she explains it afterwards. Skipped (static/loading, reaction comes after the action).
+- Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
+- Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
