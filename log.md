@@ -840,3 +840,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - KaiCenat "gta" (GTA VI, 46 s): Kingfishers shootout mission. Skipped: Kai barely reacts on camera, game dialogue opens with a swear, mostly mission objective footage. Noted for longform (mission set piece, truck explosion ~38 s).
 - Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
 - Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
+
+## 6 Dec 03:50 UTC round (tj8)
+- New clips: 4, all Ludwig on Fast53 (not GTA) or 9 s. Skipped.
+- Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
+- Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
