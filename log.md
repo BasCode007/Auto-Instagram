@@ -923,3 +923,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - YouTube: snaps (BbA_hX9ZlmE) public 19:50 UTC, dva (FzY3xegLZDg) 22:50.
 - Awaiting owner approval (6): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback.
 - Counts: narrated 0, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
+
+## 6 Dec 18:50 UTC round (tl3)
+- No new GTA VI clips at 50+ views on the 12 channels or the category. No preview this round.
+- YouTube: snaps (BbA_hX9ZlmE) public 19:50 UTC, dva (FzY3xegLZDg) 22:50.
+- Awaiting owner approval (6): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback.
+- Counts: narrated 0, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
