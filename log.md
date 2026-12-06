@@ -865,3 +865,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - New clips: 5. jasontheween Just Chatting; KaiCenat flagged "Sexual Themes"; Loserfruit Fortnite; Ludwig 5 s; TheBurntPeanut "ROB RUN" (not GTA). All skipped.
 - Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
 - Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
+
+## 6 Dec 08:50 UTC round (tk3)
+- New clips: 3. xQc "LMFAOOO" Just Chatting. Aryssa614 "classic littering" (GTA VI, 14 s): walking through a park lining up a throw, no visible payoff; skipped. Saruei "NEW OUTFIT" (GTA VI, 30 s, VTuber): motorbike hits a lamp post and the rider is thrown, but there's almost no voice reaction and 2/3 of the clip is just riding; skipped.
+- Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
+- Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
