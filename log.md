@@ -903,3 +903,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Correction: the 6 Dec 13:50 UTC YouTube slot was swagg-npc-sniper-revenge (QToVCuKqvMI), not the cop-car clip. max-cop-car-hit-and-run (Mws-fkQu1w4) goes public 16:50 UTC.
 - Awaiting approval: mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
 - Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
+
+## 6 Dec 15:50 UTC round (tl0)
+- Scraped 24 h Twitch clips for the 12 channels + GTA VI category: no new English GTA VI clip at 50+ views that hasn't been reviewed (IShowSpeed and CaseOh clips today are all under 35 views). No preview this round.
+- Posted schedule: YouTube max-cop-car-hit-and-run (Mws-fkQu1w4) goes public 16:50 UTC; snaps 19:50; dva 22:50.
+- Still awaiting owner approval (5): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river.
+- Counts: narrated 0, reactions 9 posted + 5 previews, fact 0. Disk 16 GB free.
