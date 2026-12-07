@@ -1065,3 +1065,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraped 12 channels + GTA VI category: no new unseen GTA 6 gameplay clips. No preview this round.
 - Delivered: mikkaa-easy-heli-getaway on Instagram 16:45 (https://www.instagram.com/reel/Dgp43X4BDh1/). Zearxy race Short goes public on YouTube 16:50 (https://youtu.be/OYxkVY8nAUg). Drawbridge on TikTok next at 17:15.
 - Credits: 0 this round (38 today). Counts: narrated 1, reactions 15, fact 0 posted. Nothing awaiting approval.
+
+## 7 Dec 17:50 UTC round (tn6)
+- Scraped 12 channels + GTA VI category: no new unseen GTA 6 gameplay clips. No preview this round.
+- Delivered: stormfall-drawbridge-jump on TikTok 17:15 (https://www.tiktok.com/@vicecityreplayzvi/video/7716611825504242950); romi-no-restarts-river on Instagram 17:45 (https://www.instagram.com/reel/Dgp_xTZRapV/).
+- Credits: 0 this round (38 today). Counts: narrated 1, reactions 15, fact 0 posted. Nothing awaiting approval.
