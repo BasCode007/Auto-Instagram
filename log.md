@@ -1013,3 +1013,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Credits used 7 Dec: 33 (user_videos 5 + voiceover 28).
 - Awaiting owner approval (7): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback, story-pool-void-glitch.
 - Counts: narrated 0 posted + 1 preview, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
+
+## 7 Dec 09:50 UTC round (tm8)
+- No new GTA VI clips at 50+ views on the 12 channels or the category. No preview this round.
+- YouTube: rideshare (u4c8H6-4kvs) public 13:50 UTC today.
+- Awaiting owner approval (7): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback, story-pool-void-glitch.
+- Counts: narrated 0 posted + 1 preview, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
