@@ -1075,3 +1075,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Only candidate: ohnePixel "Caedrel FACEPLANT" (Fortnite), skipped. No preview this round.
 - Delivered: mikkaa-easy-heli-getaway on TikTok 18:45 (https://www.tiktok.com/@vicecityreplayzvi/video/7716635045959585076); cohh-angry-cyclist-bike on Instagram 18:45 (https://www.instagram.com/reel/DgqGmOsBQwA/).
 - Credits: 0 this round (38 today). Counts: narrated 1, reactions 15, fact 0 posted. Nothing awaiting approval.
+
+## 7 Dec 19:50 UTC round (tn8)
+- Candidates: Repaz (German) and 2 ohnePixel Fortnite clips, skipped. No preview this round.
+- Delivered: stormfall-manual-wasted on Instagram 19:45 (https://www.instagram.com/reel/DgqNeoFTO2p/). All 7 of today's clips are now on Instagram. Pool-void Short goes public on YouTube 19:50.
+- Credits: 0 this round (38 today). Counts: narrated 1, reactions 15, fact 0 posted. Nothing awaiting approval.
