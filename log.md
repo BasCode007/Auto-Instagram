@@ -1080,3 +1080,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Candidates: Repaz (German) and 2 ohnePixel Fortnite clips, skipped. No preview this round.
 - Delivered: stormfall-manual-wasted on Instagram 19:45 (https://www.instagram.com/reel/DgqNeoFTO2p/). All 7 of today's clips are now on Instagram. Pool-void Short goes public on YouTube 19:50.
 - Credits: 0 this round (38 today). Counts: narrated 1, reactions 15, fact 0 posted. Nothing awaiting approval.
+
+## 7 Dec 20:50 UTC round (tn9)
+- Only candidate: bratishkinOFF (Russian), skipped. No preview this round.
+- Delivered: romi-no-restarts-river on TikTok 20:15 (https://www.tiktok.com/@vicecityreplayzvi/video/7716658194965138695). TikTok 5/7; next 21:45, 23:15. YouTube drawbridge 22:50.
+- Credits: 0 this round (38 today). Counts: narrated 1, reactions 15, fact 0 posted. Nothing awaiting approval.
