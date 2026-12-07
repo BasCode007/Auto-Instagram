@@ -972,3 +972,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - JasonTheWeen "U GOT MAIL" and ohnePixel "gambling addict" are Just Chatting. Skipped. No preview this round.
 - Awaiting owner approval (6): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback.
 - Counts: narrated 0, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
+
+## 7 Dec 02:50 UTC round (tm1)
+- GTA VI category: BruceDropEmOff "ebike kids" (555 views, 15 s) skipped: slur in the streamer's audio, and the clip is too short to trim around it.
+- JasonTheWeen clips are Just Chatting; ohnePixel "tiktok" is Counter-Strike. Skipped. No preview this round.
+- Awaiting owner approval (6): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback.
+- Counts: narrated 0, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
