@@ -966,3 +966,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Balance (free): 1,404 (1,274 renewable + 130 add-on), resets 18 Dec. 5 credits used on 7 Dec.
 - Awaiting owner approval (6): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback.
 - Counts: narrated 0, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
+
+## 7 Dec 01:50 UTC round (tm0)
+- GTA VI category: Juicy_Tao "Sleeping with the fishes" (590 views) skipped: no facecam (can't be a reaction), dark underwater footage, no clear payoff; Flats "test" (586) skipped: award speech, off-game talk.
+- JasonTheWeen "U GOT MAIL" and ohnePixel "gambling addict" are Just Chatting. Skipped. No preview this round.
+- Awaiting owner approval (6): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback.
+- Counts: narrated 0, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
