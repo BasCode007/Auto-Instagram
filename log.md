@@ -1006,3 +1006,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - YouTube: rideshare (u4c8H6-4kvs) public 13:50 UTC today.
 - Awaiting owner approval (6): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback.
 - Counts: narrated 0, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
+
+## 7 Dec 08:50 UTC round (tm7)
+- GTA VI category: Vargskelethor "The GTA BACKROOMS" (631 views, 60 s). No facecam, so built as a narrated glitch Short: clips/story-pool-void-glitch.json (full layout, game audio 0, 5 segments 18.2 s, the 20 s pitch-black void stretch cut). Voiceover Liam, 4 lines, 267 chars, 28 credits. Preview sent.
+- ohnePixel "Fortnite Crew" not GTA. Skipped.
+- Credits used 7 Dec: 33 (user_videos 5 + voiceover 28).
+- Awaiting owner approval (7): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback, story-pool-void-glitch.
+- Counts: narrated 0 posted + 1 preview, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
