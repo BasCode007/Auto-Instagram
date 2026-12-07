@@ -988,3 +988,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Only new 50+ view clip: ohnePixel "NOSCOPE" (Counter-Strike), not GTA. Skipped. No preview this round.
 - Awaiting owner approval (6): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback.
 - Counts: narrated 0, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
+
+## 7 Dec 05:50 UTC round (tm4)
+- GTA VI category: HappyDies "Труп на болоте" (1K views) skipped: Russian-language stream (English-only for reactions).
+- ohnePixel "miku" not GTA. Skipped. No preview this round.
+- Awaiting owner approval (6): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback.
+- Counts: narrated 0, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
