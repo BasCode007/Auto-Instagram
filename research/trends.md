@@ -144,3 +144,12 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
 - Ending Shorts still pull on tiny channels: "The GTA 6 Ending." 23K on 628 subs (27 s).
 - Memes keep working on zero-sub channels: "GTA 6 Memes" 30K on 9 subs.
 - Balance after this call: ~1,409. Credits used today: 10.
+
+## 7 Dec 12:52 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 5 Dec, all languages)
+- Comparisons are the biggest again: NobiTalks "GTA 4 vs GTA 6 - The Realism Difference!" 555K in 2 days on 5K subs (73 s, 13K vph). GTA 4 vs 6 is a fresh angle beside GTA 5 vs 6.
+- Ending / story edits: OMKAR PLAYS "GTA 6 DESERVES THIS ENDING..." 229K in a day on 7.9K subs (22 s cinematic edit, 11K vph). Story/ending Shorts are pulling; ours must stay real footage + narration, no fan edits.
+- Easter eggs / references keep growing: ZacCoxTV Lance Vance cameo now 143K (was 15K yesterday); SurpriseFact "THE HIDDEN GTA 5 REFERENCE IN GTA 6" 58K (38 s). "Did you know" reference Shorts are a clear lane.
+- NPC moments: RoyalPear "insane GTA 6 NPC" 156K (53 s); "NPC GITANO GTA 6" 23K. Random-encounter / NPC clips still travel.
+- Small utility tips: "Dot Crosshair/Reticle GTA 6" 44K (21 s, settings tip). "Things I learned" tips Shorts work.
+- Memes: "GTA 6 is released" 137K (8 s).
+- Balance after this call: about 1,371 (5 + 28 + 5 = 38 credits used on 7 Dec).

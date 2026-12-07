@@ -1031,3 +1031,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - YouTube: rideshare (u4c8H6-4kvs) public 13:50 UTC. Next round (12:50) runs the daily trends check.
 - Awaiting owner approval (7): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback, story-pool-void-glitch.
 - Counts: narrated 0 posted + 1 preview, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
+
+## 7 Dec 12:50 UTC round (tn1)
+- GTA VI category: MissMikkaa "art style" (605 views) skipped: weak payoff (walking past paintings), joke relies on the artwork. Shylily "type shit" skipped (avatar design, same as before). Italian (Sabaku), Dutch (Duncan) and nabiltoocrazy (Just-Chatting-style rant, title not brand-safe) skipped. ohnePixel Fortnite skipped. No preview this round.
+- Daily trends (vidiq_trending_videos, 5 credits) logged in research/trends.md: GTA 4 vs GTA 6 comparison 555K on 5K subs; ending/story Shorts 229K; Easter-egg/reference Shorts growing (Lance Vance 143K); NPC moments 156K.
+- Credits used 7 Dec: 38 (under the ~40 budget). No more paid calls today.
+- Awaiting owner approval (7): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback, story-pool-void-glitch.
+- Counts: narrated 0 posted + 1 preview, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
