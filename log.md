@@ -1038,3 +1038,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Credits used 7 Dec: 38 (under the ~40 budget). No more paid calls today.
 - Awaiting owner approval (7): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback, story-pool-void-glitch.
 - Counts: narrated 0 posted + 1 preview, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
+
+## 7 Dec 13:20 UTC: posted the 7 approved clips
+- Owner: "post all the approved clips to all platforms". Uploaded, drafted (all checks passed) and published 7 clips to Instagram, TikTok and YouTube. YouTube uploads now carry tags (12–13 each). No upload limit hit.
+- IG 13:45–19:45 hourly; TT 14:15–23:15 every 90 min; YT grid 7 Dec 16:50/19:50/22:50, 8 Dec 13:50/16:50/19:50/22:50.
+- IDs in media/edits/drafts_7dec.json; posted.json and youtube_schedule_3h updated. 0 credits used.
+- Counts: narrated 1 posted, reactions 15 posted, fact 0. Nothing awaiting approval.
