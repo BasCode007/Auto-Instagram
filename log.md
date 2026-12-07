@@ -1019,3 +1019,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - YouTube: rideshare (u4c8H6-4kvs) public 13:50 UTC today.
 - Awaiting owner approval (7): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback, story-pool-void-glitch.
 - Counts: narrated 0 posted + 1 preview, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
+
+## 7 Dec 10:50 UTC round (tm9)
+- GTA VI category: two more HappyDies clips (868 / 844 views), Russian-language stream. Skipped; whole channel added to the skip list.
+- No preview this round.
+- Awaiting owner approval (7): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback, story-pool-void-glitch.
+- Counts: narrated 0 posted + 1 preview, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
