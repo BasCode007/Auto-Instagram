@@ -1085,3 +1085,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Only candidate: bratishkinOFF (Russian), skipped. No preview this round.
 - Delivered: romi-no-restarts-river on TikTok 20:15 (https://www.tiktok.com/@vicecityreplayzvi/video/7716658194965138695). TikTok 5/7; next 21:45, 23:15. YouTube drawbridge 22:50.
 - Credits: 0 this round (38 today). Counts: narrated 1, reactions 15, fact 0 posted. Nothing awaiting approval.
+
+## 7 Dec 21:50 UTC round (to1)
+- Only candidate: ohnePixel "KRILLION WORLD RECORD" (not GTA 6), skipped. No preview this round.
+- Delivered: cohh-angry-cyclist-bike on TikTok 21:45 (https://www.tiktok.com/@vicecityreplayzvi/video/7716681379311848756). TikTok 6/7; last at 23:15. YouTube drawbridge 22:50.
+- Credits: 0 this round (38 today). Counts: narrated 1, reactions 15, fact 0 posted. Nothing awaiting approval.
