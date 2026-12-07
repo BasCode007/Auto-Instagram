@@ -959,3 +959,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - YouTube: next Short is rideshare (u4c8H6-4kvs) 7 Dec 13:50 UTC.
 - Awaiting owner approval (6): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback.
 - Counts: narrated 0, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free. Next round (00:50) runs the daily vidiq_user_videos + balance check.
+
+## 7 Dec 00:50 UTC round (tl9)
+- Scrape: no new GTA VI clips at 50+ views. No preview this round.
+- Daily YouTube check (vidiq_user_videos, 5 credits): still suppressed. 6 Dec Shorts: swagg QToVCuKqvMI 2 views, cop car Mws-fkQu1w4 2, snaps BbA_hX9ZlmE 0, dva FzY3xegLZDg 0. 5 Dec Shorts 0-3 views. All Shorts since 28 Nov at 0-3 views; vidIQ-drafted uploads still carry no tags. Owner should check YouTube Studio > Restrictions / copyright claims.
+- Balance (free): 1,404 (1,274 renewable + 130 add-on), resets 18 Dec. 5 credits used on 7 Dec.
+- Awaiting owner approval (6): mikkaa-easy-heli-getaway, stormfall-manual-wasted, cohh-angry-cyclist-bike, stormfall-drawbridge-jump, romi-no-restarts-river, zearxy-race-flip-comeback.
+- Counts: narrated 0, reactions 9 posted + 6 previews, fact 0. Disk 16 GB free.
