@@ -1090,3 +1090,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Only candidate: ohnePixel "KRILLION WORLD RECORD" (not GTA 6), skipped. No preview this round.
 - Delivered: cohh-angry-cyclist-bike on TikTok 21:45 (https://www.tiktok.com/@vicecityreplayzvi/video/7716681379311848756). TikTok 6/7; last at 23:15. YouTube drawbridge 22:50.
 - Credits: 0 this round (38 today). Counts: narrated 1, reactions 15, fact 0 posted. Nothing awaiting approval.
+
+## 7 Dec 22:50 UTC round (to2)
+- GTA VI category: CohhCarnage "Cohh Finally Finds A Normal Thing" (472 views) -> cohh-couch-stranger-kidnap (stack, 34.6 s, 4 segments, opening swear cut). Preview sent; awaiting owner approval.
+- Skipped: DarkViperAU "crazy ghosting" (easter-egg claim not shown in the footage).
+- Drawbridge Short goes public on YouTube 22:50 (https://youtu.be/b7t7o00T5UI). TikTok manual-wasted at 23:15.
+- Credits: 0 this round (38 today). Counts: narrated 1, reactions 15 posted + 1 preview, fact 0.
