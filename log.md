@@ -1096,3 +1096,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Skipped: DarkViperAU "crazy ghosting" (easter-egg claim not shown in the footage).
 - Drawbridge Short goes public on YouTube 22:50 (https://youtu.be/b7t7o00T5UI). TikTok manual-wasted at 23:15.
 - Credits: 0 this round (38 today). Counts: narrated 1, reactions 15 posted + 1 preview, fact 0.
+
+## 7 Dec 23:50 UTC round (to3)
+- Candidates: 2 rixordo clips (German), skipped. No new preview.
+- Delivered: stormfall-manual-wasted on TikTok 23:15 (https://www.tiktok.com/@vicecityreplayzvi/video/7716704601809915137). All 7 of today's clips now on Instagram and TikTok; YouTube 3/7 public, 4 more on 8 Dec.
+- Awaiting owner approval: cohh-couch-stranger-kidnap.
+- Credits: 0 this round (38 on 7 Dec). Counts: narrated 1, reactions 15 posted + 1 preview, fact 0.
