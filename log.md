@@ -1182,3 +1182,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 3 new clips: CaseOh "gotta yield" and "people" (both Just Chatting), skipped. Aryssa614 "jason jason jason" (GTA VI, 16 s): Jason dies getting into the getaway car, "Wasted"; about 12 s usable and a flat, quiet reaction, too thin for a reaction Short. Skipped.
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry.
 - Counts: narrated 1, reactions 15 posted + 2 awaiting approval, fact 0.
+
+## 8 Dec 16:50 UTC round (tq2)
+- 2 new clips: ElasticDroid "bro is blind af" (8 s, under the 12 s minimum), ashswag "Chat-Reaktion" (German). Both skipped.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry.
+- Counts: narrated 1, reactions 15 posted + 2 awaiting approval, fact 0.
