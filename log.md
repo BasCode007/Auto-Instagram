@@ -1216,3 +1216,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 8 Dec 22:50 UTC round (tq8)
 - No new clips. Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout.
 - Counts: narrated 1, reactions 15 posted + 3 awaiting approval, fact 0.
+
+## 8 Dec 23:50 UTC round (tq9)
+- 3 new clips: CaseOh "steve" (The Christmas Shift), xQc "Buddha racist?" (Just Chatting), CohhCarnage "Arkheron" (GTA VI category but off-game talk about another game shutting down). All skipped.
+- Next prefix tr1 (round.sh seen-regex covers tc-tr; extend before "ts").
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout.
+- Counts: narrated 1, reactions 15 posted + 3 awaiting approval, fact 0.
