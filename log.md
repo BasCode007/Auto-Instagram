@@ -1212,3 +1212,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Bigpuffer "death" (GTA VI, 30 s): story cutscene, police roadblock on a bridge, Jason and Lucia gunned down; streamer silent, hands on head. Built reaction Short bigpuffer-bridge-shootout (0-7.6 s + 23.5-30 s = 14.1 s); cut 7.6-23.5 s because it is a close-up of a head wound (gore). Story claims kept to what is on screen; "SPOILER ⚠️" first in all captions. Preview sent.
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout.
 - Counts: narrated 1, reactions 15 posted + 3 awaiting approval, fact 0.
+
+## 8 Dec 22:50 UTC round (tq8)
+- No new clips. Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout.
+- Counts: narrated 1, reactions 15 posted + 3 awaiting approval, fact 0.
