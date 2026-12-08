@@ -1171,3 +1171,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - Fanfan "cried after petting a dog": built reaction Short fanfan-pet-dog-cry (stack, 0.5-31 s, 30.5 s, no swears). Preview sent.
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry.
 - Counts: narrated 1, reactions 15 posted + 2 awaiting approval, fact 0.
+
+## 8 Dec 14:50 UTC round (tp9)
+- 2 new clips: Aryssa614 "forshadowing" (GTA VI, 15 s): rocket-bike stunt explodes far off-screen, frame centred on the character's rear, mostly swearing. Skipped. VooDooSh (Russian), skipped.
+- Next round prefix: extend the round.sh seen-prefix regex before using "ts"; tq1 next.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry.
+- Counts: narrated 1, reactions 15 posted + 2 awaiting approval, fact 0.
