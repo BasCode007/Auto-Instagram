@@ -1102,3 +1102,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Delivered: stormfall-manual-wasted on TikTok 23:15 (https://www.tiktok.com/@vicecityreplayzvi/video/7716704601809915137). All 7 of today's clips now on Instagram and TikTok; YouTube 3/7 public, 4 more on 8 Dec.
 - Awaiting owner approval: cohh-couch-stranger-kidnap.
 - Credits: 0 this round (38 on 7 Dec). Counts: narrated 1, reactions 15 posted + 1 preview, fact 0.
+
+## 8 Dec 00:50 UTC round (to4)
+- GTA VI category: Samwitch "just her shoulders" skipped (sexualised close-up of thong/oil scene for the whole clip; breaks the no-explicit rule). No new preview.
+- Engagement (vidiq_user_videos, 5 credits): all YouTube Shorts since 5 Dec still at 0-3 views, including the 3 tagged 7 Dec uploads (drawbridge, pool void, race: 0 views each). Tags did not change reach; channel still looks restricted. 4 private Shorts scheduled 8 Dec 13:50/16:50/19:50/22:50 confirmed.
+- Balance (free): 1,366 credits (1,236 renewable + 130 add-on), renews 18 Dec. Credits used 8 Dec: 5.
+- Awaiting owner approval: cohh-couch-stranger-kidnap. Counts: narrated 1, reactions 15 posted + 1 preview, fact 0.
