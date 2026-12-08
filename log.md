@@ -1108,3 +1108,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Engagement (vidiq_user_videos, 5 credits): all YouTube Shorts since 5 Dec still at 0-3 views, including the 3 tagged 7 Dec uploads (drawbridge, pool void, race: 0 views each). Tags did not change reach; channel still looks restricted. 4 private Shorts scheduled 8 Dec 13:50/16:50/19:50/22:50 confirmed.
 - Balance (free): 1,366 credits (1,236 renewable + 130 add-on), renews 18 Dec. Credits used 8 Dec: 5.
 - Awaiting owner approval: cohh-couch-stranger-kidnap. Counts: narrated 1, reactions 15 posted + 1 preview, fact 0.
+
+## 8 Dec 01:50 UTC round (to5)
+- Only candidate: gracelyra "Amazing Grace" (GTA VI category but off-game cable/setup talk), skipped. No new preview.
+- Awaiting owner approval: cohh-couch-stranger-kidnap. Credits: 0 this round (5 today). Counts: narrated 1, reactions 15 posted + 1 preview, fact 0.
