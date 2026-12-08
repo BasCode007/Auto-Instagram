@@ -1177,3 +1177,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Next round prefix: extend the round.sh seen-prefix regex before using "ts"; tq1 next.
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry.
 - Counts: narrated 1, reactions 15 posted + 2 awaiting approval, fact 0.
+
+## 8 Dec 15:50 UTC round (tq1)
+- 3 new clips: CaseOh "gotta yield" and "people" (both Just Chatting), skipped. Aryssa614 "jason jason jason" (GTA VI, 16 s): Jason dies getting into the getaway car, "Wasted"; about 12 s usable and a flat, quiet reaction, too thin for a reaction Short. Skipped.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry.
+- Counts: narrated 1, reactions 15 posted + 2 awaiting approval, fact 0.
