@@ -1201,3 +1201,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 8 Dec 19:50 UTC round (tq5)
 - No new clips. Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry.
 - Counts: narrated 1, reactions 15 posted + 2 awaiting approval, fact 0.
+
+## 8 Dec 20:50 UTC round (tq6)
+- Container looked restarted (new kernel); scratchpad tools and rendered previews intact. No recorders were running to restart.
+- No new clips. Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry.
+- Counts: narrated 1, reactions 15 posted + 2 awaiting approval, fact 0.
