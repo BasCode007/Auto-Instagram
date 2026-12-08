@@ -1129,3 +1129,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 1 new clip seen: Tminnzy "Swae Lee x Tminnzy" collab announcement, not gameplay, skipped.
 - No new preview. cohh-couch-stranger-kidnap still awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 1 awaiting approval, fact 0.
+
+## 8 Dec 06:50 UTC round (tp1)
+- 1 new clip seen: juansguarnizo (Spanish), skipped.
+- No new preview. cohh-couch-stranger-kidnap still awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 1 awaiting approval, fact 0.
