@@ -1143,3 +1143,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 8 Dec 08:50 UTC round (tp3)
 - No new clips. No new preview. cohh-couch-stranger-kidnap still awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 1 awaiting approval, fact 0.
+
+## 8 Dec 09:50 UTC round (tp4)
+- 2 new clips seen: Aryssa614 "just take a look at jason" (11 s, under the 12 s minimum; channel previously flagged for explicit content), MAKAR_FUN (Russian). Both skipped.
+- No new preview. cohh-couch-stranger-kidnap still awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 1 awaiting approval, fact 0.
