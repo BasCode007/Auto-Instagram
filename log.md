@@ -1120,3 +1120,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 8 Dec 03:50 UTC round (to7)
 - Only candidate: Aryssa614 "maybe it opens a secret door" (phallic award shelf the whole clip + explicit dialogue), skipped under the no-explicit rule. No new preview.
 - Awaiting owner approval: cohh-couch-stranger-kidnap. Credits: 0 this round (5 today). Counts: narrated 1, reactions 15 posted + 1 preview, fact 0.
+
+## 8 Dec 04:50 UTC round (to8)
+- Candidates: CaseOh "ggs" (Just Chatting), WELOVEGAMES (Russian), RealKatieB "concussins" (GTA VI, but NPC dialogue has repeated slurs), all skipped. No new preview.
+- Awaiting owner approval: cohh-couch-stranger-kidnap. Credits: 0 this round (5 today). Counts: narrated 1, reactions 15 posted + 1 preview, fact 0.
