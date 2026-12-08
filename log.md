@@ -1187,3 +1187,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 2 new clips: ElasticDroid "bro is blind af" (8 s, under the 12 s minimum), ashswag "Chat-Reaktion" (German). Both skipped.
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry.
 - Counts: narrated 1, reactions 15 posted + 2 awaiting approval, fact 0.
+
+## 8 Dec 17:50 UTC round (tq3)
+- 3 new clips: VooDooSh (Russian), Rubius (Spanish), LaynaLazar "WTF" (GTA VI, 30 s): checked frames, a sexual party-room scene ending on the pause menu. Banned content. All skipped.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry.
+- Counts: narrated 1, reactions 15 posted + 2 awaiting approval, fact 0.
