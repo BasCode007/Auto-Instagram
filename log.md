@@ -1124,3 +1124,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 8 Dec 04:50 UTC round (to8)
 - Candidates: CaseOh "ggs" (Just Chatting), WELOVEGAMES (Russian), RealKatieB "concussins" (GTA VI, but NPC dialogue has repeated slurs), all skipped. No new preview.
 - Awaiting owner approval: cohh-couch-stranger-kidnap. Credits: 0 this round (5 today). Counts: narrated 1, reactions 15 posted + 1 preview, fact 0.
+
+## 8 Dec 05:50 UTC round (to9)
+- 1 new clip seen: Tminnzy "Swae Lee x Tminnzy" collab announcement, not gameplay, skipped.
+- No new preview. cohh-couch-stranger-kidnap still awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 1 awaiting approval, fact 0.
