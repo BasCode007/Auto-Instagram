@@ -1164,3 +1164,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Balance 1,361 (1,231 + 130 add-on). Credits used today 10.
 - No new preview. cohh-couch-stranger-kidnap still awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 1 awaiting approval, fact 0.
+
+## 8 Dec 13:50 UTC round (tp8)
+- 2 new GTA VI clips checked:
+  - Samwitch "showering with jacket on": in-game song subtitle with profanity burned into the frame, plus a shirtless silhouette. Skipped.
+  - Fanfan "cried after petting a dog": built reaction Short fanfan-pet-dog-cry (stack, 0.5-31 s, 30.5 s, no swears). Preview sent.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry.
+- Counts: narrated 1, reactions 15 posted + 2 awaiting approval, fact 0.
