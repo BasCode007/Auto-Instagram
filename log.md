@@ -1112,3 +1112,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 8 Dec 01:50 UTC round (to5)
 - Only candidate: gracelyra "Amazing Grace" (GTA VI category but off-game cable/setup talk), skipped. No new preview.
 - Awaiting owner approval: cohh-couch-stranger-kidnap. Credits: 0 this round (5 today). Counts: narrated 1, reactions 15 posted + 1 preview, fact 0.
+
+## 8 Dec 02:50 UTC round (to6)
+- Candidates: 2 Rubius (Spanish), 2 Kai Cenat (Just Chatting), skipped. No new preview.
+- Awaiting owner approval: cohh-couch-stranger-kidnap. Credits: 0 this round (5 today). Disk 16 GB free. Counts: narrated 1, reactions 15 posted + 1 preview, fact 0.
