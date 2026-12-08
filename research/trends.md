@@ -153,3 +153,14 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
 - Small utility tips: "Dot Crosshair/Reticle GTA 6" 44K (21 s, settings tip). "Things I learned" tips Shorts work.
 - Memes: "GTA 6 is released" 137K (8 s).
 - Balance after this call: about 1,371 (5 + 28 + 5 = 38 credits used on 7 Dec).
+
+## 8 Dec 12:52 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 6 Dec, all languages)
+- Nostalgia leads: monium "GTA 6 nostalgia 🥹" 706K in 14 h (11 s, 2.2M subs, 61K vph). Short nostalgia edits ride the series' history; for us, captions can lean on "callback to the old games" when real footage shows one.
+- Old-vs-new keeps growing: Epix Gaming "I Tried GTA 4 After GTA 6…" 415K (81 s, 34.7K subs, 4.7% engagement); "GTA 5 vs GTA 6 Sniping" 27K on 1K subs (7 s). Still need legal older-game footage, so skip.
+- Returning characters: RU "Who from past GTAs came back in GTA 6?" 38K on 14.9K subs (100 s). Matches the 6-7 Dec easter-egg lane.
+- Hype/reaction Shorts: RENZI "ROCKSTAR COOKED WITH GTA 6..." 109K on 4K subs (32 s); "GTA 6 Troll 😱" 107K (55 s). Prank/troll-NPC clips from streams fit our reaction format.
+- Best car / discovery: PL "NAJLEPSZE AUTO W GTA 6!" (best car) 106K (79 s).
+- Physics still steady: "GTA 6 Physics" 16.5K (25 s).
+- Memes: "GTA 6 is released 😂" now 282K (8 s).
+- Action: hunt stream clips with trolling NPCs, best-car finds and physics; hook lines like "Rockstar really cooked with this..." fit.
+- vidIQ balance: 1,361 credits (1,231 renewable + 130 add-on), renews 18 Dec. Credits used on 8 Dec: 10 (user_videos 5 + trends 5).
