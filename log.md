@@ -1235,3 +1235,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 1 new clip: Vinesauce "beautiful" (GTA VI, 52 s): airboat in the Grassrivers; the "what happened here" moment is a body hanging from a tree (hanging imagery, too close to the self-harm/gore bans). Skipped.
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout.
 - Counts: narrated 1, reactions 15 posted + 3 awaiting approval, fact 0.
+
+## 9 Dec 02:50 UTC round (tr3)
+- 4 new clips: Ludwig "Swarm - pixel enjoyers" and "Best Gamer" (Just Chatting), TheBurntPeanut "Gingy What is your Fortnite Name?!" (Fortnite), andersonjph "joe gets doordashed a playstation controller" (GTA VI category, but a static dark shot of Jason with off-game talk about a real delivery). All skipped.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout.
+- Counts: narrated 1, reactions 15 posted + 3 awaiting approval, fact 0.
