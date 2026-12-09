@@ -164,3 +164,10 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
 - Memes: "GTA 6 is released 😂" now 282K (8 s).
 - Action: hunt stream clips with trolling NPCs, best-car finds and physics; hook lines like "Rockstar really cooked with this..." fit.
 - vidIQ balance: 1,361 credits (1,231 renewable + 130 add-on), renews 18 Dec. Credits used on 8 Dec: 10 (user_videos 5 + trends 5).
+
+## 9 Dec 12:52 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 7 Dec, all languages)
+- Ending / cinematic edits lead the English side: "GTA 6 DESERVES THIS SCENE… 💀🔥" 367K in ~22 h (23 s, 13.3K subs), "GTA 6 ENDING IS PEAK 💔" 120K (25 s, 7.6K subs), "GTA 6 DESERVES THIS ENDING…" 191K on 1.1K subs. These are edits (we don't repost other pages' edits), but they confirm the ending/story lane: our narrated "ending explained" Shorts from real footage should use this "...deserves this / is peak" emotional framing.
+- Small details keep working: "detail kecil di GTA 6" 95K (53 s, 3.1% engagement). Physics: "GTA 6 Physics" 64K on 48K subs (14 s). Vehicles: "BULLETPROOF SUPERCAR GTA 6" 19K in 11 h, 5% engagement (26 s).
+- Old-vs-new still alive: "Can GTA 5 Beat GTA 6 in Realism?" 37K on 436 subs (47 s). Returning characters (RU, 100 s) now 141K.
+- Skits/memes ("Cuando Amas a GTA 6" airsoft, 1.37M; "Wait for GTA 6..." 120K) are off-format for us.
+- Takeaway for us: next narrated batch = (1) an ending/final-mission recap with "SPOILER ⚠️" and emotional hook, (2) a small-details "did you know", (3) a physics/vehicle Short. Balance 1,351 credits.

@@ -1285,3 +1285,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new GTA 6 clips with 50+ views across the 12 channels or the GTA VI category. Nothing to preview.
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid.
 - Counts: narrated 1, reactions 15 posted + 4 awaiting approval, fact 0.
+
+## 9 Dec 12:50 UTC round (ts4)
+- No new GTA 6 clips with 50+ views across the 12 channels or the GTA VI category. Nothing to preview.
+- Trends (vidiq_trending_videos, 5 credits): ending/cinematic edits, small details, physics and supercar Shorts lead; see research/trends.md 9 Dec. Balance 1,351.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid.
+- Credits used 9 Dec: 10.
+- Counts: narrated 1, reactions 15 posted + 4 awaiting approval, fact 0.
