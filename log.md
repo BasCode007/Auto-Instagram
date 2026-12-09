@@ -1250,3 +1250,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 1 new clip: CohhCarnage "cohhMy" (GTA VI, 15 s): a dark, static shot of Jason's back with a joke about the wife walking in, then a short run to a car. No payoff, too dark. Skipped.
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout.
 - Counts: narrated 1, reactions 15 posted + 3 awaiting approval, fact 0.
+
+## 9 Dec 05:50 UTC round (tr6)
+- No new GTA 6 clips with 50+ views across the 12 channels or the GTA VI category. Nothing to preview.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout.
+- Counts: narrated 1, reactions 15 posted + 3 awaiting approval, fact 0.
