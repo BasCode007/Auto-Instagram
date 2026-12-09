@@ -1314,3 +1314,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No preview this round. The 16:50 YouTube slot passed unused; 19:50 still free.
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet.
 - Counts: narrated 1, reactions 15 posted + 5 awaiting approval, fact 0.
+
+## 9 Dec 17:50 UTC round (ts9)
+- 1 new clip: Shylily "GTA 6 - MORE STRIPPERS!" (strip-club stream title; sexual content is banned). Skipped without downloading.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet.
+- Disk: 16 GB free.
+- Counts: narrated 1, reactions 15 posted + 5 awaiting approval, fact 0.
