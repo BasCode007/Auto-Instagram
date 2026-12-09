@@ -1308,3 +1308,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 2 new clips: CaseOh "nerd out" and "cooking" (Games + Demos, not GTA). Skipped.
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet.
 - Counts: narrated 1, reactions 15 posted + 5 awaiting approval, fact 0.
+
+## 9 Dec 16:50 UTC round (ts8)
+- 1 new clip: CohhCarnage "It is worth it?" (GTA VI, 60 s): street robbery as a delivery driver, bike escape, cops, run over, WASTED. Skipped: the in-game NPC subtitles right before the payoff burn in "sh*t" and "b*tch", so the run-over can't be kept without on-screen profanity.
+- No preview this round. The 16:50 YouTube slot passed unused; 19:50 still free.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet.
+- Counts: narrated 1, reactions 15 posted + 5 awaiting approval, fact 0.
