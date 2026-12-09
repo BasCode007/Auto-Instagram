@@ -1275,3 +1275,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new GTA 6 clips with 50+ views across the 12 channels or the GTA VI category. Nothing to preview.
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid.
 - Counts: narrated 1, reactions 15 posted + 4 awaiting approval, fact 0.
+
+## 9 Dec 10:50 UTC round (ts2)
+- 1 new clip: MUROBENZOO "лысеешь донат" (Russian, donation alert). Skipped.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid.
+- Counts: narrated 1, reactions 15 posted + 4 awaiting approval, fact 0.
