@@ -1342,3 +1342,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 1 new clip: mertabimula "Mert nimmt NPC hops" (German). Skipped; mertabimula and MUROBENZOO added to the non-English skip list.
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet, vinesauce-frog-croaked.
 - Counts: narrated 1, reactions 15 posted + 6 awaiting approval, fact 0.
+
+## 9 Dec 22:50 UTC round (tt5)
+- 1 new clip: QuarterJade "hard censored Sadge" (title points to a censored nudity scene). Skipped without downloading.
+- The 22:50 YouTube slot passed unused; next free slots 10 Dec 13:50/16:50/19:50/22:50.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet, vinesauce-frog-croaked.
+- Credits used 9 Dec: 10.
+- Counts: narrated 1, reactions 15 posted + 6 awaiting approval, fact 0.
