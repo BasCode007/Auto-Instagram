@@ -1260,3 +1260,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 2 new clips: TheBurntPeanut "THIS IS MY HOUSE!" (Fortnite, skipped); MissMikkaa "Mikkaa finds the worlds sexiest mermaid" (GTA VI, 44 s). Built **missmikkaa-beach-mermaid** (reaction, stack, 9.5-43.5 s = 34 s): beach random encounter, the "mermaid" model is a bearded guy in a tail. Mild innuendo only; facecam cropped to the face to keep the outfit out. Preview sent.
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid.
 - Counts: narrated 1, reactions 15 posted + 4 awaiting approval, fact 0.
+
+## 9 Dec 07:50 UTC round (tr8)
+- 1 new clip: CaseOh "W Christmas Caseoh Vocals" (Games + Demos, not GTA). Skipped.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid.
+- Counts: narrated 1, reactions 15 posted + 4 awaiting approval, fact 0.
