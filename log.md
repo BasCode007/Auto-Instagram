@@ -1230,3 +1230,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout.
 - Credits used 9 Dec: 5.
 - Counts: narrated 1, reactions 15 posted + 3 awaiting approval, fact 0.
+
+## 9 Dec 01:50 UTC round (tr2)
+- 1 new clip: Vinesauce "beautiful" (GTA VI, 52 s): airboat in the Grassrivers; the "what happened here" moment is a body hanging from a tree (hanging imagery, too close to the self-harm/gore bans). Skipped.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout.
+- Counts: narrated 1, reactions 15 posted + 3 awaiting approval, fact 0.
