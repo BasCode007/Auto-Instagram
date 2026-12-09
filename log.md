@@ -1337,3 +1337,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Vinesauce "CROAKED" (GTA VI, 30 s): built **vinesauce-frog-croaked** (reaction, stack, 0-27.3 s): playing as a frog in a trip sequence, the frog dies and the death screen reads CROAKED instead of WASTED. Night footage pre-brightened (eq gamma 1.45, brightened source kept in media/raw only). Trip sequence = drug reference, so platforms are Instagram + YouTube (TikTok off). Preview sent.
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet, vinesauce-frog-croaked.
 - Counts: narrated 1, reactions 15 posted + 6 awaiting approval, fact 0.
+
+## 9 Dec 21:50 UTC round (tt4)
+- 1 new clip: mertabimula "Mert nimmt NPC hops" (German). Skipped; mertabimula and MUROBENZOO added to the non-English skip list.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet, vinesauce-frog-croaked.
+- Counts: narrated 1, reactions 15 posted + 6 awaiting approval, fact 0.
