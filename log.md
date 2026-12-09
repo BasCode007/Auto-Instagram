@@ -1303,3 +1303,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new GTA 6 clips with 50+ views across the 12 channels or the GTA VI category. Nothing to preview.
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet.
 - Counts: narrated 1, reactions 15 posted + 5 awaiting approval, fact 0.
+
+## 9 Dec 15:50 UTC round (ts7)
+- 2 new clips: CaseOh "nerd out" and "cooking" (Games + Demos, not GTA). Skipped.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet.
+- Counts: narrated 1, reactions 15 posted + 5 awaiting approval, fact 0.
