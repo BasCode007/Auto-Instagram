@@ -1349,3 +1349,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet, vinesauce-frog-croaked.
 - Credits used 9 Dec: 10.
 - Counts: narrated 1, reactions 15 posted + 6 awaiting approval, fact 0.
+
+## 9 Dec 23:50 UTC round (tt6)
+- 4 new clips, all skipped without downloading: CohhCarnage "POE2 free" (off-game talk about another game), izzygreenxo (suggestive streamer-request clip), calango "ai ferrou." (Portuguese), KaiCenat "Avengers will assemble" (stream announcement, not gameplay).
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet, vinesauce-frog-croaked.
+- Day total 9 Dec: 3 new previews built (missmikkaa-beach-mermaid, missmikkaa-military-jet, vinesauce-frog-croaked); nothing posted (no approvals); credits used 10; balance 1,351.
+- Counts: narrated 1, reactions 15 posted + 6 awaiting approval, fact 0.
