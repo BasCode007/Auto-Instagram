@@ -1,0 +1,31 @@
+{
+ "id": "missmikkaa-military-jet",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/27759924__SmokyEvilWrenchM4xHeh-9-SXFTgDnsom5Kd1.mp4",
+ "source_url": "https://www.twitch.tv/missmikkaa/clip/SmokyEvilWrenchM4xHeh-9-SXFTgDnsom5Kd1",
+ "creator": "MissMikkaa",
+ "hook": "SHE STOLE A MILITARY JET IN GTA 6...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {"start": 1.0, "end": 9.0, "x": 0.45},
+  {"start": 36.0, "end": 55.5, "x": 0.45}
+ ],
+ "facecam": [0.72, 0.46, 0.26, 0.27],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": false,
+ "words": [],
+ "cover_at": 4.0,
+ "platforms": ["instagram", "tiktok", "youtube"],
+ "notes": "MissMikkaa (Twitch), GTA VI category. Steals a fighter jet from the airbase, gets five stars over the Keys, crashes into the sea (WASTED) and laughs. Cut 9-36 s to drop the burned-in 'oh sh*t' caption at 11.7 s; remaining speech is clean. Facecam cropped to the face.",
+ "captions": {
+  "instagram": "She stole a military jet in GTA 6 and it went exactly how you'd think ✈️💥 Five stars, the Keys, and one very wet landing. How long would you last? 👇\n🎥 @missmikkaa on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Jet #FiveStars #GTA6Wasted #MissMikkaa",
+  "tiktok": "She stole a military jet in GTA 6... it went exactly how you'd think ✈️💥 How long would you last? #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Jet #FiveStars #GTA6Wasted",
+  "youtube_title": "She Stole a Military Jet in GTA 6... ✈️💥 #Shorts",
+  "youtube_shorts": "She stole a military jet in GTA 6 and it went exactly how you'd think ✈️💥 How long would you last? Clip: MissMikkaa on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Jet #FiveStars #GTA6Wasted #Shorts"
+ }
+}

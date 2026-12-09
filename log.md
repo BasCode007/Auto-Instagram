@@ -1292,3 +1292,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid.
 - Credits used 9 Dec: 10.
 - Counts: narrated 1, reactions 15 posted + 4 awaiting approval, fact 0.
+
+## 9 Dec 13:50 UTC round (ts5)
+- 1 new clip: MissMikkaa "Mikkaa flies a Military Jet to success" (GTA VI, 60 s). Built **missmikkaa-military-jet** (reaction, stack, 1-9 s + 36-55.5 s = 27.5 s): jet takeoff, five stars over the Keys, crash into the sea, WASTED, laughter. Cut 9-36 s to drop the burned-in "oh sh*t" caption. Facecam cropped to the face. Preview sent.
+- The 13:50 YouTube slot passed without approved clips; 16:50 and 19:50 still free.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet.
+- Counts: narrated 1, reactions 15 posted + 5 awaiting approval, fact 0.
