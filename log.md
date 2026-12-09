@@ -1222,3 +1222,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Next prefix tr1 (round.sh seen-regex covers tc-tr; extend before "ts").
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout.
 - Counts: narrated 1, reactions 15 posted + 3 awaiting approval, fact 0.
+
+## 9 Dec 00:50 UTC round (tr1)
+- Engagement (vidiq_user_videos, 5 credits): all 4 Shorts scheduled for 8 Dec went public on time (DxVJYPwXDtE 13:50, 1KB0VMYjiXA 16:50, 1L0MaqGFfIQ 19:50, d4d-b_Cgy5I 22:50). Views still 0-5 on every Short since 5 Dec: YouTube distribution still suppressed; owner was advised to check Studio Restrictions/Copyright.
+- Extended round.sh seen-prefix regex to tz.
+- 1 new clip: DarkViperAU speedrun chapter 3 (GTA VI, 30 s): phone menu, black loading screen, walking through a club; no payoff, no speech. Skipped.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout.
+- Credits used 9 Dec: 5.
+- Counts: narrated 1, reactions 15 posted + 3 awaiting approval, fact 0.
