@@ -1331,3 +1331,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - The 19:50 YouTube slot passed unused; 22:50 still free.
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet.
 - Counts: narrated 1, reactions 15 posted + 5 awaiting approval, fact 0.
+
+## 9 Dec 20:50 UTC round (tt3)
+- 4 new clips: MUROBENZOO (Russian) and mertabimula "MERT JUMPSCARE" (Turkish) skipped; MoogPlays "Run! It's the blerp!" skipped (unmuted f-word, mostly a blurred pause menu, hitting pedestrians with no payoff).
+- Vinesauce "CROAKED" (GTA VI, 30 s): built **vinesauce-frog-croaked** (reaction, stack, 0-27.3 s): playing as a frog in a trip sequence, the frog dies and the death screen reads CROAKED instead of WASTED. Night footage pre-brightened (eq gamma 1.45, brightened source kept in media/raw only). Trip sequence = drug reference, so platforms are Instagram + YouTube (TikTok off). Preview sent.
+- Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet, vinesauce-frog-croaked.
+- Counts: narrated 1, reactions 15 posted + 6 awaiting approval, fact 0.
