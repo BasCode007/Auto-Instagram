@@ -1462,3 +1462,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - juansguarnizo added to skip list (Spanish).
 - No new previews. 9 previews still awaiting owner approval; 19:50 UTC YouTube slot unused unless approved.
 - Counts: narrated 1 · reactions 15 posted + 9 awaiting · fact 0. Credits today: 10 (balance 1,341).
+
+## 10 Dec 2026 19:50 UTC round (tv8)
+- Scrape: 2 new GTA VI candidates, both skipped:
+  - Squeex "french person" (60 s): mostly map screen, weak payoff, ends on a swear.
+  - QuarterJade "gotta save this dude" (48 s): NPC bridge jump played for laughs (self-harm rule) + burned-in profanity subtitle.
+- No new previews; 19:50 YouTube slot unused (nothing approved). 9 previews still awaiting owner.
+- Counts: narrated 1 · reactions 15 posted + 9 awaiting · fact 0. Credits today: 10.
