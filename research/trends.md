@@ -171,3 +171,15 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
 - Old-vs-new still alive: "Can GTA 5 Beat GTA 6 in Realism?" 37K on 436 subs (47 s). Returning characters (RU, 100 s) now 141K.
 - Skits/memes ("Cuando Amas a GTA 6" airsoft, 1.37M; "Wait for GTA 6..." 120K) are off-format for us.
 - Takeaway for us: next narrated batch = (1) an ending/final-mission recap with "SPOILER ⚠️" and emotional hook, (2) a small-details "did you know", (3) a physics/vehicle Short. Balance 1,351 credits.
+
+## 10 Dec 12:52 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 8 Dec, all languages)
+- **Ending/cinematic edits still lead:** "GTA 6 DESERVES THIS ENDING… Cinematic Edit" (605K, 1.3K subs, 22 s). It's a fan-made crossover edit, so not ours to copy, but it confirms demand for ending/story content. Our version: a narrated ending recap built from real footage.
+- **Small details keep growing:** R4MGame "detail kecil di GTA 6" (189K, 53 s) and a second "detail keren" upload (7K in 8 h, 5.3% engagement).
+- **Realism comparison:** "Which GTA Game is More Realistic?" (30K in a day, 8 s); "GTA 6 is GTA 5 FOR PS3!" (37K, 691 subs, 17 s, 35 comments).
+- **Reaction formats:** Thai "Lucia's reaction to each car Jason picks her up in" (131K, 43 s, 2% engagement). That's a character-reaction compilation, which we could do as a narrated "how Lucia reacts to your car" Short if we have the footage.
+- **Short memes win on velocity:** "#GTA 6" 9 s (448K), "GTA 6 got crazy" 16 s, "Well 😂" 9 s. Very short punchline clips keep travelling.
+- **Takeaways:**
+  - The three narrated formats from yesterday (ending recap, small details, physics/supercar) are still right.
+  - Add a "Lucia reacts to your car" idea.
+  - Keep reaction cuts tight (12-20 s where the payoff allows).
+- Balance: 1,341 credits (1,211 renewable + 130 add-on), renews 18 Dec. Used 10 Dec: 10.
