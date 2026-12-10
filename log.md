@@ -1362,3 +1362,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Previews still awaiting the owner's yes/no (6): cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet, vinesauce-frog-croaked.
 - Counts: narrated 1 | reactions 15 posted + 6 awaiting approval | fact 0.
 - Credits on 10 Dec: 5 (user_videos).
+
+## 10 Dec 2026 01:50 UTC round (tt8)
+- Scrape: 2 new candidates, both skipped. KaiCenat "Peak X-Men Dialogue" is Movie Night, not GTA. julien "gets rammed by a deer" is GTA VI but only 5 s, under the 12 s reaction minimum.
+- 6 previews still awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 6 awaiting | fact 0. Credits on 10 Dec: 5. Disk: 16 GB free.
