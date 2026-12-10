@@ -1413,3 +1413,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 10 Dec 2026 09:50 UTC round (tu7)
 - Scrape: 1 new candidate. Vinesauce "Climb Fridge" (GTA VI, 30 s): Jason clips over the fridge while Lucia uses the drink menu. Skipped: mostly a static fridge menu in a dark room, with almost no reaction.
 - 8 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 8 awaiting | fact 0. Credits on 10 Dec: 5.
+
+## 10 Dec 2026 10:50 UTC round (tu8)
+- Scrape: no new candidates with 50+ views.
+- 8 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 8 awaiting | fact 0. Credits on 10 Dec: 5.
