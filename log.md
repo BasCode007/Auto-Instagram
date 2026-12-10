@@ -1469,3 +1469,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - QuarterJade "gotta save this dude" (48 s): NPC bridge jump played for laughs (self-harm rule) + burned-in profanity subtitle.
 - No new previews; 19:50 YouTube slot unused (nothing approved). 9 previews still awaiting owner.
 - Counts: narrated 1 · reactions 15 posted + 9 awaiting · fact 0. Credits today: 10.
+
+## 10 Dec 2026 20:50 UTC round (tv9)
+- Scrape: TypicalGamer "GTA 6 moment" (60 s, GTA VI) → NEW PREVIEW typicalgamer-suplex-biker (25 s, source 2.5-28.5 with the weapon-wheel flash 14.9-15.8 cut out; fist fight only; no swears; fight trend).
+- Skipped: VooDooSh (Russian, added to skip list), ohnePixel (CS2).
+- 10 previews now awaiting owner. Next YouTube slot 22:50 UTC if anything is approved.
+- Counts: narrated 1 · reactions 15 posted + 10 awaiting · fact 0. Credits today: 10.
