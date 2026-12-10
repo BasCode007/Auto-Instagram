@@ -1397,3 +1397,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 10 Dec 2026 06:50 UTC round (tu4)
 - Scrape: 4 new candidates, all skipped: CaseOh "W VOCALS" (Games + Demos), KaiCenat Marvel ID (Movie Night), XababTV (French), ennaouii (Chinese).
 - 7 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 7 awaiting | fact 0. Credits on 10 Dec: 5.
+
+## 10 Dec 2026 07:50 UTC round (tu5)
+- Scrape: 4 new candidates.
+  - MissMikkaa "Between the squirts!": built **missmikkaa-fire-hose** (33 s, stack, face-only facecam). The fire crew's hose keeps knocking Jason over next to a burning plane wreck while he tries to get his bike. Cut 0.5-33.5 to drop the weapon wheel and the title innuendo line. The stream's own captions are burned in (burn_captions false); no swears. Preview sent.
+  - Apollolol "noooo": dark night driving; the crash is cut off at the end. Skipped.
+  - CaseOh "Dont Go To Bed": Games + Demos. Skipped.
+  - iaaraS2: Spanish. Skipped.
+- 8 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 8 awaiting | fact 0. Credits on 10 Dec: 5.
