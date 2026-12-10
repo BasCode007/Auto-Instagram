@@ -1427,3 +1427,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Trends check (vidiq_trending_videos, 5 credits): ending/cinematic edits, small details, GTA 5 vs 6 realism and short memes still lead; new idea "Lucia reacts to your car" (Thai Short, 131K). Details in research/trends.md.
 - Balance 1,341. Credits used 10 Dec: 10.
 - 8 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 8 awaiting | fact 0.
+
+## 10 Dec 2026 13:50 UTC round (tv2)
+- Scrape: 1 new candidate. TypicalGamer "Tiger" (GTA VI, 457 views): built **typicalgamer-garage-tiger** (14 s, stack). He opens a mansion garage and a Bengal tiger leaps out; he escapes onto a car roof. Cut 3.5-17.5 to end before the weapon wheel and the aim at the tiger. No gore, no swears. Short and punchy per the 10 Dec trends. Preview sent.
+- No approvals, so the 13:50 YouTube slot goes unused.
+- 9 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 9 awaiting | fact 0. Credits on 10 Dec: 10.
