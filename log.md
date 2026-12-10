@@ -1393,3 +1393,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - "NOPE": 11 s, under the 12 s reaction minimum, and the f-word lands on the payoff.
   - "CLip": mostly walking and the phone menu after the landing; a censored swear ("Counting it *******") is burned into the captions.
 - 7 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 7 awaiting | fact 0. Credits on 10 Dec: 5.
+
+## 10 Dec 2026 06:50 UTC round (tu4)
+- Scrape: 4 new candidates, all skipped: CaseOh "W VOCALS" (Games + Demos), KaiCenat Marvel ID (Movie Night), XababTV (French), ennaouii (Chinese).
+- 7 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 7 awaiting | fact 0. Credits on 10 Dec: 5.
