@@ -1447,3 +1447,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - VooDooSh: Russian.
 - No approvals, so the 16:50 YouTube slot goes unused.
 - 9 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 9 awaiting | fact 0. Credits on 10 Dec: 10.
+
+## 10 Dec 2026 17:50 UTC round (tv6)
+- Scrape: 6 new candidates, all skipped.
+  - MissMikkaa x2 ("wear a helmet", "Why can't you focus"): the same bike crash. Lucia flies over the overpass barrier and falls to "wasted". A burned-in stream caption ("Holy shit") and an in-game subtitle with the f-word appear at the landing (source ~16 s). Cutting before them leaves under 12 s and no payoff.
+  - ohnePixel x3: Counter-Strike.
+  - juansguarnizo: Spanish.
+- 9 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 9 awaiting | fact 0. Credits on 10 Dec: 10.
