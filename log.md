@@ -1381,3 +1381,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - stylishnoob4: Japanese, BBQ trip.
   - TheBurntPeanut x2: The Isle, not GTA.
 - 7 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 7 awaiting | fact 0. Credits on 10 Dec: 5.
+
+## 10 Dec 2026 04:50 UTC round (tu2)
+- Scrape: 2 new Swagg clips (GTA VI), both skipped.
+  - "LMFAO": the punchline is a swear aimed at a teammate plus an apology, so muting kills the payoff.
+  - "crashout1": a swear-heavy rant about the controls, with little gameplay.
+- 7 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 7 awaiting | fact 0. Credits on 10 Dec: 5.
