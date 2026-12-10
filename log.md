@@ -1355,3 +1355,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Previews awaiting owner approval: cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet, vinesauce-frog-croaked.
 - Day total 9 Dec: 3 new previews built (missmikkaa-beach-mermaid, missmikkaa-military-jet, vinesauce-frog-croaked); nothing posted (no approvals); credits used 10; balance 1,351.
 - Counts: narrated 1, reactions 15 posted + 6 awaiting approval, fact 0.
+
+## 10 Dec 2026 00:50 UTC round (tt7)
+- Engagement check (vidiq_user_videos, 5 credits): the last 15 YouTube Shorts (5–8 Dec) have 0–6 views each and no likes or comments. The channel is still suppressed. Best performers: "She Got SUSPENDED From GTA 6 Uber" (6) and "No Restarts in GTA 6" (5).
+- Scrape: 1 new candidate. krysttl "i havent spent much on jason and lucia" (367 views, GTA VI, 50 s). Skipped: it is mostly a static stats menu with a revealing outfit in frame.
+- Previews still awaiting the owner's yes/no (6): cohh-couch-stranger-kidnap, fanfan-pet-dog-cry, bigpuffer-bridge-shootout, missmikkaa-beach-mermaid, missmikkaa-military-jet, vinesauce-frog-croaked.
+- Counts: narrated 1 | reactions 15 posted + 6 awaiting approval | fact 0.
+- Credits on 10 Dec: 5 (user_videos).
