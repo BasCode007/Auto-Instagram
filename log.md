@@ -1374,3 +1374,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - Vinesauce "driving with Vinny": built **vinesauce-two-wheel-car** (28 s, stack, car-damage physics). Source 10.5-38.5 s, which starts after the in-game subtitle "Oh shit..." (source 6-10 s). One spoken swear muted. Preview sent.
 - Fix: the spec's empty "words" list meant no captions and no swear mutes. The transcript is now copied into the spec. Earlier specs with "words": [] (mermaid, frog) had no swears, so they are unaffected.
 - 7 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 7 awaiting | fact 0. Credits on 10 Dec: 5.
+
+## 10 Dec 2026 03:50 UTC round (tu1)
+- Scrape: 4 new candidates, all skipped.
+  - salomelons "peak Velma": GTA VI category, but it is a cosplay stream intro (off-game talk).
+  - stylishnoob4: Japanese, BBQ trip.
+  - TheBurntPeanut x2: The Isle, not GTA.
+- 7 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 7 awaiting | fact 0. Credits on 10 Dec: 5.
