@@ -1440,3 +1440,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 10 Dec 2026 15:50 UTC round (tv4)
 - Scrape: 1 new candidate, CaseOh "knew it": Silent Still III, not GTA. Skipped.
 - 9 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 9 awaiting | fact 0. Credits on 10 Dec: 10.
+
+## 10 Dec 2026 16:50 UTC round (tv5)
+- Scrape: 2 new candidates, both skipped.
+  - MissMikkaa "The perfect date" (GTA VI, 38 s): Ferris-wheel date where Jason fumbles getting seated. Slow, no payoff, and 3 MissMikkaa previews are already pending.
+  - VooDooSh: Russian.
+- No approvals, so the 16:50 YouTube slot goes unused.
+- 9 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 9 awaiting | fact 0. Credits on 10 Dec: 10.
