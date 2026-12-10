@@ -1366,3 +1366,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 10 Dec 2026 01:50 UTC round (tt8)
 - Scrape: 2 new candidates, both skipped. KaiCenat "Peak X-Men Dialogue" is Movie Night, not GTA. julien "gets rammed by a deer" is GTA VI but only 5 s, under the 12 s reaction minimum.
 - 6 previews still awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 6 awaiting | fact 0. Credits on 10 Dec: 5. Disk: 16 GB free.
+
+## 10 Dec 2026 02:50 UTC round (tt9)
+- Scrape: 4 new candidates.
+  - TheBurntPeanut x2 ("Pea got smoked", "rara rapter"): The Isle, not GTA. Skipped.
+  - MISTERARTHER "It's all about the money": streamer singing over a mission cutscene, no payoff. Skipped.
+  - Vinesauce "driving with Vinny": built **vinesauce-two-wheel-car** (28 s, stack, car-damage physics). Source 10.5-38.5 s, which starts after the in-game subtitle "Oh shit..." (source 6-10 s). One spoken swear muted. Preview sent.
+- Fix: the spec's empty "words" list meant no captions and no swear mutes. The transcript is now copied into the spec. Earlier specs with "words": [] (mermaid, frog) had no swears, so they are unaffected.
+- 7 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 7 awaiting | fact 0. Credits on 10 Dec: 5.

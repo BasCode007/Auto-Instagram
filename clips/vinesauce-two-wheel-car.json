@@ -1,0 +1,329 @@
+{
+ "id": "vinesauce-two-wheel-car",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/26669745__EvilMoralDragonHumbleLife-hEg0uN7UfYZUO9D9.mp4",
+ "source_url": "https://www.twitch.tv/vinesauce/clip/EvilMoralDragonHumbleLife-hEg0uN7UfYZUO9D9",
+ "creator": "Vinesauce",
+ "hook": "DRIVING A CAR WITH 2 WHEELS IN GTA 6...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 10.5,
+   "end": 38.5,
+   "x": 0.5
+  }
+ ],
+ "facecam": [
+  0.016,
+  0.555,
+  0.158,
+  0.205
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": true,
+ "words": [
+  [
+   " I",
+   3.38,
+   3.88
+  ],
+  [
+   " like",
+   3.88,
+   4.0
+  ],
+  [
+   " that",
+   4.0,
+   4.14
+  ],
+  [
+   " one",
+   4.14,
+   4.3
+  ],
+  [
+   " wheel",
+   4.3,
+   4.48
+  ],
+  [
+   " isn't",
+   4.48,
+   4.72
+  ],
+  [
+   " even",
+   4.72,
+   4.84
+  ],
+  [
+   " on",
+   4.84,
+   5.02
+  ],
+  [
+   " the",
+   5.02,
+   5.14
+  ],
+  [
+   " ground",
+   5.14,
+   5.38
+  ],
+  [
+   " actually",
+   5.38,
+   7.62
+  ],
+  [
+   " two",
+   7.62,
+   8.06
+  ],
+  [
+   " wheels",
+   8.06,
+   8.4
+  ],
+  [
+   " aren't",
+   8.4,
+   8.72
+  ],
+  [
+   " on",
+   8.72,
+   8.84
+  ],
+  [
+   " the",
+   8.84,
+   8.98
+  ],
+  [
+   " ground",
+   8.98,
+   9.22
+  ],
+  [
+   " I",
+   9.22,
+   13.24
+  ],
+  [
+   " think",
+   13.24,
+   14.58
+  ],
+  [
+   " well",
+   14.58,
+   14.84
+  ],
+  [
+   " now",
+   14.84,
+   15.02
+  ],
+  [
+   " the",
+   15.02,
+   15.12
+  ],
+  [
+   " back",
+   15.12,
+   15.4
+  ],
+  [
+   " right",
+   15.4,
+   15.68
+  ],
+  [
+   " wheel",
+   15.68,
+   16.0
+  ],
+  [
+   " is",
+   16.0,
+   16.38
+  ],
+  [
+   " kind",
+   16.38,
+   16.66
+  ],
+  [
+   " of",
+   16.66,
+   16.78
+  ],
+  [
+   " barely",
+   16.78,
+   17.26
+  ],
+  [
+   " touching",
+   17.26,
+   17.66
+  ],
+  [
+   " the",
+   17.66,
+   17.88
+  ],
+  [
+   " ground",
+   17.88,
+   18.14
+  ],
+  [
+   " oh",
+   18.14,
+   20.42
+  ],
+  [
+   " this",
+   20.42,
+   20.6
+  ],
+  [
+   " thing",
+   20.6,
+   20.8
+  ],
+  [
+   " I",
+   20.8,
+   20.92
+  ],
+  [
+   " fucked",
+   20.92,
+   21.28
+  ],
+  [
+   " up",
+   21.28,
+   22.26
+  ],
+  [
+   " just",
+   30.8,
+   31.36
+  ],
+  [
+   " we'll",
+   31.36,
+   31.92
+  ],
+  [
+   " get",
+   31.92,
+   32.02
+  ],
+  [
+   " there",
+   32.02,
+   32.3
+  ],
+  [
+   " we'll",
+   32.3,
+   33.3
+  ],
+  [
+   " get",
+   33.3,
+   33.4
+  ],
+  [
+   " there",
+   33.4,
+   33.74
+  ],
+  [
+   " we'll",
+   33.74,
+   36.6
+  ],
+  [
+   " get",
+   36.6,
+   36.7
+  ],
+  [
+   " there",
+   36.7,
+   36.98
+  ],
+  [
+   " it's",
+   36.98,
+   37.78
+  ],
+  [
+   " not",
+   37.78,
+   37.9
+  ],
+  [
+   " far",
+   37.9,
+   38.18
+  ],
+  [
+   " we'll",
+   38.18,
+   38.38
+  ],
+  [
+   " get",
+   38.38,
+   38.5
+  ],
+  [
+   " there",
+   39.96,
+   40.52
+  ],
+  [
+   " can",
+   46.48,
+   47.04
+  ],
+  [
+   " we",
+   47.04,
+   47.6
+  ],
+  [
+   " walk",
+   47.6,
+   47.88
+  ]
+ ],
+ "cover_at": 15.5,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube"
+ ],
+ "notes": "Vinesauce (Twitch), GTA VI category, 9 Dec. Vinny keeps driving a wrecked hatchback with one or two wheels off the ground, limps across a junction and into a pole ('we'll get there'). Car damage physics. One swear at 20.9 s, muted; words copied from words.json so captions burn and the mute fires. Cut 10.5-38.5 (28 s): starts after the in-game subtitle \"Oh shit...\" (source 6-10 s); the map screen at the end is dropped.",
+ "captions": {
+  "instagram": "Two wheels on the ground and full confidence 😭🚗 GTA 6 lets you drive a car until there's basically nothing left. Would you have walked? 👇\n🎥 @vinesauce on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Cars #GTA6Funny #Vinesauce",
+  "tiktok": "Two wheels on the ground and full confidence 😭🚗 Would you have walked? 🎥 vinesauce on Twitch #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Cars #GTA6Funny #Vinesauce",
+  "youtube_title": "Driving a Car With 2 Wheels in GTA 6 😭🚗 #Shorts",
+  "youtube_shorts": "Two wheels on the ground and full confidence. GTA 6 lets you drive a car until there's basically nothing left. Would you have walked? Clip: Vinesauce on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Cars #GTA6Funny #Shorts"
+ }
+}
