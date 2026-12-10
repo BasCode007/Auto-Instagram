@@ -1436,3 +1436,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 10 Dec 2026 14:50 UTC round (tv3)
 - Scrape: no new candidates with 50+ views.
 - 9 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 9 awaiting | fact 0. Credits on 10 Dec: 10.
+
+## 10 Dec 2026 15:50 UTC round (tv4)
+- Scrape: 1 new candidate, CaseOh "knew it": Silent Still III, not GTA. Skipped.
+- 9 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 9 awaiting | fact 0. Credits on 10 Dec: 10.
