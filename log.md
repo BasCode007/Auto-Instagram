@@ -1432,3 +1432,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scrape: 1 new candidate. TypicalGamer "Tiger" (GTA VI, 457 views): built **typicalgamer-garage-tiger** (14 s, stack). He opens a mansion garage and a Bengal tiger leaps out; he escapes onto a car roof. Cut 3.5-17.5 to end before the weapon wheel and the aim at the tiger. No gore, no swears. Short and punchy per the 10 Dec trends. Preview sent.
 - No approvals, so the 13:50 YouTube slot goes unused.
 - 9 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 9 awaiting | fact 0. Credits on 10 Dec: 10.
+
+## 10 Dec 2026 14:50 UTC round (tv3)
+- Scrape: no new candidates with 50+ views.
+- 9 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 9 awaiting | fact 0. Credits on 10 Dec: 10.
