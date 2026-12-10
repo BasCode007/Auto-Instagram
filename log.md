@@ -1454,3 +1454,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - ohnePixel x3: Counter-Strike.
   - juansguarnizo: Spanish.
 - 9 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 9 awaiting | fact 0. Credits on 10 Dec: 10.
+
+## 10 Dec 2026 18:50 UTC round (tv7)
+- Scrape: 2 GTA VI candidates (17 s each). Both skipped:
+  - yourragegaming "Timing": weak bike-into-car crash; burned-in chat shows profanity.
+  - MissMikkaa "Where is Jason?": dark night scene, in-game subtitle profanity at 11–12 s, outfit.
+- juansguarnizo added to skip list (Spanish).
+- No new previews. 9 previews still awaiting owner approval; 19:50 UTC YouTube slot unused unless approved.
+- Counts: narrated 1 · reactions 15 posted + 9 awaiting · fact 0. Credits today: 10 (balance 1,341).
