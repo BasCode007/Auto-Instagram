@@ -1480,3 +1480,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scrape: 3 new GTA VI clips, all non-English (BlackUFA Russian; rixordo German x2) → skipped, both channels added to skip list.
 - No new previews. 10 previews awaiting owner. Next YouTube slot 22:50 UTC if approved.
 - Counts: narrated 1 · reactions 15 posted + 10 awaiting · fact 0. Credits today: 10.
+
+## 10 Dec 2026 22:50 UTC round (tw2)
+- Scrape: WoolieVersus "reggie dealing direct psychic damage" (GTA VI, 55 s) skipped: off-game sexual talk. KaiCenat "iron main" 5 s; ohnePixel x2 Counter-Strike.
+- No new previews. 22:50 YouTube slot unused (nothing approved). 10 previews awaiting owner.
+- Counts: narrated 1 · reactions 15 posted + 10 awaiting · fact 0. Credits today: 10.
