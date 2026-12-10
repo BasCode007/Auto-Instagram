@@ -1417,3 +1417,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 10 Dec 2026 10:50 UTC round (tu8)
 - Scrape: no new candidates with 50+ views.
 - 8 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 8 awaiting | fact 0. Credits on 10 Dec: 5.
+
+## 10 Dec 2026 11:50 UTC round (tu9)
+- Scrape: 1 new candidate. Aryssa614 "Cinimatic failure" (GTA VI, 45 s): a painted protester falls off the Oceanarium sign, filmed through the phone camera. Skipped: dark night footage, mostly the camera menu UI, and a censored swear ("What the **** ***") burned into the captions.
+- 8 previews awaiting the owner's yes/no. Counts: narrated 1 | reactions 15 posted + 8 awaiting | fact 0. Credits on 10 Dec: 5 (trends check due next round, after 12:00 UTC).
