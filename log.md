@@ -1601,3 +1601,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - Swagg "stamp": GTA VI. The motorbike ragdoll crash only lasts about 8 s (dark, night), then a wasted screen, a black loading screen and him sitting on a bench with little reaction. Under the 12 s minimum, so it was skipped. Physics moment noted for the long-form videos.
 - No new previews. 13 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 13 awaiting approval, fact 0. No credits spent.
+
+## 11 Dec 2026 19:50 UTC round (ty5)
+- 3 new clips found, none usable:
+  - caseoh_: not GTA (Games + Demos).
+  - ohnePixel: Counter-Strike.
+  - calango: Portuguese, skipped and added to skip list.
+- No new previews. 13 previews awaiting owner approval. The 19:50 YouTube slot went unused.
+- Counts: narrated 1, reactions 15 posted + 13 awaiting approval, fact 0. No credits spent.
