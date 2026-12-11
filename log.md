@@ -1617,3 +1617,15 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - ohnePixel: Counter-Strike.
 - No new previews. 13 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 13 awaiting approval, fact 0. No credits spent.
+
+## 11 Dec 2026 21:50 UTC round (ty7)
+- 7 new clips found, none usable:
+  - ohnePixel, 2 clips: Counter-Strike.
+  - 5 GTA VI clips, all skipped:
+    - McLavishh: 17 s of swearing, no action.
+    - Elina: mostly a cutscene, and the facecam outfit isn't fit for a cover.
+    - Tobs: frog hallucination mission with blood on the floor and crude talk; Vinesauce's frog clip already covers it.
+    - Juicy_Tao: settings menus.
+    - QuarterJade: cutscene threats with profanity and outfit talk.
+- No new previews. 13 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 13 awaiting approval, fact 0. No credits spent.
