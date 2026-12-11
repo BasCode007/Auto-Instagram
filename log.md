@@ -1574,3 +1574,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - Aryssa614 "proper GTA excorcism": skipped. Too dark, burned-in profanity, NPCs on fire.
   - Alyska "GET IN THE CAR JASON": preview built (alyska-getaway-jason). Getaway drive with crashes, 0.3–33 s, 1 swear muted, all 3 platforms. Awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 13 awaiting approval, fact 0. No credits spent.
+
+## 11 Dec 2026 16:50 UTC round (ty2)
+- 4 new clips found, none usable:
+  - caseoh_: not GTA (Just Chatting).
+  - Zazzone230: Italian, skipped and added to skip list.
+  - ohnePixel: Counter-Strike.
+  - scopic_tv: GTA VI, but it's mostly a cutscene of drug-trade dialogue with swears, plus off-game Discord talk, so it was skipped.
+- No new previews. 13 previews awaiting owner approval. The 16:50 YouTube slot went unused.
+- Counts: narrated 1, reactions 15 posted + 13 awaiting approval, fact 0. No credits spent.
