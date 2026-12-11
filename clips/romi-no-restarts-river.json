@@ -1,0 +1,47 @@
+{
+ "id": "romi-no-restarts-river",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/107369495__BlightedSeductiveMagpieCharlietheUnicorn-4biqOcd76LJv9QR5.mp4",
+ "source_url": "https://www.twitch.tv/romirain/clip/BlightedSeductiveMagpieCharlietheUnicorn-4biqOcd76LJv9QR5",
+ "creator": "romirain",
+ "hook": "\"NO RESTARTS\" RUN... *MISSED* THE TURN",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 8.2,
+   "x": 0.5
+  },
+  {
+   "start": 11.3,
+   "end": 24.5,
+   "x": 0.5
+  }
+ ],
+ "facecam": [
+  0.805,
+  0.668,
+  0.135,
+  0.142
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": false,
+ "words": [],
+ "cover_at": 7.0,
+ "captions": {
+  "instagram": "No restarts allowed... then the turn came up 😭🌊 Would you have restarted? 👇\n🎥 @romirain on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Fails #JasonAndLucia #RomiRain",
+  "tiktok": "No restarts run... missed the turn 😭🌊 Would you have restarted? #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Fails #JasonAndLucia",
+  "youtube_title": "No Restarts in GTA 6... Missed the Turn 😭🌊 #Shorts",
+  "youtube_shorts": "A no-restarts run... then the turn came up 😭 Would you have restarted? Clip: RomiRain on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Fails #JasonAndLucia #Shorts"
+ },
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube"
+ ]
+}

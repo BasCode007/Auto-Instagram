@@ -1,0 +1,113 @@
+{
+  "id": "ironmouse-ghost-encounter",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/ironmouse_ghost_bright.mp4",
+  "source_url": "https://www.twitch.tv/ironmouse/clip/NurturingNastyOilUncleNox-lQuORqwPuYP08MN3",
+  "source_range": [
+    28,
+    46.5
+  ],
+  "creator": "ironmouse",
+  "hook": "A *GHOST* JUMPED ON HER CAR IN GTA 6",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 17.0,
+      "x": 0.42
+    }
+  ],
+  "facecam": [
+    0.74,
+    0.62,
+    0.25,
+    0.38
+  ],
+  "facecam_h": 640,
+  "gzoom": 1.08,
+  "burn_captions": true,
+  "caption_y": 1640,
+  "words": [
+    [
+      "Oh!",
+      0.79,
+      1.42
+    ],
+    [
+      "Oh",
+      1.82,
+      3.08
+    ],
+    [
+      "shit!",
+      3.08,
+      3.32
+    ],
+    [
+      "What",
+      3.44,
+      3.56
+    ],
+    [
+      "the",
+      3.56,
+      3.72
+    ],
+    [
+      "fuck?",
+      3.72,
+      3.98
+    ],
+    [
+      "Oh",
+      5.1,
+      5.38
+    ],
+    [
+      "my",
+      5.38,
+      5.54
+    ],
+    [
+      "god!",
+      5.54,
+      5.9
+    ],
+    [
+      "What",
+      9.62,
+      10.88
+    ],
+    [
+      "the",
+      10.88,
+      12.14
+    ],
+    [
+      "fuck?",
+      12.14,
+      12.58
+    ],
+    [
+      "Ah!",
+      15.3,
+      16.56
+    ]
+  ],
+  "notes": "Ironmouse (VTuber avatar as facecam) night-road encounter: green lights, creature crawls onto windshield. Source pre-brightened (eq) and in-game subtitle swear blurred; spoken swears muted.",
+  "platforms": {
+    "instagram": true,
+    "tiktok": true,
+    "youtube": true
+  },
+  "captions": {
+    "instagram": "Something crawled onto her windshield in GTA 6 😨👻\n\nWould you keep driving? 👇\n\n🎥 @ironmouse on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Scary #GTA6Secrets #Ironmouse",
+    "tiktok": "Something crawled onto her windshield in GTA 6 😨👻 Would you keep driving? 🎥 @ironmouse on Twitch #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Scary #GTA6Secrets #Ironmouse",
+    "youtube_title": "Ghost Jumped On Her Car in GTA 6 😨 #Shorts",
+    "youtube_shorts": "A creature crawls onto the windshield on a foggy night road in GTA 6. Would you keep driving?\n\n🎥 Ironmouse on Twitch\nClip: https://www.twitch.tv/ironmouse/clip/NurturingNastyOilUncleNox-lQuORqwPuYP08MN3\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Scary #GTA6Secrets #Ironmouse #Shorts"
+  }
+}

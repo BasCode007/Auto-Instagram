@@ -1,0 +1,30 @@
+{
+ "id": "fanfan-pet-dog-cry",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/231545562__TiredDullCardPraiseIt-o5DhvrdNxoF9zwnv.mp4",
+ "source_url": "https://www.twitch.tv/fanfan/clip/TiredDullCardPraiseIt-o5DhvrdNxoF9zwnv",
+ "creator": "fanfan",
+ "hook": "SHE PET ONE DOG IN GTA 6...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {"start": 0.5, "end": 31.0, "x": 0.52}
+ ],
+ "facecam": [0.0, 0.165, 0.1875, 0.389],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": true,
+ "words": [],
+ "cover_at": 24.0,
+ "platforms": ["instagram", "tiktok", "youtube"],
+ "notes": "Fanfan (Twitch), GTA VI category. Jason pets a small dog outside a house ('nice to meet you... you're not so bad, right?') and the streamer tears up. No swears in 0.5-31 s.",
+ "captions": {
+  "instagram": "She pet ONE dog in GTA 6 and the tears started 🥹🐶 \"You're not so bad, right?\" Who else gets emotional over game dogs? 👇\n🎥 @fanfan on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Dog #Wholesome #GTA6Details #Fanfan",
+  "tiktok": "She pet one dog in GTA 6 and started crying 🥹🐶 Who else gets emotional over game dogs? #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Dog #Wholesome #GTA6Details",
+  "youtube_title": "Petting the Dog in GTA 6 Made Her Cry 🥹🐶 #Shorts",
+  "youtube_shorts": "She pet one dog in GTA 6 and the tears started 🥹 Who else gets emotional over game dogs? Clip: Fanfan on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Dog #Wholesome #GTA6Details #Shorts"
+ }
+}
