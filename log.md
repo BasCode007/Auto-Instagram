@@ -1637,3 +1637,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Added mclavishh and juicy_tao to the skip list.
 - The 22:50 YouTube slot went unused, so none of 11 Dec's 4 slots were used.
 - Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 11 Dec: 10.
+
+## 11 Dec 2026 23:50 UTC round (ty9)
+- 1 new clip found: CohhCarnage talking about the Game Awards. Off-game political talk, not gameplay, so it was skipped.
+- No new previews. 14 previews awaiting owner approval. Free disk 15 GB.
+- Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 11 Dec: 10.
