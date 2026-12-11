@@ -1567,3 +1567,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - TypicalGamer "lmaoo": GTA VI, but just browsing a gun store and talking about chat polls. Nothing happens, so it was skipped.
 - No new previews. Still awaiting owner approval on 12 previews.
 - Counts: narrated 1, reactions 15 posted + 12 awaiting approval, fact 0. No credits spent.
+
+## 11 Dec 2026 15:50 UTC round (ty1)
+- 4 new clips found:
+  - caseoh_, 2 clips: not GTA (Just Chatting, Games + Demos).
+  - Aryssa614 "proper GTA excorcism": skipped. Too dark, burned-in profanity, NPCs on fire.
+  - Alyska "GET IN THE CAR JASON": preview built (alyska-getaway-jason). Getaway drive with crashes, 0.3–33 s, 1 swear muted, all 3 platforms. Awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 13 awaiting approval, fact 0. No credits spent.
