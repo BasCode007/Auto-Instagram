@@ -1522,3 +1522,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scrape: Samwitch "I don't condone this!" (forklift + giant apple chaos) skipped: NPC bodies on road, no usable speech. Samwitch "apple truck" skipped: 35 s dark walking then static register menu. Sabaku (Italian, added to skip list). Swagg rant; caseoh_ (Game Awards); TheBurntPeanut (ROB RUN).
 - No new previews. 11 previews awaiting owner; next YouTube slot 13:50 UTC.
 - Counts: narrated 1 · reactions 15 posted + 11 awaiting · fact 0. Credits today: 5.
+
+## 11 Dec 2026 06:50 UTC round (tx1)
+- Scrape: caseoh_ x2 (Games + Demos), ohnePixel (RDR2) — none GTA VI, skipped.
+- No new previews. 11 previews awaiting owner; next YouTube slot 13:50 UTC.
+- Counts: narrated 1 · reactions 15 posted + 11 awaiting · fact 0. Credits today: 5.
