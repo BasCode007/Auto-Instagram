@@ -1498,3 +1498,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scrape: jasontheween x2, xQc (Just Chatting), ohnePixel (CS/Fortnite) — none GTA VI, skipped.
 - No new previews. 10 previews awaiting owner; next YouTube slot 13:50 UTC.
 - Counts: narrated 1 · reactions 15 posted + 10 awaiting · fact 0.
+
+## 11 Dec 2026 01:50 UTC round (tw5)
+- Scrape: Chloe__IRL "Crocodilobombardiro" (GTA VI, 60 s) skipped: crocodile shot with blood (animal harm), blood pools after. KaiCenat "THUMB" x2 (Movie Night).
+- No new previews. 10 previews awaiting owner; next YouTube slot 13:50 UTC.
+- Counts: narrated 1 · reactions 15 posted + 10 awaiting · fact 0. Credits today: 5.
