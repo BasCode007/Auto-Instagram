@@ -1548,3 +1548,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 11 Dec 2026 11:50 UTC round (tx6)
 - Scrape: ohnePixel x2 (Counter-Strike; one 6 s). No new previews. 11 previews awaiting owner; next YouTube slot 13:50 UTC.
 - Counts: narrated 1 · reactions 15 posted + 11 awaiting · fact 0. Credits today: 5.
+
+## 11 Dec 2026 12:50 UTC round (tx7)
+- Trends (vidiq_trending_videos, 5 cr): GTA 5 vs 6 detail comparisons (13-21 s, 27-61K), best-moments compilations, memes, small-detail Shorts lead. Logged in research/trends.md.
+- Scrape: ohnePixel "MAC 10" (Counter-Strike) only. No new previews. 11 previews awaiting owner; 13:50 YouTube slot will go unused unless approved now.
+- Counts: narrated 1 · reactions 15 posted + 11 awaiting · fact 0. Credits today: 10.
