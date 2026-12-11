@@ -1629,3 +1629,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
     - QuarterJade: cutscene threats with profanity and outfit talk.
 - No new previews. 13 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 13 awaiting approval, fact 0. No credits spent.
+
+## 11 Dec 2026 22:50 UTC round (ty8)
+- 2 new clips found:
+  - ohnePixel: a Game Awards clip, not GTA, skipped.
+  - vanillamace "HELLO??": preview built (vanillamace-deer-tackle). A deer charges and knocks Lucia flat; the deer is unharmed. 0–18.5 s, 1 swear muted, all 3 platforms. Awaiting owner approval.
+- Added mclavishh and juicy_tao to the skip list.
+- The 22:50 YouTube slot went unused, so none of 11 Dec's 4 slots were used.
+- Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 11 Dec: 10.
