@@ -183,3 +183,12 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
   - Add a "Lucia reacts to your car" idea.
   - Keep reaction cuts tight (12-20 s where the payoff allows).
 - Balance: 1,341 credits (1,211 renewable + 130 add-on), renews 18 Dec. Used 10 Dec: 10.
+
+## 11 Dec 2026 12:50 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 8 Dec)
+- GTA 5 vs GTA 6 detail comparisons still the strongest repeatable format: Heist Heroes 61K (13 s, 3.1K vph), PS5😈 44K (21 s), MYUTONG 27K (16 s). Short 13-21 s side-by-sides.
+- "Crazy / Funniest GTA 6 Moments" compilations from tiny channels pulling 15-59K (Miilski 59K at 110 s, TopTier 15K at 70 s): best-clips compilation still works.
+- Memes 7-12 s (King Leonida 16K, NFKRZ "I'm in GTA 6" 50K, BoktorBean "What's GTA 6 missing?" 21K with 51 comments: question bait drives comments).
+- Game Awards spillover: "GTA 6 ROBBED?!" (Dorozea, TGA clip) — award-result content; we have no verified result, so skip unless Rockstar/TGA official.
+- Hairstyle/character-detail Short (Niko hairstyle, 113K, 5.9K vph) — small-detail curiosity still huge.
+- Takeaway: our next narrated batch should be 1 GTA 5 vs 6 detail Short + 1 "small details" Short + a best-clips compilation of already-approved reaction clips (needs owner OK for the narration credits).
+- Balance before this call 1,336; credits used 11 Dec: 10.
