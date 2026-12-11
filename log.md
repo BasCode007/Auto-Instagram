@@ -1592,3 +1592,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - Aryssa614 "Mesmerized by amazing scene": sexualized talk about an NPC's body, so it was skipped.
 - No new previews. 13 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 13 awaiting approval, fact 0. No credits spent.
+
+## 11 Dec 2026 18:50 UTC round (ty4)
+- 4 new clips found, none usable:
+  - caseoh_: not GTA (Games + Demos).
+  - ohnePixel: Counter-Strike.
+  - H2P_Gucio: Polish, skipped and added to skip list.
+  - Swagg "stamp": GTA VI. The motorbike ragdoll crash only lasts about 8 s (dark, night), then a wasted screen, a black loading screen and him sitting on a bench with little reaction. Under the 12 s minimum, so it was skipped. Physics moment noted for the long-form videos.
+- No new previews. 13 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 13 awaiting approval, fact 0. No credits spent.
