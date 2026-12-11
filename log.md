@@ -1517,3 +1517,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scrape: Samwitch "killer haunted truck" (GTA VI) → NEW PREVIEW samwitch-ghost-truck (21.5 s, 0-21.5; ends before weapon wheel/gunfire/bodies/dog attack; no swears; IG+YT only, 'crystal' objective = drug ref). Samwitch "chased by dog and haunted truck" skipped (dog attack, bodies, swears). caseoh_ x2 (The Game Awards).
 - 11 previews awaiting owner; next YouTube slot 13:50 UTC.
 - Counts: narrated 1 · reactions 15 posted + 11 awaiting · fact 0. Credits today: 5.
+
+## 11 Dec 2026 05:50 UTC round (tw9)
+- Scrape: Samwitch "I don't condone this!" (forklift + giant apple chaos) skipped: NPC bodies on road, no usable speech. Samwitch "apple truck" skipped: 35 s dark walking then static register menu. Sabaku (Italian, added to skip list). Swagg rant; caseoh_ (Game Awards); TheBurntPeanut (ROB RUN).
+- No new previews. 11 previews awaiting owner; next YouTube slot 13:50 UTC.
+- Counts: narrated 1 · reactions 15 posted + 11 awaiting · fact 0. Credits today: 5.
