@@ -1583,3 +1583,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - scopic_tv: GTA VI, but it's mostly a cutscene of drug-trade dialogue with swears, plus off-game Discord talk, so it was skipped.
 - No new previews. 13 previews awaiting owner approval. The 16:50 YouTube slot went unused.
 - Counts: narrated 1, reactions 15 posted + 13 awaiting approval, fact 0. No credits spent.
+
+## 11 Dec 2026 17:50 UTC round (ty3)
+- 5 new clips found, none usable:
+  - caseoh_, 2 clips: not GTA (Just Chatting, Games + Demos).
+  - KaiCenat: not GTA (Movie Night).
+  - SHEVRONIN: Russian, skipped and added to skip list.
+  - Aryssa614 "Mesmerized by amazing scene": sexualized talk about an NPC's body, so it was skipped.
+- No new previews. 13 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 13 awaiting approval, fact 0. No credits spent.
