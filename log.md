@@ -1609,3 +1609,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - calango: Portuguese, skipped and added to skip list.
 - No new previews. 13 previews awaiting owner approval. The 19:50 YouTube slot went unused.
 - Counts: narrated 1, reactions 15 posted + 13 awaiting approval, fact 0. No credits spent.
+
+## 11 Dec 2026 20:50 UTC round (ty6)
+- 3 new clips found, none usable:
+  - MasterSnakou: French Game Awards reaction, skipped and added to skip list.
+  - stylishnoob4: Japanese, skipped and added to skip list.
+  - ohnePixel: Counter-Strike.
+- No new previews. 13 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 13 awaiting approval, fact 0. No credits spent.
