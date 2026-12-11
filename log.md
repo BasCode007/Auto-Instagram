@@ -1512,3 +1512,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 11 Dec 2026 03:50 UTC round (tw7)
 - Scrape: no new clips after filters. No new previews. 10 previews awaiting owner; next YouTube slot 13:50 UTC.
 - Counts: narrated 1 · reactions 15 posted + 10 awaiting · fact 0. Credits today: 5.
+
+## 11 Dec 2026 04:50 UTC round (tw8)
+- Scrape: Samwitch "killer haunted truck" (GTA VI) → NEW PREVIEW samwitch-ghost-truck (21.5 s, 0-21.5; ends before weapon wheel/gunfire/bodies/dog attack; no swears; IG+YT only, 'crystal' objective = drug ref). Samwitch "chased by dog and haunted truck" skipped (dog attack, bodies, swears). caseoh_ x2 (The Game Awards).
+- 11 previews awaiting owner; next YouTube slot 13:50 UTC.
+- Counts: narrated 1 · reactions 15 posted + 11 awaiting · fact 0. Credits today: 5.
