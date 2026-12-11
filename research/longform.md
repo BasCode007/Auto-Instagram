@@ -38,3 +38,4 @@ Only **Funniest Moments #1** now. The others are saved for later; on 25 Nov (rem
 - 3 Dec: Loserfruit clip ElatedLitigiousSpaghettiThisIsSparta-SCjEkickUXmN5uOP: story mission where Noah and Jason free a chimp from a cage at night, the chimp attacks Noah ("mutant monkey clapping my eye"). Possible storyline/"did you know" material; dark, cutscene-heavy, weak reaction.
 
 - 3 Dec: ohnePixel clip DeafScaryOtterTBCheesePull-S0jAhdtGp8Pm2btA (final mission): on-screen prompt "SHOOT / TAKE DEAL" while a man is held at gunpoint in a garage; he says "I'm taking the deal". Final-mission choice; footage is dark. Verify more before any "did you know" about choices.
+- 11 Dec: Swagg clip SplendidUgliestRabbitStrawBeary-reIZu87wO2whT9MP (twitch-clips/…reIZu87wO2whT9MP.mp4) 0–9 s: night motorbike crash, rider ragdolls over an SUV and slides along the bridge barrier (physics/fails). Swears: none in that window.
