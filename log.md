@@ -1680,3 +1680,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - dayodayo_dayo: Japanese, skipped and added to skip list.
 - No new previews. 14 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 12 Dec: 5.
+
+## 12 Dec 2026 04:50 UTC round (tz5)
+- 3 new clips found, none usable:
+  - caseoh_: not GTA (Games + Demos).
+  - Grimmmz "Easter eggs": a night-time fist fight with an old NPC who keeps getting up. Very dark, a weapon-wheel flash mid-clip, a drug remark at the end, and loot prompts over a downed NPC. Skipped; noted as a possible fight moment.
+  - LuckyChamu: a static parked car (stunt-jump landing) with burned-in captions containing profanity. Skipped.
+- No new previews. 14 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 12 Dec: 5.
