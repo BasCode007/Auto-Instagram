@@ -1738,3 +1738,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraper worked (96 KB of results across 13 files). 1 new clip, ohnepixel CS2 flashbang. Skipped: not GTA.
 - No new previews. 14 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 12 Dec: 5.
+
+## 12 Dec 2026 12:50 UTC round (ua4)
+- Scraper worked (98 KB of results across 13 files). 4 new clips:
+  - ohnepixel ×3: CS2. Skipped.
+  - anaaja LitigiousMoralReindeer (GTA VI): downloaded and transcribed. Skipped, German.
+- Trends checked (vidiq_trending_videos, 5 credits); see research/trends.md. Physics clips and GTA 6 vs older GTAs lead, with short titles.
+- Balance 1,321 (1,191 renewable + 130 add-on), renews 18 Dec.
+- No new previews. 14 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 12 Dec: 10.
