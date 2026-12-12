@@ -1696,3 +1696,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Added luckychamu to the skip list.
 - No new previews. 14 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 12 Dec: 5.
+
+## 12 Dec 2026 06:50 UTC round (tz7)
+- 3 new clips found, none usable as a reaction:
+  - caseoh_: not GTA (Games + Demos).
+  - Bonjwa: German, skipped and added to skip list.
+  - schpood "KEEP THE EYES ON THE ROAD": GTA VI, a highway spin-out that sends a biker flying. It has no real facecam (only a small avatar icon), so it can't be a stack reaction. Logged in research/longform.md for compilations.
+- No new previews. 14 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 12 Dec: 5.
