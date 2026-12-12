@@ -1655,3 +1655,15 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - TooFlex_: French "controller disconnected" screen plus an ad. Skipped and added to skip list.
 - No new previews. 14 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 12 Dec: 5.
+
+## 12 Dec 2026 01:50 UTC round (tz2)
+- Container restarted; scratchpad, skip list, raw clips and edits all intact.
+- 7 new clips found, none usable:
+  - Ludwig, 2 clips: Minecraft.
+  - xQc: not GTA (Just Chatting).
+  - ohnePixel: Game Awards esports, not GTA.
+  - TheBurntPeanut "Hitler's Son": ROB RUN, plus offensive talk.
+  - erobb221: in the GTA VI category, but it's IRL dancing with a penguin plushie, not gameplay.
+  - Rainhoe "messing with the wrong guy": a car owner fights back after she takes his car, then a getaway. Skipped because the in-game subtitles have burned-in profanity ("wrong f***ing car") and the stream audio has heavy swearing.
+- No new previews. 14 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 12 Dec: 5.
