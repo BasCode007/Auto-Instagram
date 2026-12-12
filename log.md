@@ -1724,3 +1724,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraper worked (93 KB of results across 13 files). 2 new clips, both ohnepixel CS2 predictions and Vitality Major. Skipped: not GTA.
 - No new previews. 14 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 12 Dec: 5.
+
+## 12 Dec 2026 10:50 UTC round (ua2)
+- Scraper worked (96 KB of results across 13 files). 9 new clips:
+  - ohnepixel ×6: CS2 Major. Skipped, not GTA.
+  - fojyo: Japanese. Skipped.
+  - muvaellaivy: 9 s, under the 12 s minimum. Skipped.
+  - aryssa614 HedonisticDullMuleWOOP ("most jason line ever", GTA VI): downloaded and transcribed. Skipped because there is a slur at 16 s.
+- No new previews. 14 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 12 Dec: 5.
