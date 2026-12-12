@@ -1667,3 +1667,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - Rainhoe "messing with the wrong guy": a car owner fights back after she takes his car, then a getaway. Skipped because the in-game subtitles have burned-in profanity ("wrong f***ing car") and the stream audio has heavy swearing.
 - No new previews. 14 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 12 Dec: 5.
+
+## 12 Dec 2026 02:50 UTC round (tz3)
+- 1 new clip found: xQc "AI Meltdown", not GTA (Just Chatting), skipped. Added erobb221 and rainhoe to the skip list.
+- No new previews. 14 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 12 Dec: 5.
