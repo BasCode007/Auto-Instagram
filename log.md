@@ -1714,3 +1714,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - round.sh seen-list regex widened to t[c-z]|u[a-z] so the next prefixes (ua1…) keep deduplicating.
 - No new previews. 14 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 12 Dec: 5.
+
+## 12 Dec 2026 08:50 UTC round (tz9)
+- Scraper worked (89 KB of results across 13 pages), but every clip was already seen or is from a channel on the skip list. 0 new clips.
+- No new previews. 14 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 12 Dec: 5.
