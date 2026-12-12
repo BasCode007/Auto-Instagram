@@ -192,3 +192,11 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
 - Hairstyle/character-detail Short (Niko hairstyle, 113K, 5.9K vph) — small-detail curiosity still huge.
 - Takeaway: our next narrated batch should be 1 GTA 5 vs 6 detail Short + 1 "small details" Short + a best-clips compilation of already-approved reaction clips (needs owner OK for the narration credits).
 - Balance before this call 1,336; credits used 11 Dec: 10.
+
+## 12 Dec 2026 (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 9 Dec)
+- **Physics is the steadiest format.** RPM GAMING has 3 "GTA 6 Physics" Shorts (21–26 s) in the top 15, up to 115k views and 1.6k vph. Plain titles with just #gta #gta6.
+- **GTA 6 vs older GTAs is the biggest theme.** 6 of 15: vs GTA 5 (CasanovaGames 13 s, 3.4k vph), vs GTA 4 base jumping (17 s, 1.7k vph from a 1k-sub channel), "details comparison" (15 s), "GTA 6 and GTA 5" (21 s, 1.9k vph from a 2.8k-sub channel), hand-drawn vs every GTA (153k views), characters singing.
+- **Very short "Only in GTA 6" clips win.** Leo, 10 s, 3.8k vph, 66k views in under a day.
+- **"Crazy GTA 6 Moments" compilations still work from tiny channels.** Miilski, 19 subs, 127k views, 110 s.
+- Small channels (1–3k subs) keep reaching 20–40k views, so channel size isn't the barrier. Our 0–7 views point to hooks or titles, or to the 4-day upload gap.
+- **Actions for us:** shorter titles ("GTA 6 Physics", "Only in GTA 6", "GTA 6 vs GTA 5"); cut physics and crash clips to 10–20 s; a GTA 5 vs 6 comparison Short is the top narrated idea (needs owner OK, about 10–15 credits).
