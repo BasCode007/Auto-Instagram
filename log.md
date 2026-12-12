@@ -1642,3 +1642,16 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 1 new clip found: CohhCarnage talking about the Game Awards. Off-game political talk, not gameplay, so it was skipped.
 - No new previews. 14 previews awaiting owner approval. Free disk 15 GB.
 - Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 11 Dec: 10.
+
+## 12 Dec 2026 00:50 UTC round (tz1)
+- Engagement (vidiq_user_videos, 5 credits): the last 15 Shorts (5–8 Dec) have 0–7 views each, with no likes or comments. The newest, d4d-b_Cgy5I (8 Dec 22:50), has 0 views. Nothing has been uploaded since 8 Dec because nothing is approved.
+- Balance (free check): 1,326 credits (1,196 renewable + 130 add-on), renews 18 Dec.
+- 7 new clips found, none usable:
+  - xQc, 2 clips: not GTA (Just Chatting).
+  - jasontheween: 7 s, too short.
+  - Aryssa614 "Chimp having fun": sexual talk, skipped.
+  - TypicalGamer "good job tg": just choosing a pistol in a gun store, skipped.
+  - twaimzzz: revealing outfit, burned-in profanity subtitles, constant swearing. Skipped and added to skip list.
+  - TooFlex_: French "controller disconnected" screen plus an ad. Skipped and added to skip list.
+- No new previews. 14 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 12 Dec: 5.
