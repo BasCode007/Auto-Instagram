@@ -1856,3 +1856,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraper worked (96 KB of results across 13 files). New: 1 ohnepixel CS2 clip (not GTA, skipped). No new GTA clips.
 - 22:50 YouTube slot unused (nothing approved). 15 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 15 awaiting approval, fact 0. Credits spent 13 Dec: 5.
+
+## 13 Dec 2026 23:50 UTC round (uc4)
+- Scraper worked (99 KB of results across 13 files). New: xqc "SHADOWY FIGURE" (Just Chatting, not GTA) and 1 ohnepixel CS2 clip (not GTA). Both skipped. No new GTA clips.
+- 15 previews awaiting owner approval. Disk: 14 GB free.
+- 13 Dec totals: 1 preview built (cohh-helicopter-tower-escape), 0 posts (nothing approved), all 4 YouTube slots unused. Credits spent: 5 (trends).
+- Counts: narrated 1, reactions 15 posted + 15 awaiting approval, fact 0.
