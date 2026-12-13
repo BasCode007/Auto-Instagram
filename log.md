@@ -1816,3 +1816,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - Skipped: 0–28 s is a static conversation with little reaction; 30–40 s has burned-in subtitle profanity and the streamer swearing.
 - No new previews. 14 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 13 Dec: 5.
+
+## 13 Dec 2026 16:50 UTC round (ub6)
+- Scraper worked (93 KB of results across 13 files). 1 new clip, ohnepixel CS2 Major final. Skipped: not GTA.
+- 16:50 YouTube slot unused (nothing approved).
+- No new previews. 14 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 13 Dec: 5.
