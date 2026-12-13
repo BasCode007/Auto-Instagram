@@ -1832,3 +1832,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraper worked (93 KB of results across 13 files). New: 2 ohnepixel CS2 clips (not GTA, skipped). No new GTA clips.
 - No new previews. 14 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 13 Dec: 5.
+
+## 13 Dec 2026 19:50 UTC round (ub9)
+- Scraper worked (95 KB of results across 13 files). New: 2 kaicenat Marvel cast clips (not GTA), 2 ohnepixel CS2 clips (not GTA), 1 cohhcarnage GTA VI clip "absolute cinema sequence".
+- Built preview cohh-helicopter-tower-escape: reaction, stack layout, 22-50 s of the clip (28 s), avoiding the burned-in swear subtitles at 18 s and 56 s. Story mission, so captions start with "SPOILER ⚠️". Sent to owner.
+- 19:50 YouTube slot unused (nothing approved). 15 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 15 awaiting approval, fact 0. Credits spent 13 Dec: 5.
