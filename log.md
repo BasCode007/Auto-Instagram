@@ -1788,3 +1788,13 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraper worked (92 KB of results across 13 files). 0 new clips after dedupe and the skip list.
 - No new previews. 14 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 13 Dec: 0.
+
+## 13 Dec 2026 12:50 UTC round (ub2)
+- Scraper worked (92 KB of results across 13 files). 2 new clips:
+  - ohnepixel "huh": CS2. Skipped.
+  - goddesstota GrossProtectiveMangetout (GTA VI): downloaded and transcribed. Skipped, Arabic; added to the skip list.
+- Trends checked (vidiq_trending_videos, 5 credits); see research/trends.md.
+  - GTA 5 vs GTA 6 takes 7 of the top 15. "Driving off Mountains" has 495k views.
+  - "Best gta 6 ending" (20 s) has 119k views from a 343-sub channel.
+- No new previews. 14 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 13 Dec: 5.
