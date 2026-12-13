@@ -200,3 +200,19 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
 - **"Crazy GTA 6 Moments" compilations still work from tiny channels.** Miilski, 19 subs, 127k views, 110 s.
 - Small channels (1–3k subs) keep reaching 20–40k views, so channel size isn't the barrier. Our 0–7 views point to hooks or titles, or to the 4-day upload gap.
 - **Actions for us:** shorter titles ("GTA 6 Physics", "Only in GTA 6", "GTA 6 vs GTA 5"); cut physics and crash clips to 10–20 s; a GTA 5 vs 6 comparison Short is the top narrated idea (needs owner OK, about 10–15 credits).
+
+## 13 Dec 2026 (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 10 Dec)
+- **GTA 5 vs GTA 6 is the biggest theme**, 7 of 15:
+  - "Driving off Mountains" (Ramo Akh, 2.1M subs, 20 s): 495k views, 19k vph.
+  - "Sand physics: GTA 5 VS GTA 6" (15 s): 32k views from a 74-sub channel.
+  - "Details Comparison" ×2 (18–21 s).
+  - "Gta 5 vs Gta 6" (21 s): 2.2k vph from a 234-sub channel.
+  - Other "Comparison" Shorts at 27 s and 67 s.
+- **"Best gta 6 ending" (20 s)** from a 343-sub channel: 119k views, 5.8k vph. Story/ending content works even on tiny channels; our spoiler rule allows it.
+- "Only in GTA 6" (Leo, 10 s) is still climbing: 382k views, up from 66k yesterday.
+- RPM GAMING "GTA 6 Physics" keeps posting daily, 17–18 s, 10–25k views each.
+- Character "edit" Shorts (12–13 s) do well, but those are other pages' edits, so not our format.
+- **Actions:**
+  1. Top priority is a GTA 5 vs GTA 6 side-by-side Short of 15–20 s (one mechanic: driving off a cliff, sand or water physics, details). It needs GTA 5 footage we own or can record; we have none, so the owner has to decide.
+  2. A narrated "GTA 6 ending explained" Short of about 20 s, with the SPOILER tag.
+  3. Keep titles short ("GTA 6 Physics", "Only in GTA 6").
