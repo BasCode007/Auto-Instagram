@@ -1843,3 +1843,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraper worked (96 KB of results across 13 files). New: 1 ohnepixel CS2 clip (not GTA, skipped). No new GTA clips.
 - 15 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 15 awaiting approval, fact 0. Credits spent 13 Dec: 5.
+
+## 13 Dec 2026 21:50 UTC round (uc2)
+- Scraper worked (98 KB of results across 13 files). New candidates checked:
+  - dinicetea "bmx" (GTA VI): Russian game UI, mostly map screens and stream ads. Skipped; channel added to skip list.
+  - lululuvely "the evil laugh" (GTA VI): routine night highway race, streamer almost silent (flat about -29 dB), burned-in "Bitches!" subtitle and a profane billboard. Skipped as a weak reaction.
+  - kiruma_ch (Japanese), ren0809k (Chinese, 6 s): skipped, added to skip list. xqc "slop coin" 8 s: too short. ohnepixel CS2: not GTA.
+- 15 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 15 awaiting approval, fact 0. Credits spent 13 Dec: 5.
