@@ -1747,3 +1747,17 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Balance 1,321 (1,191 renewable + 130 add-on), renews 18 Dec.
 - No new previews. 14 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 12 Dec: 10.
+
+## 12 Dec 13:50 – 13 Dec 05:50 UTC: rounds missed
+- The session's worker restarted again and again, so 17 hourly runs were delivered all at once at 06:50 on 13 Dec. I ran one catch-up round in place of all of them. Scratchpad, skip list and transcriber were intact. Disk had 15 GB free.
+- YouTube slots 13:50 / 16:50 / 19:50 / 22:50 on 12 Dec went unused (nothing approved).
+
+## 13 Dec 2026 06:50 UTC round (ua5, catch-up)
+- Scraper worked (89 KB of results across 13 files). 30 new clips, none GTA:
+  - kaicenat ×9: Marvel/Avengers guest stream.
+  - ohnepixel ×17: CS2 Major.
+  - ludwig: VALORANT. xqc: off-game.
+  - theburntpeanut: Backyard Baseball and Among Us. loserfruit: Fortnite.
+- Engagement check (vidiq_user_videos) was not done. My call used the wrong channel ID and was blocked before it ran, so 0 credits were spent. Our channel is UCGMMqlEYmXFkFwZ4MfZ56Cg.
+- No new previews. 14 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 13 Dec: 0.
