@@ -1809,3 +1809,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraper worked (91 KB of results across 13 files). 3 new clips, all ohnepixel CS2 Major. Skipped: not GTA.
 - No new previews. 14 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 13 Dec: 5.
+
+## 13 Dec 2026 15:50 UTC round (ub5)
+- Scraper worked (90 KB of results across 13 files). 1 new clip:
+  - maximilian_dood SquareSpunkyLlama ("Theo Theodopoulos", GTA VI, 41 s): mission conversation, asking a rapper for an autograph "for my nephew", then grab and run. Downloaded, transcribed and contact-sheeted.
+  - Skipped: 0–28 s is a static conversation with little reaction; 30–40 s has burned-in subtitle profanity and the streamer swearing.
+- No new previews. 14 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 13 Dec: 5.
