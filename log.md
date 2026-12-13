@@ -1804,3 +1804,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 13:50 YouTube slot unused (nothing approved).
 - No new previews. 14 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 13 Dec: 5.
+
+## 13 Dec 2026 14:50 UTC round (ub4)
+- Scraper worked (91 KB of results across 13 files). 3 new clips, all ohnepixel CS2 Major. Skipped: not GTA.
+- No new previews. 14 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 13 Dec: 5.
