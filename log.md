@@ -1766,3 +1766,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraper worked (91 KB of results across 13 files). 1 new clip, danielaazuaje_ "BUENAS NOCHES GTA VI". Skipped: Spanish stream, added to the skip list.
 - No new previews. 14 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 13 Dec: 0.
+
+## 13 Dec 2026 08:50 UTC round (ua7)
+- Scraper worked (90 KB of results across 13 files). 1 new clip:
+  - darkviperau TentativeThirstyDonut ("we be wedgin", GTA VI, 22 s): car off a dock at night, then stuck in the water and can't reset. Downloaded, transcribed and contact-sheeted. Skipped: in-game subtitle profanity is burned in at 2–3 s; the rest is dark, low-action swimming with almost no talk.
+- No new previews. 14 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 14 awaiting approval, fact 0. Credits spent 13 Dec: 0.
