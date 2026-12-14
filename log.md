@@ -1965,3 +1965,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scrape: 12 channels + GTA VI category (99 KB, 13 files). Checked: fuslie "wut da" (GTA VI, 60 s): same cuffs-escape scene that ends in Wasted as the fuslie-escape-wasted preview, plus burned-in profanity in subtitles. Repeat, skipped.
 - Previews awaiting owner: 17. No posts. Credits today: 10. Disk 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 17 awaiting, fact 0.
+
+## 14 Dec 2026 19:50 UTC round (ue6)
+- Scrape: 12 channels + GTA VI category (100 KB, 13 files). Checked 2 GTA VI clips:
+  - jaydaddygta "I got you brother" (21 s): talk is about on-stream "jiggles", suggestive; skipped.
+  - nadia "nice driving" (30 s): night rollover crash 12-22 s, but dark and the talk is unrelated (trunk joke), no reaction to the crash; skipped as weak.
+- Previews awaiting owner: 17. No posts. Credits today: 10. Disk 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 17 awaiting, fact 0.
