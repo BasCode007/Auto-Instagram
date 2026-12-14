@@ -1893,3 +1893,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraper worked (95 KB of results across 13 files). New: maximilian_dood "So your brothers were guardians right?" (GTA VI, 29 s): Jason crashes into barrels during NPC dialogue about the NPC's brothers being shot. Burned-in game subtitles show the F-word at about 12, 26 and 28 s. Skipped.
 - 15 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 15 awaiting approval, fact 0. Credits spent 14 Dec: 5.
+
+## 14 Dec 2026 06:50 UTC round (ud2)
+- Scraper worked (96 KB of results across 13 files). New: caseoh_ "LMAOOO AYOO" (category Not My Dad, not GTA). Skipped.
+- 15 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 15 awaiting approval, fact 0. Credits spent 14 Dec: 5.
