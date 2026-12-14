@@ -1929,3 +1929,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Built preview parkenharbor-titanic-boat: reaction, stack layout, 8.0-25.0 s of the clip (17 s). Boat sinks nose-up mid-chase. Ends before the burned-in "Oh shit" subtitle at 25.3 s. Facecam box re-measured once so the face is not cropped. Sent to owner.
 - 17 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 17 awaiting approval, fact 0. Credits spent 14 Dec: 5.
+
+## 14 Dec 2026 12:50 UTC round (ud8)
+- Scraper worked (97 KB of results across 13 files). New: 2 ohnepixel clips (GeoGuessr, CS2). Not GTA, skipped.
+- Trends check done (vidiq_trending_videos, 5 credits); research/trends.md updated. Physics Shorts keep leading: RPM GAMING "GTA 6 Physics" up to 535k views. An ending cinematic edit has 614k.
+- 17 previews awaiting owner approval. 13:50 YouTube slot will go unused unless something is approved.
+- Counts: narrated 1, reactions 15 posted + 17 awaiting approval, fact 0. Credits spent 14 Dec: 10.
