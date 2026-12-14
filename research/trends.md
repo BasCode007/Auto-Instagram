@@ -216,3 +216,15 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
   1. Top priority is a GTA 5 vs GTA 6 side-by-side Short of 15–20 s (one mechanic: driving off a cliff, sand or water physics, details). It needs GTA 5 footage we own or can record; we have none, so the owner has to decide.
   2. A narrated "GTA 6 ending explained" Short of about 20 s, with the SPOILER tag.
   3. Keep titles short ("GTA 6 Physics", "Only in GTA 6").
+
+## 14 Dec 2026 (vidiq_trending_videos, GTA 6 Shorts published since 7 Dec, English titles, sorted by recent views per hour, 15 results, 5 credits)
+- Physics keeps leading. RPM GAMING "GTA 6 Physics" (25 s, 9 Dec) is now at 535k views, up from 115k on 12 Dec, and they posted 2 more physics Shorts on 13 Dec (15 s and 20 s, 14k-26k views in under a day). Physics/crash Shorts of 15-25 s are the most reliable repeat format.
+- Ending and cinematic edits: "GTA 6 DESERVES THIS ENDING..." (22 s, 11k-sub channel) has 614k views and ~18k views per hour. Other trailer/cinematic edits are 11-12 s with 48k-90k views. (Those are other pages' edits; we don't repost them. A narrated "ending explained" from our own footage fits the same demand.)
+- Reaction/opinion: "GTA 6 is disgusting!" (54 s, 3M-sub channel) 261k views; "I'm DELETING GTA 6" (52 s) 42k.
+- Secrets: "GTA 6 Mystery Door" (74 s; bronze door, Dalton Island cipher) 58k views. Lore/secret topics are worth a "did you know" Short only if we have real footage of them.
+- Tips: "BEST GTA 6 SETTINGS" (20 s) 20k; money tips (Korean/Portuguese titles) 18k-96k.
+- GTA 5 vs GTA 6 is weaker today (1 of 15: "gta 6 no no gta 5", 21k views).
+- Actions:
+  1. Keep putting physics/crash previews first (parkenharbor-titanic-boat fits).
+  2. A narrated ending Short still needs the owner's yes (credits).
+  3. Keep titles short ("GTA 6 Physics" works with just 3 words).
