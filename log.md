@@ -1916,3 +1916,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - t10nat "Nat plays GTA with her feet": off-game, suggestive talk. Banned.
 - 15 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 15 awaiting approval, fact 0. Credits spent 14 Dec: 5.
+
+## 14 Dec 2026 10:50 UTC round (ud6)
+- Scraper worked (97 KB of results across 13 files). New: fuslie "Okay, I'm outta here!" (GTA VI, 44 s) and 1 ohnepixel CS2 clip (not GTA).
+- Built preview fuslie-escape-wasted: reaction, stack layout, 24.4-40.6 s of the clip (16 s). Starts after the burned-in "Jay! Motherfuckers!" subtitle (gone by 24.4 s); streamer swears at 35-36 s auto-muted. Sent to owner.
+- Added max_fewtrell and t10nat to skip list.
+- 16 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 16 awaiting approval, fact 0. Credits spent 14 Dec: 5.
