@@ -1995,6 +1995,6 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Previews awaiting owner: 17. No posts. Disk 14 GB free.
 
 ### 14 Dec day totals
-- Rounds: 24 (uc5-uf1). New previews built and sent: 2 (fuslie-escape-wasted, parkenharbor-titanic-boat; cohh-helicopter-tower-escape was 13 Dec late).
+- Rounds: 24 (uc5-uf1). New previews built and sent: 2 (fuslie-escape-wasted, parkenharbor-titanic-boat; cohh-helicopter-tower-escape was built 13 Dec 19:50).
 - Posts: 0 (no owner approval). Credits spent: 10 (engagement 5 + trends 5).
 - Counts: narrated 1, reactions 15 posted + 17 awaiting, fact 0.
