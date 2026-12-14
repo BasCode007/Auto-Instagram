@@ -1972,3 +1972,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - nadia "nice driving" (30 s): night rollover crash 12-22 s, but dark and the talk is unrelated (trunk joke), no reaction to the crash; skipped as weak.
 - Previews awaiting owner: 17. No posts. Credits today: 10. Disk 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 17 awaiting, fact 0.
+
+## 14 Dec 2026 20:50 UTC round (ue7)
+- Scrape: 12 channels + GTA VI category (99 KB, 13 files). Checked:
+  - cinna "who dat about" (GTA VI, 32 s): plain driving while in-game radio news plays (early prison release from Hamlet Correctional / Leonida State Prison, ex-cons cutting ankle monitors, a Capri resident's quote); no streamer reaction, skipped. Radio segment noted as a possible "did you know" radio/lore idea (source 500261887__SeductiveTastyBubbleteaStinkyCheese-cPrhvK0VQj2bnDPu.mp4, 1-31 s).
+  - xqc x2: Just Chatting, skipped.
+- Previews awaiting owner: 17. No posts. Credits today: 10. Disk 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 17 awaiting, fact 0.
