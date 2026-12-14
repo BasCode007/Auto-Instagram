@@ -1989,3 +1989,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scrape: 12 channels + GTA VI category (98 KB, 13 files). jasontheween "RIP WOO" and "silky dead": Just Chatting, skipped. Nothing built.
 - Previews awaiting owner: 17. No posts. Credits today: 10. Disk 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 17 awaiting, fact 0.
+
+## 14 Dec 2026 23:50 UTC round (uf1)
+- Scrape: 12 channels + GTA VI category (99 KB, 13 files). Checked cinna "THE WIG IS OFF" (GTA VI, 30 s): dark story cutscene interrupted by pause menus (8-14 s), burned-in "fucking" subtitle at 6-7 s, streamer only jokes about being bald; skipped.
+- Previews awaiting owner: 17. No posts. Disk 14 GB free.
+
+### 14 Dec day totals
+- Rounds: 24 (uc5-uf1). New previews built and sent: 2 (fuslie-escape-wasted, parkenharbor-titanic-boat; cohh-helicopter-tower-escape was 13 Dec late).
+- Posts: 0 (no owner approval). Credits spent: 10 (engagement 5 + trends 5).
+- Counts: narrated 1, reactions 15 posted + 17 awaiting, fact 0.
