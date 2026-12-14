@@ -1908,3 +1908,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraper worked (99 KB of results across 13 files). New: schradin (German title, guest leak) and notyoungmulti (Polish, "moment z czatu"). Both non-English, skipped and added to skip list.
 - 15 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 15 awaiting approval, fact 0. Credits spent 14 Dec: 5.
+
+## 14 Dec 2026 09:50 UTC round (ud5)
+- Scraper worked (98 KB of results across 13 files). Checked 3 new GTA VI clips, all skipped:
+  - shylily "BOUNCY": long uneventful highway wheelie; title refers to the VTuber avatar (keep revealing/suggestive content out). Skipped.
+  - max_fewtrell "wall of toys": sex-toy mission with explicit lines and swearing. Banned (explicit sexual content).
+  - t10nat "Nat plays GTA with her feet": off-game, suggestive talk. Banned.
+- 15 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 15 awaiting approval, fact 0. Credits spent 14 Dec: 5.
