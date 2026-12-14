@@ -1923,3 +1923,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Added max_fewtrell and t10nat to skip list.
 - 16 previews awaiting owner approval.
 - Counts: narrated 1, reactions 15 posted + 16 awaiting approval, fact 0. Credits spent 14 Dec: 5.
+
+## 14 Dec 2026 11:50 UTC round (ud7)
+- Scraper worked (96 KB of results across 13 files). New: parkenharbor "Titanic" (GTA VI, 44 s) and 2 ohnepixel CS2 clips (not GTA).
+- Built preview parkenharbor-titanic-boat: reaction, stack layout, 8.0-25.0 s of the clip (17 s). Boat sinks nose-up mid-chase. Ends before the burned-in "Oh shit" subtitle at 25.3 s. Facecam box re-measured once so the face is not cropped. Sent to owner.
+- 17 previews awaiting owner approval.
+- Counts: narrated 1, reactions 15 posted + 17 awaiting approval, fact 0. Credits spent 14 Dec: 5.
