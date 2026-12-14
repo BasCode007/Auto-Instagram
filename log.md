@@ -1960,3 +1960,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scrape: 12 channels + GTA VI category (97 KB, 13 files). Checked: darkviperau "test" (GTA VI, 19 s): plain driving then a skip-journey cut to sky, nothing happens, skipped. xqc "house simulator" Just Chatting, skipped. lyonwgflive Italian, skipped.
 - Previews awaiting owner: 17. No posts. Credits today: 10. Disk 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 17 awaiting, fact 0.
+
+## 14 Dec 2026 18:50 UTC round (ue5)
+- Scrape: 12 channels + GTA VI category (99 KB, 13 files). Checked: fuslie "wut da" (GTA VI, 60 s): same cuffs-escape scene that ends in Wasted as the fuslie-escape-wasted preview, plus burned-in profanity in subtitles. Repeat, skipped.
+- Previews awaiting owner: 17. No posts. Credits today: 10. Disk 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 17 awaiting, fact 0.
