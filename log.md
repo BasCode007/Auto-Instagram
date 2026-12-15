@@ -2039,3 +2039,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - "Triangle, Square, Circle, Squircle" (54 s): shopping in a store while reciting controller buttons; nothing happens.
 - Previews awaiting owner: 18. No posts. Credits today: 5. Disk 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 18 awaiting, fact 0.
+
+## 15 Dec 2026 06:50 UTC round (uf8)
+- Scrape: 12 channels + GTA VI category (92 KB, 13 files). All new clips skipped:
+  - caseoh_ "got him": Not My Dad.
+  - tobs "A none": 9 s, too short.
+  - fuslie "Lucia got Fuslie'd" (60 s): story cutscene about pills/drugs with constant profanity in dialogue and subtitles.
+  - badgalshay "WHAT IS SHAY WATCHING" (57 s): in-game TV game show with nude figures and explicit subtitles; banned.
+- Previews awaiting owner: 18. No posts. Credits today: 5. Disk 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 18 awaiting, fact 0.
