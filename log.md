@@ -2010,3 +2010,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scrape: 12 channels + GTA VI category (95 KB, 13 files). jasontheween "COREMAS": Just Chatting, skipped. Nothing built.
 - Previews awaiting owner: 17. No posts. Credits today: 5. Disk 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 17 awaiting, fact 0.
+
+## 15 Dec 2026 02:50 UTC round (uf4)
+- Scrape: 12 channels + GTA VI category (95 KB, 13 files). Checked fuslie "ignite" (GTA VI, 60 s): gas-station stranger pours gas in a bathtub; game subtitles carry F-words/"shit" from 10 s to 40.9 s, so the cut starts at 41.0 s.
+- Built clips/fuslie-gas-station-ignite.json: segment 41.0-58.2 s (17.2 s), x 0.5, facecam [0.021, 0.607, 0.165, 0.24], hook "SHE PRESSED IGNITE...", cover_at 45. Tags #GTA6Fails #GTA6Wasted #GTA6Funny #Fuslie. Preview sent (18th awaiting).
+- Previews awaiting owner: 18. No posts. Credits today: 5. Disk 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 18 awaiting, fact 0.
