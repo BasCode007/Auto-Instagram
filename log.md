@@ -2160,3 +2160,16 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Previews awaiting owner: 20. No posts.
 - Credits today: 10. Disk: 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 20 awaiting, fact 0.
+
+## 15 Dec 2026 20:50 UTC round (uh4)
+- Scrape: 91 KB, 13 files. Three new clips.
+- jasontheween "yeah" (39 s): skipped. The category is Just Chatting.
+- marzzzzy "brand new car look" (30 s, GTA VI): skipped.
+  - A dark night drift with only mild laughing.
+  - From 25 s a character appears possibly topless.
+- tray "☠️" (54 s, GTA VI): skipped.
+  - A sniper scene that ends in Wasted, with constant F-words and a slur.
+  - Long black and white flash frames.
+- Previews awaiting owner: 20. No posts.
+- Credits today: 10. Disk: 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 20 awaiting, fact 0.
