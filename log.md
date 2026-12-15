@@ -2096,3 +2096,13 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Previews awaiting owner: 19. No posts.
 - Credits today: 10. Disk: 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 19 awaiting, fact 0.
+
+## 15 Dec 2026 14:50 UTC round (ug7)
+- Scrape: 92 KB, 13 files. One new clip.
+- samwitch "woahno" (17 s, GTA VI): built preview **samwitch-base-jump-wasted**.
+  - She base jumps off a Vice City tower, the parachute clips the building edge, and the clip ends on Wasted.
+  - Facecam is [0.807, 0.209, 0.193, 0.339]. Hook "GTA 6 BASE JUMP GONE WRONG..."; cover_at 8.
+  - Posts to all 3 platforms. Tags #GTA6Fails #GTA6Wasted #BaseJump #Samwitch. Sent to the owner.
+- Previews awaiting owner: 20. No posts.
+- Credits today: 10. Disk: 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 20 awaiting, fact 0.
