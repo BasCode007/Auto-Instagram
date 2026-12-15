@@ -2106,3 +2106,14 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Previews awaiting owner: 20. No posts.
 - Credits today: 10. Disk: 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 20 awaiting, fact 0.
+
+## 15 Dec 2026 15:50 UTC round (ug8)
+- Scrape: 91 KB, 13 files. Two new clips.
+- caseoh_ "chris typed" (60 s): skipped. The category is Just Chatting.
+- brookeab "oh" (25 s, GTA VI): skipped.
+  - The pause menu covers 7–17 s.
+  - There are close-ups of a swimsuit outfit.
+  - She barely reacts.
+- Previews awaiting owner: 20. No posts.
+- Credits today: 10. Disk: 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 20 awaiting, fact 0.
