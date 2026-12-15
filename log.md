@@ -2053,3 +2053,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scrape: 12 channels + GTA VI category (93 KB, 13 files). No new GTA 6 clips after the skip filter; nothing built.
 - Previews awaiting owner: 18. No posts. Credits today: 5. Disk 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 18 awaiting, fact 0.
+
+## 15 Dec 2026 08:50 UTC round (ug1)
+- Scrape: 12 channels + GTA VI category (92 KB, 13 files). New: kyootbot "wasted" (GTA VI, 12 s): shootout in a dark club, killed, "I need more health potions... this is hard". Clean audio, her own clean burned-in captions.
+- Built clips/kyootbot-health-potions.json: segments 0-5.4 s (x 0.35) + 5.4-12.0 s (x 0.5, keeps the Wasted banner whole), facecam [0.72, 0.42, 0.26, 0.43] (green-screen cutout, face centred), hook "SHE NEEDS MORE HEALTH POTIONS...", cover_at 4.5. Tags #GTA6Fails #GTA6Wasted #GTA6Funny #Kyootbot. Preview sent (19th awaiting).
+- Previews awaiting owner: 19. No posts. Credits today: 5. Disk 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 19 awaiting, fact 0.
