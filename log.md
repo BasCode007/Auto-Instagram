@@ -2059,3 +2059,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Built clips/kyootbot-health-potions.json: segments 0-5.4 s (x 0.35) + 5.4-12.0 s (x 0.5, keeps the Wasted banner whole), facecam [0.72, 0.42, 0.26, 0.43] (green-screen cutout, face centred), hook "SHE NEEDS MORE HEALTH POTIONS...", cover_at 4.5. Tags #GTA6Fails #GTA6Wasted #GTA6Funny #Kyootbot. Preview sent (19th awaiting).
 - Previews awaiting owner: 19. No posts. Credits today: 5. Disk 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 19 awaiting, fact 0.
+
+## 15 Dec 2026 09:50 UTC round (ug2)
+- Scrape: 92 KB, 13 files. One new clip.
+- aryssa614 "trying to talk to women be like" (24 s): skipped. Pause/photo-studio menu over a blurred frame the whole clip; she is asking ChatGPT about a pink Ferrari (off-game talk).
+- Previews awaiting owner: 19. No posts.
+- Credits today: 5. Disk: 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 19 awaiting, fact 0.
