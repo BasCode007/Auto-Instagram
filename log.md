@@ -2124,3 +2124,15 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Previews awaiting owner: 20. No posts.
 - Credits today: 10. Disk: 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 20 awaiting, fact 0.
+
+## 15 Dec 2026 17:50 UTC round (uh1)
+- Scrape: 92 KB, 13 files. Three new clips.
+- caseoh_ "yupu" (60 s): skipped. The category is Just Chatting.
+- chiblee "He forgor..." (39 s, GTA VI): skipped.
+  - It shows a Fleeca bank robbery fail and a motorbike crash, but there is no facecam, so a stack reaction can't be built.
+  - She swears at 0 s.
+  - Noted as possible footage for a narrated "fail" Short.
+- xpandorya "Geduld!!!" (27 s): skipped. It is in German.
+- Previews awaiting owner: 20. No posts.
+- Credits today: 10. Disk: 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 20 awaiting, fact 0.
