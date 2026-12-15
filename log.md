@@ -2117,3 +2117,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Previews awaiting owner: 20. No posts.
 - Credits today: 10. Disk: 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 20 awaiting, fact 0.
+
+## 15 Dec 2026 16:50 UTC round (ug9)
+- Scrape: 92 KB, 13 files. One new clip.
+- vinesauce "RIP Squirrel" (58 s): skipped. It is the same squirrel kill as the ug5 clip, which breaks the animal-harm rule.
+- Previews awaiting owner: 20. No posts.
+- Credits today: 10. Disk: 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 20 awaiting, fact 0.
