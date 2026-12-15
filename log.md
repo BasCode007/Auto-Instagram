@@ -2021,3 +2021,14 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scrape: 12 channels + GTA VI category (94 KB, 13 files). No new GTA 6 clips after the skip filter; nothing built.
 - Previews awaiting owner: 18. No posts. Credits today: 5. Disk 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 18 awaiting, fact 0.
+
+## 15 Dec 2026 04:50 UTC round (uf6)
+- Scrape: 12 channels + GTA VI category (90 KB, 13 files). 6 new GTA VI clips, all skipped:
+  - fuslie "shooting hairdresser in the head": headshot risk (gore close-up), not opened.
+  - sir_thomas_ "Mange un truc": French.
+  - aryssa614 "look at my wife": crude sexual dialogue and profanity.
+  - fuslie "punching police car while crazy radio plays": explicit radio line at 16 s.
+  - thetomcat_10 "got bushed": 10-27 s is the pause menu.
+  - peter "Ghost Uzi" (18 s): floating-gun glitch in a car, but burned-in F-word subtitles at 7-10 s and 18 s leave no clean 12 s window. Noted as a glitch idea.
+- Previews awaiting owner: 18. No posts. Credits today: 5. Disk 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 18 awaiting, fact 0.
