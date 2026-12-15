@@ -2032,3 +2032,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - peter "Ghost Uzi" (18 s): floating-gun glitch in a car, but burned-in F-word subtitles at 7-10 s and 18 s leave no clean 12 s window. Noted as a glitch idea.
 - Previews awaiting owner: 18. No posts. Credits today: 5. Disk 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 18 awaiting, fact 0.
+
+## 15 Dec 2026 05:50 UTC round (uf7)
+- Scrape: 12 channels + GTA VI category (88 KB, 13 files). 2 new fuslie GTA VI clips, both skipped:
+  - "leapin' Leslie" (56 s): same cuffs-escape shootout ("what's the heal button?") as the fuslie-escape-wasted preview, plus burned-in swears; repeat.
+  - "Triangle, Square, Circle, Squircle" (54 s): shopping in a store while reciting controller buttons; nothing happens.
+- Previews awaiting owner: 18. No posts. Credits today: 5. Disk 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 18 awaiting, fact 0.
