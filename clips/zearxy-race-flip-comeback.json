@@ -1,0 +1,43 @@
+{
+ "id": "zearxy-race-flip-comeback",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/470620216__ModernCooperativeDugongPanicVis-Jp_-GlcWr8cMNyX2.mp4",
+ "source_url": "https://www.twitch.tv/zearxy/clip/ModernCooperativeDugongPanicVis-Jp_-GlcWr8cMNyX2",
+ "creator": "zearxy",
+ "hook": "FROM *8TH* TO DEAD LAST IN 2 SECONDS...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 13.7,
+   "x": 0.45,
+   "y": 1.0
+  }
+ ],
+ "facecam": [
+  0.79,
+  0.245,
+  0.143,
+  0.15
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": false,
+ "words": [],
+ "cover_at": 4.9,
+ "captions": {
+  "instagram": "One bump and the whole race was over 😭🏁 How did that even happen? 👇\n🎥 @zearxy on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Racing #GTA6Physics #GTA6Crash #Zearxy",
+  "tiktok": "One bump = race over 😭🏁 How did that even happen? #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Racing #GTA6Physics #GTA6Crash",
+  "youtube_title": "One Bump Ruined the Whole Race in GTA 6 😭🏁 #Shorts",
+  "youtube_shorts": "8th place to dead last in two seconds 😭 How did that even happen? Clip: Zearxy on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Racing #GTA6Physics #GTA6Crash #Shorts"
+ },
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "aryssa-selfie-gone-wrong",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/145301540__ScrumptiousDifferentWaterOneHand-79y4q-RCU-4Cu2ns.mp4",
+  "source_url": "https://www.twitch.tv/aryssa614/clip/ScrumptiousDifferentWaterOneHand-79y4q-RCU-4Cu2ns",
+  "creator": "aryssa614",
+  "hook": "SELFIE TIME IN GTA 6 WENT *WRONG*",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 13.93,
+      "x": 0.45
+    }
+  ],
+  "facecam": [
+    0.02,
+    0.33,
+    0.19,
+    0.215
+  ],
+  "facecam_h": 640,
+  "gzoom": 1.08,
+  "burn_captions": true,
+  "words": [
+    [
+      "That",
+      0.0,
+      1.88
+    ],
+    [
+      "was",
+      1.88,
+      2.06
+    ],
+    [
+      "fucking",
+      2.06,
+      2.28
+    ],
+    [
+      "weird,",
+      2.28,
+      2.82
+    ],
+    [
+      "bro.",
+      2.88,
+      3.24
+    ],
+    [
+      "Fuck",
+      5.2,
+      6.28
+    ],
+    [
+      "the",
+      6.28,
+      7.36
+    ],
+    [
+      "fuck.",
+      7.36,
+      7.6
+    ],
+    [
+      "I",
+      10.1,
+      11.18
+    ],
+    [
+      "was",
+      11.18,
+      11.42
+    ],
+    [
+      "taking",
+      11.42,
+      11.82
+    ],
+    [
+      "a",
+      11.82,
+      12.08
+    ],
+    [
+      "picture.",
+      12.08,
+      12.72
+    ]
+  ],
+  "captions": {
+    "instagram": "She just wanted ONE selfie in GTA 6... \ud83d\udcf8\ud83d\ude97\ud83d\udca5 The ragdoll physics are insane \ud83d\ude2d Would you have seen that coming? \ud83d\udc47\n\ud83c\udfa5 @aryssa614 on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Physics #Aryssa614",
+    "tiktok": "Selfie time in GTA 6 went WRONG \ud83d\udcf8\ud83d\udca5 #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics",
+    "youtube_title": "Selfie Time in GTA 6 Went WRONG \ud83d\udcf8\ud83d\udca5 #Shorts",
+    "youtube_shorts": "She just wanted one selfie... GTA 6 ragdoll physics \ud83d\ude2d Clip: aryssa614 on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #Shorts"
+  },
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "cover_at": 5.6
+}

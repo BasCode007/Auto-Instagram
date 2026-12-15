@@ -1,0 +1,27 @@
+{
+  "id": "max-cop-car-hit-and-run",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/max_cop_blur.mp4",
+  "source_url": "https://www.twitch.tv/maximilian_dood/clip/ShortImpossibleKittenGrammarKing-eFPUVxORPg30kX5_",
+  "creator": "maximilian_dood",
+  "hook": "GTA 6 COPS DON'T *BRAKE*...",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [{"start": 0.0, "end": 18.0, "x": 0.55}],
+  "facecam": [0.012, 0.75, 0.24, 0.23],
+  "facecam_h": 640,
+  "gzoom": 1.08,
+  "burn_captions": false,
+  "words": [["He",0.0,0.2],["wrote",0.2,0.44],["a",0.44,0.58],["fiction",0.58,0.88],["seriously",0.88,1.88],["What",9.72,10.32],["the",10.32,10.92],["fuck",10.85,11.5]],
+  "cover_at": 10.5,
+  "captions": {
+    "instagram": "Just standing on the sidewalk minding her business... then a GTA 6 cop car sends Lucia FLYING 😭🚓 Would you report this to Internal Affairs? 👇\n🎥 @maximilian_dood on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Police #GTA6Physics #Lucia #MaximilianDood",
+    "tiktok": "GTA 6 cops don't brake 😭🚓 Lucia got sent flying mid-conversation #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Police #GTA6Physics",
+    "youtube_title": "GTA 6 Cops Don't Brake... 😭🚓 #Shorts",
+    "youtube_shorts": "Lucia was just standing there mid-conversation when a cop car sent her flying 😭 Would you report this? Clip: Maximilian_DOOD on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Police #GTA6Physics #Shorts"
+  },
+  "platforms": ["instagram", "tiktok", "youtube"]
+}
