@@ -228,3 +228,15 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
   1. Keep putting physics/crash previews first (parkenharbor-titanic-boat fits).
   2. A narrated ending Short still needs the owner's yes (credits).
   3. Keep titles short ("GTA 6 Physics" works with just 3 words).
+
+## 15 Dec 2026 (vidiq_trending_videos, GTA 6 Shorts published since 8 Dec, English titles, sorted by recent views per hour, 15 results, 5 credits)
+- **Physics is still the steadiest format.** RPM GAMING "GTA 6 Physics" (25 s, 9 Dec) is now at 913k views, up from 535k yesterday. Their 14 Dec physics Short (17 s) has 17k.
+- **PC and mods news is the fastest riser.** "GTA 6 PC mods before GTA 6 on PC" (128 s, 672k-sub channel) has 496k views in about 10 hours, around 60k views per hour. It is news and speculation, so not our format unless Rockstar confirms something officially.
+- **Multiplayer/strangers and memes:** "GTA 6 with strangers" (81 s) has 668k; meme Shorts of 11–15 s have 120k–232k.
+- **Version comparisons are still running:** "GTA 6 vs GTA 7" (24 s, 204k), "GTA 4 o GTA 6?" (29 s), "GTA 5 VS GTA 6" (64 s, 30k views from a 481-sub channel).
+- **Secrets:** "GTA 6 Mystery Door" (74 s) is at 144k, up from 58k. Lore Shorts keep growing.
+- **Actions:**
+  1. Physics and crash previews first.
+  2. Keep titles to 3–4 words ("GTA 6 Physics").
+  3. A "did you know" or secrets Short needs real footage plus the owner's OK for credits.
+- Balance after this call: 1,296 credits (renews 18 Dec). Credits used 15 Dec: 10.

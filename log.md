@@ -2079,3 +2079,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Previews awaiting owner: 19. No posts.
 - Credits today: 5. Disk: 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 19 awaiting, fact 0.
+
+## 15 Dec 2026 12:50 UTC round (ug5)
+- Scrape: 93 KB, 13 files. One new clip.
+- vinesauce "Squirrel gets red-misted" (6 s): skipped. It is too short and shows an animal being killed.
+- Trends check done (vidiq_trending_videos, 5 credits); research/trends.md updated. RPM GAMING "GTA 6 Physics" is up to 913k views. A PC/mods news Short is the fastest riser (496k).
+- Balance: 1,296 credits (1,166 renewable + 130 add-on), renews 18 Dec.
+- Previews awaiting owner: 19. No posts.
+- Credits today: 10. Disk: 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 19 awaiting, fact 0.
