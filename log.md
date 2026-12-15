@@ -1998,3 +1998,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Rounds: 24 (uc5-uf1). New previews built and sent: 2 (fuslie-escape-wasted, parkenharbor-titanic-boat; cohh-helicopter-tower-escape was built 13 Dec 19:50).
 - Posts: 0 (no owner approval). Credits spent: 10 (engagement 5 + trends 5).
 - Counts: narrated 1, reactions 15 posted + 17 awaiting, fact 0.
+
+## 15 Dec 2026 00:50 UTC round (uf2)
+- Scrape: 12 channels + GTA VI category (97 KB, 13 files). No new GTA 6 clips after the skip filter; nothing built.
+- Engagement (vidiq_user_videos, 5 credits): latest 25 public Shorts unchanged from 14 Dec: 0-20 views each, 0 likes, 0 comments. Top: COP CARS 20, Uber 7, Missed the Turn 6, Cyclist 3, Selfie 3. Last upload still 8 Dec 22:50; nothing new since then because no previews have been approved.
+- Balance: 1,301 credits (1,171 renewable + 130 add-on), renews 18 Dec. Credits today: 5.
+- Previews awaiting owner: 17. No posts. Disk 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 17 awaiting, fact 0.
