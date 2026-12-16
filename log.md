@@ -2260,3 +2260,13 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - peter "Morning. F@$%!!...Yo": skipped (a greeting with a swear in the title).
 - No new previews. Previews awaiting approval: 21. Credits today: 5. Disk: 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 21 awaiting, fact 0.
+
+## 16 Dec 2026 07:50 UTC round (ui6)
+- Scrape: 96 KB, 13 files. Four new clips.
+- caseoh_ "dookie explosion": skipped (Shift at Midnight, not GTA).
+- tminnzy "I WAS NOT READY FOR GTA 6'S ENDING" (GTA VI, 4.7K views): preview built, clips/tminnzy-ending-bridge-jump.json, 30 s (4-34 s), all 3 platforms, SPOILER caption, #GTA6Ending #GTA6Spoilers #GTA6Story. Jason and Lucia's bridge jump, then Jason pinned on the bridge. Our captions are off because the stream has its own; the two swears are muted.
+- psp1g "GTA 6 on PS5 PRO": skipped (opening titles under a chat-vote overlay and a skins sponsor banner).
+- aryssa614 "First try Trust": skipped (mostly the wasted screen and black frames, then a dark office fight).
+- Fix: catsen-nitrous-supercar re-rendered with burn_captions false (our captions doubled the stream's own) and sent again.
+- Previews awaiting approval: 22. Credits today: 5. Disk: 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 22 awaiting, fact 0.

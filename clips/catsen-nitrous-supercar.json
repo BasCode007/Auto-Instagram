@@ -34,7 +34,7 @@
  ],
  "facecam_h": 640,
  "gzoom": 1.08,
- "burn_captions": true,
+ "burn_captions": false,
  "words": [
   [
    " This",
