@@ -2312,3 +2312,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - dizzykitten "Welcome to Leaf Links" (GTA VI): preview built, clips/dizzykitten-leaf-links-pond.json, 21.5 s, all 3 platforms. A head-on crash with a Jaguar at 7 s, then she misses the left turn and flips into the golf-course pond at 20 s. Facecam crop centred on her face with facecam_h 820. No swears.
 - Previews awaiting approval: 23. Credits today: 10. Disk: 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 23 awaiting, fact 0.
+
+## 16 Dec 2026 15:50 UTC round (uj5)
+- Scrape: 93 KB, 13 files. One new clip: caseoh_ "cant sit", skipped (No More Seats, not GTA).
+- No new previews. Previews awaiting approval: 23. Credits today: 10. Disk: 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 23 awaiting, fact 0.
