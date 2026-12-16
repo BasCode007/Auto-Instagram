@@ -240,3 +240,12 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
   2. Keep titles to 3–4 words ("GTA 6 Physics").
   3. A "did you know" or secrets Short needs real footage plus the owner's OK for credits.
 - Balance after this call: 1,296 credits (renews 18 Dec). Credits used 15 Dec: 10.
+
+## 16 Dec 2026 (vidiq_trending_videos, GTA 6 Shorts published since 9 Dec, English titles, sorted by recent views per hour, 15 results, 5 credits)
+- "YOU CAN PLAY GTA IN GTA 6" (jacobweeby, 1.83M views in about 36 h, 52.8k views per hour): an in-game discovery hook. The biggest riser this week.
+- "GTA 6 PC mods before GTA 6 on PC" (1.42M) is still climbing. Mods and PC news stay strong.
+- GTA 5 vs GTA 6 comparisons are still running: "Driving off Mountains" (1.34M), "Streets" (76k from a 165-subscriber channel), "Details Comparison", "Trailer vs Gameplay".
+- "GTA 6: Wrong Car 💀" (302k, an animation from a 1k-subscriber channel), "gta 6 😂", "GTA 6 robbery", "GTA 6 Workouts": short, funny clips break out even on tiny channels.
+- "STREAMER GTA 6" (233k): a streamer-reaction compilation. That's our format, so it supports the reaction previews.
+- RPM GAMING "GTA 6 Physics" is still listed.
+- Takeaways: an "in-game minigame or discovery" hook ("you can play X in GTA 6"), GTA 5 vs 6 comparisons, and streamer reactions. Our previews 21 (catsen nitrous) and 22 (tminnzy ending) fit the fail and reaction trends.
