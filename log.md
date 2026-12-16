@@ -2229,3 +2229,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Previews awaiting owner: 20. No posts.
 - Credits today: 5. Disk: 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 20 awaiting, fact 0.
+
+## 16 Dec 2026 03:50 UTC round (ui2)
+- Scrape: 94 KB, 13 files. Four new clips.
+- xqc "Golf Anime": skipped (Just Chatting).
+- vinesauce "Thumb in, thumb out": skipped (dark party scene, slurs in lyric subtitles, suggestive dancing).
+- aryssa614 "is that a bug on the wall": skipped (blood on the wall, weak moment).
+- catsen "Im a good driver watch this" (GTA VI): preview built, clips/catsen-nitrous-supercar.json, 18.5 s, all 3 platforms. "This car has nitrous, watch this" then the clipped car and supercar flip. Gameplay zoomed 1.18 toward the top to crop an NPC subtitle containing a swear. Burned-in stream captions, so burn_captions stays off.
+- Previews awaiting approval: 21. Credits today: 5. Disk: 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 21 awaiting, fact 0.
