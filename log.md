@@ -2275,3 +2275,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scrape: 95 KB, 13 files. No new clips (everything already checked).
 - No new previews. Previews awaiting approval: 22. Credits today: 5. Disk: 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 22 awaiting, fact 0.
+
+## 16 Dec 2026 09:50 UTC round (ui8)
+- Scrape: 96 KB, 13 files. One new clip: xqc "2027 goty", skipped (Just Chatting).
+- No new previews. Previews awaiting approval: 22. Credits today: 5. Disk: 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 22 awaiting, fact 0.
