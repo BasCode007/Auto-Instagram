@@ -2250,3 +2250,13 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - theburntpeanut "Peanuts a Piggy": skipped (Backyard Baseball).
 - No new previews. Previews awaiting approval: 21. Credits today: 5. Disk: 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 21 awaiting, fact 0.
+
+## 16 Dec 2026 06:50 UTC round (ui5)
+- Scrape: 94 KB, 13 files. Six new clips.
+- caseoh_ ×2 ("GAME OF THE CENTURY", bingo): skipped (Games + Demos, not GTA).
+- kaicenat "Ray's Birthday Gift To Kai": skipped (Just Chatting).
+- tminnzy "BRO, THIS IS GRAND THEFT AUTO, NOT THE SIMS" (GTA VI, 10.1K views): skipped. Over the end credits (static scroll), with a swear in almost every line.
+- igobygraven "are you sure about that?" (GTA VI): skipped. Plain highway driving with no payoff.
+- peter "Morning. F@$%!!...Yo": skipped (a greeting with a swear in the title).
+- No new previews. Previews awaiting approval: 21. Credits today: 5. Disk: 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 21 awaiting, fact 0.
