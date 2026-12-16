@@ -2324,3 +2324,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - xqc "guppy": skipped (9 s, under the 12 s minimum).
 - No new previews. Previews awaiting approval: 23. Credits today: 10. Disk: 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 23 awaiting, fact 0.
+
+## 16 Dec 2026 17:50 UTC round (uj7)
+- Scrape: 92 KB, 13 files. Four new clips.
+- vinesauce "Jason Hits The Eject Button" (GTA VI): preview built, clips/vinesauce-eject-button.json, 24.5 s, all 3 platforms. An SUV towing a trailer rolls down a dirt hill, Jason is thrown out at 18 s and walks it off. Physics and crash trend. No swears.
+- zwebackhd "GTA WALL" (GTA VI): skipped. A burned-in NPC subtitle with an F-word, a body on the jewellery-store floor in the opening shot, and it ends on the wasted screen.
+- kaicenat "…" (13 s): skipped (Just Chatting).
+- kaicenat "RDJ ends kai stream": skipped (6 s, under the minimum).
+- Previews awaiting approval: 24. Credits today: 10. Disk: 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 24 awaiting, fact 0.
