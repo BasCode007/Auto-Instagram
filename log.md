@@ -2243,3 +2243,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scrape: 93 KB, 13 files. Two new clips, both xqc Just Chatting ("AI slop anime", "TENIDIPI TRAILER"): skipped.
 - No new previews. Previews awaiting approval: 21. Credits today: 5. Disk: 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 21 awaiting, fact 0.
+
+## 16 Dec 2026 05:50 UTC round (ui4)
+- Scrape: 95 KB, 13 files. Two new clips.
+- aryssa614 "messing with the settings" (GTA VI, 26 s): skipped. Photo-mode camera lingering on the character's body: sexualised framing plus a static settings menu.
+- theburntpeanut "Peanuts a Piggy": skipped (Backyard Baseball).
+- No new previews. Previews awaiting approval: 21. Credits today: 5. Disk: 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 21 awaiting, fact 0.
