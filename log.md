@@ -2333,3 +2333,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - kaicenat "RDJ ends kai stream": skipped (6 s, under the minimum).
 - Previews awaiting approval: 24. Credits today: 10. Disk: 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 24 awaiting, fact 0.
+
+## 16 Dec 2026 18:50 UTC round (uj8)
+- Scrape: 91 KB, 13 files. One new clip: aryssa614 "car needed a wash" (GTA VI, 13 s), skipped. Lucia jumps out of a moving car and tumbles across the road in a short dress, so revealing framing would land in the hook and cover. It's also barely over the 12 s minimum, with a weak payoff.
+- No new previews. Previews awaiting approval: 24. Credits today: 10. Disk: 13 GB free.
+- Counts: narrated 1, reactions 15 posted + 24 awaiting, fact 0.
