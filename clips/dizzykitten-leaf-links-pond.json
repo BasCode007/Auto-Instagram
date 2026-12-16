@@ -1,0 +1,103 @@
+{
+ "id": "dizzykitten-leaf-links-pond",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/195577188__RefinedScaryGnatM4xHeh-NojuFXkrCWJu_tEh.mp4",
+ "source_url": "https://www.twitch.tv/dizzykitten/clip/RefinedScaryGnatM4xHeh-NojuFXkrCWJu_tEh",
+ "creator": "DizzyKitten",
+ "hook": "SHE JUST HAD TO TURN LEFT...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 21.5,
+   "x": 0.55
+  }
+ ],
+ "facecam": [
+  0.0,
+  0.27,
+  0.193,
+  0.278
+ ],
+ "facecam_h": 820,
+ "burn_captions": true,
+ "words": [
+  [
+   " Okay,",
+   6.919999999999999,
+   7.36
+  ],
+  [
+   " I",
+   7.4,
+   7.62
+  ],
+  [
+   " didn't",
+   7.62,
+   8.02
+  ],
+  [
+   " I",
+   8.02,
+   8.4
+  ],
+  [
+   " thought",
+   8.4,
+   8.78
+  ],
+  [
+   " Please",
+   13.12,
+   13.56
+  ],
+  [
+   " don't",
+   13.56,
+   13.74
+  ],
+  [
+   " call",
+   13.74,
+   13.9
+  ],
+  [
+   " the",
+   13.9,
+   14.0
+  ],
+  [
+   " cops",
+   14.0,
+   14.22
+  ],
+  [
+   " on",
+   14.22,
+   14.42
+  ],
+  [
+   " me",
+   14.42,
+   14.74
+  ]
+ ],
+ "cover_at": 20.5,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube"
+ ],
+ "notes": "DizzyKitten (Twitch, GTA VI category, 16 Dec). Drifting the wrapped Skyline past Washington Beach to Leaf Links, head-on with a Jaguar at 7 s ('please don't call the cops on me'), then misses the left turn and flips into the golf-course pond at 20 s. No swears, no stream captions.",
+ "captions": {
+  "instagram": "She just had to turn left \ud83d\ude2d\u26f3 Head-on crash, then straight into the pond at Leaf Links... GTA 6 driving is something else. Would you have made the turn? \ud83d\udc47\n\ud83c\udfa5 @dizzykitten on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Crash #GTA6Physics #DizzyKitten",
+  "tiktok": "",
+  "youtube_title": "She Just Had to Turn Left in GTA 6 \ud83d\ude2d #Shorts",
+  "youtube_shorts": "She just had to turn left \ud83d\ude2d\u26f3 Head-on crash, then straight into the pond at Leaf Links. Would you have made the turn? Clip: DizzyKitten on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Crash #GTA6Physics #Shorts"
+ }
+}

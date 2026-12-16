@@ -2304,3 +2304,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scrape: 96 KB, 13 files. No new clips.
 - No new previews. Previews awaiting approval: 22. Credits today: 10. Disk: 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 22 awaiting, fact 0.
+
+## 16 Dec 2026 14:50 UTC round (uj4)
+- Scrape: 96 KB, 13 files. Three new clips.
+- caseoh_ "s": skipped (Just Chatting).
+- elquaria "Tiger Jumpscare" (GTA VI): skipped (German, dark, and half of it is the mission-failed screen).
+- dizzykitten "Welcome to Leaf Links" (GTA VI): preview built, clips/dizzykitten-leaf-links-pond.json, 21.5 s, all 3 platforms. A head-on crash with a Jaguar at 7 s, then she misses the left turn and flips into the golf-course pond at 20 s. Facecam crop centred on her face with facecam_h 820. No swears.
+- Previews awaiting approval: 23. Credits today: 10. Disk: 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 23 awaiting, fact 0.
