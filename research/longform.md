@@ -40,3 +40,8 @@ Only **Funniest Moments #1** now. The others are saved for later; on 25 Nov (rem
 - 3 Dec: ohnePixel clip DeafScaryOtterTBCheesePull-S0jAhdtGp8Pm2btA (final mission): on-screen prompt "SHOOT / TAKE DEAL" while a man is held at gunpoint in a garage; he says "I'm taking the deal". Final-mission choice; footage is dark. Verify more before any "did you know" about choices.
 - 11 Dec: Swagg clip SplendidUgliestRabbitStrawBeary-reIZu87wO2whT9MP (twitch-clips/…reIZu87wO2whT9MP.mp4) 0–9 s: night motorbike crash, rider ragdolls over an SUV and slides along the bridge barrier (physics/fails). Swears: none in that window.
 - 12 Dec: schpood clip HelpfulSassyWebRuleFive-QcyXDdYhavnhXvEW (twitch-clips/…QcyXDdYhavnhXvEW.mp4) 5–12 s: car spins out on the highway and sends a motorcyclist flying (crash/NPC physics). No facecam, only a small avatar icon. No swears.
+
+- 16 Dec, discovery ("did you know" candidate): interior of a walk-in planetarium / solar-system exhibit.
+  - It has hanging planets, a star-map grid dome and a sun you can walk up to (Saturn, Earth "Interact" prompt).
+  - Source: twitch-clips/*KathishCrispyHumanDoggo-0fdYs2eUXNyMxvLr.mp4 (andersonjph, 0–29 s), no facecam.
+  - The building name and location are not yet verified, so we need a clip that shows the exterior or the map before making any claim.
