@@ -2317,3 +2317,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scrape: 93 KB, 13 files. One new clip: caseoh_ "cant sit", skipped (No More Seats, not GTA).
 - No new previews. Previews awaiting approval: 23. Credits today: 10. Disk: 14 GB free.
 - Counts: narrated 1, reactions 15 posted + 23 awaiting, fact 0.
+
+## 16 Dec 2026 16:50 UTC round (uj6)
+- Scrape: 91 KB, 13 files. Two new clips.
+- caseoh_ "he doing his best": skipped (No More Seats, not GTA).
+- xqc "guppy": skipped (9 s, under the 12 s minimum).
+- No new previews. Previews awaiting approval: 23. Credits today: 10. Disk: 14 GB free.
+- Counts: narrated 1, reactions 15 posted + 23 awaiting, fact 0.
