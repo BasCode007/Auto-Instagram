@@ -2411,3 +2411,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Twitch 24h scrape: Samwitch "It is will" (tagged GTA VI) is webcam-only off-game talk with swears; skipped. Jerma985 "a comedy of errors" (GTA VI, 59 s) skipped: armoured-truck shootout with bodies strewn across the road, dense F-words and a drug reference, no clean 12-35 s payoff. xQc Just Chatting.
 - No new previews. Credits today: 5. Disk: 13 GB free.
 - Counts: narrated 1, reactions 15 posted + 25 awaiting approval, fact 0.
+
+## 17 Dec 2026 09:50 UTC round (ul5)
+- Twitch 24h scrape: Stormfall33 "Jason throws down" (GTA VI, 38 s) skipped: fight is very dark and over in 3 s, then 9 s on a static map menu, burned-in NPC subtitle swear, a woman left knocked down on the road as the payoff.
+- No new previews. Credits today: 5. Disk: 13 GB free.
+- Counts: narrated 1, reactions 15 posted + 25 awaiting approval, fact 0.
