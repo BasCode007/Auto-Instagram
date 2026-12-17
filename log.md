@@ -2406,3 +2406,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Twitch 24h scrape: 1 new clip, mistermv (French stream); skipped. No new English GTA VI clips.
 - No new previews. Credits today: 5. Disk: 13 GB free.
 - Counts: narrated 1, reactions 15 posted + 25 awaiting approval, fact 0.
+
+## 17 Dec 2026 08:50 UTC round (ul4)
+- Twitch 24h scrape: Samwitch "It is will" (tagged GTA VI) is webcam-only off-game talk with swears; skipped. Jerma985 "a comedy of errors" (GTA VI, 59 s) skipped: armoured-truck shootout with bodies strewn across the road, dense F-words and a drug reference, no clean 12-35 s payoff. xQc Just Chatting.
+- No new previews. Credits today: 5. Disk: 13 GB free.
+- Counts: narrated 1, reactions 15 posted + 25 awaiting approval, fact 0.
