@@ -2381,3 +2381,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Twitch 24h scrape: Jerma985 "Computer. Put me in the game" (GTA VI) skipped: webcam bit with a large facecam covering the game, no gameplay moment. buster (Russian stream) skipped. KaiCenat Just Chatting.
 - No new previews. Credits today: 5. Disk: 13 GB free.
 - Counts: narrated 1, reactions 15 posted + 25 awaiting approval, fact 0.
+
+## 17 Dec 2026 03:50 UTC round (uk8)
+- Twitch 24h scrape: salomelons clip (tagged GTA VI) is an end-of-stream webcam goodbye with no gameplay; skipped and deleted. TheBurntPeanut clip is Abiotic Factor; skipped.
+- No new previews. Credits today: 5. Disk: 13 GB free.
+- Counts: narrated 1, reactions 15 posted + 25 awaiting approval, fact 0.
