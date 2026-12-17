@@ -2376,3 +2376,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Twitch 24h scrape: 1 new jasontheween clip, Just Chatting, 11 s; skipped. No new GTA VI clips.
 - No new previews. Credits today: 5. Disk: 13 GB free.
 - Counts: narrated 1, reactions 15 posted + 25 awaiting approval, fact 0.
+
+## 17 Dec 2026 02:50 UTC round (uk7)
+- Twitch 24h scrape: Jerma985 "Computer. Put me in the game" (GTA VI) skipped: webcam bit with a large facecam covering the game, no gameplay moment. buster (Russian stream) skipped. KaiCenat Just Chatting.
+- No new previews. Credits today: 5. Disk: 13 GB free.
+- Counts: narrated 1, reactions 15 posted + 25 awaiting approval, fact 0.
