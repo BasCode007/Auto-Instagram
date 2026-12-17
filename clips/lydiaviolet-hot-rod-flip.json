@@ -1,0 +1,397 @@
+{
+ "id": "lydiaviolet-hot-rod-flip",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/1395623957__EphemeralBombasticPancakeCoolCat-wayqGaJc1pHnKNpE.mp4",
+ "source_url": "https://www.twitch.tv/lydiaviolet/clip/EphemeralBombasticPancakeCoolCat-wayqGaJc1pHnKNpE",
+ "creator": "LydiaViolet",
+ "hook": "GTA 6 HOT RODS ARE A BIT SENSITIVE...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 40.5,
+   "end": 57.0,
+   "x": 0.45
+  }
+ ],
+ "facecam": [
+  0.841,
+  0.123,
+  0.159,
+  0.43
+ ],
+ "burn_captions": true,
+ "words": [
+  [
+   " Um,",
+   0.0,
+   1.02
+  ],
+  [
+   " but",
+   1.98,
+   2.22
+  ],
+  [
+   " not",
+   2.22,
+   2.4
+  ],
+  [
+   " for",
+   2.4,
+   2.62
+  ],
+  [
+   " double",
+   2.62,
+   2.82
+  ],
+  [
+   " you",
+   2.82,
+   3.02
+  ],
+  [
+   " reasons",
+   3.02,
+   3.42
+  ],
+  [
+   " not",
+   3.42,
+   3.92
+  ],
+  [
+   " like",
+   3.92,
+   4.12
+  ],
+  [
+   " this",
+   4.12,
+   4.32
+  ],
+  [
+   " cult",
+   4.32,
+   4.66
+  ],
+  [
+   " Got",
+   10.540000000000003,
+   11.100000000000001
+  ],
+  [
+   " turned",
+   11.100000000000001,
+   11.66
+  ],
+  [
+   " around",
+   11.66,
+   11.94
+  ],
+  [
+   " where",
+   11.94,
+   12.24
+  ],
+  [
+   " you",
+   12.24,
+   12.4
+  ],
+  [
+   " are",
+   12.4,
+   12.74
+  ],
+  [
+   " I'm",
+   12.74,
+   13.8
+  ],
+  [
+   " just",
+   13.8,
+   13.92
+  ],
+  [
+   " helping",
+   13.92,
+   14.38
+  ],
+  [
+   " Mandy",
+   14.38,
+   14.7
+  ],
+  [
+   " with",
+   14.7,
+   14.9
+  ],
+  [
+   " Mandy",
+   14.9,
+   15.62
+  ],
+  [
+   " is",
+   15.62,
+   18.04
+  ],
+  [
+   " not",
+   18.04,
+   19.3
+  ],
+  [
+   " living",
+   19.3,
+   19.58
+  ],
+  [
+   " rent",
+   19.58,
+   19.82
+  ],
+  [
+   " -free",
+   19.82,
+   19.96
+  ],
+  [
+   " in",
+   19.96,
+   20.12
+  ],
+  [
+   " my",
+   20.12,
+   20.24
+  ],
+  [
+   " head",
+   20.24,
+   20.5
+  ],
+  [
+   " Helping",
+   23.560000000000002,
+   24.12
+  ],
+  [
+   " Andy",
+   24.12,
+   24.48
+  ],
+  [
+   " with",
+   24.48,
+   24.66
+  ],
+  [
+   " a",
+   24.66,
+   24.78
+  ],
+  [
+   " few",
+   24.78,
+   24.98
+  ],
+  [
+   " things",
+   24.98,
+   25.5
+  ],
+  [
+   " Jason",
+   25.5,
+   26.24
+  ],
+  [
+   " I",
+   35.63999999999999,
+   36.08
+  ],
+  [
+   " You",
+   36.08,
+   36.22
+  ],
+  [
+   " still",
+   36.22,
+   36.42
+  ],
+  [
+   " reckon",
+   36.42,
+   36.68
+  ],
+  [
+   " with",
+   36.68,
+   36.9
+  ],
+  [
+   " the",
+   36.9,
+   37.04
+  ],
+  [
+   " classical",
+   37.04,
+   37.7
+  ],
+  [
+   " I",
+   37.7,
+   38.16
+  ],
+  [
+   " Think",
+   42.04,
+   42.18
+  ],
+  [
+   " these",
+   42.18,
+   42.46
+  ],
+  [
+   " are",
+   42.46,
+   42.6
+  ],
+  [
+   " vintage",
+   42.6,
+   42.86
+  ],
+  [
+   " cars",
+   42.86,
+   43.28
+  ],
+  [
+   " they're",
+   43.28,
+   43.82
+  ],
+  [
+   " a",
+   43.82,
+   43.86
+  ],
+  [
+   " bit",
+   43.86,
+   44.0
+  ],
+  [
+   " sensitive",
+   44.0,
+   44.5
+  ],
+  [
+   " Oh,",
+   52.47999999999999,
+   52.919999999999995
+  ],
+  [
+   " oh",
+   52.919999999999995,
+   53.36
+  ],
+  [
+   " maybe",
+   53.36,
+   53.4
+  ],
+  [
+   " the",
+   53.4,
+   53.62
+  ],
+  [
+   " other",
+   53.62,
+   53.72
+  ],
+  [
+   " cars",
+   53.72,
+   53.96
+  ],
+  [
+   " just",
+   53.96,
+   54.18
+  ],
+  [
+   " be",
+   54.18,
+   54.34
+  ],
+  [
+   " going",
+   54.34,
+   54.54
+  ],
+  [
+   " quite",
+   54.54,
+   54.82
+  ],
+  [
+   " fast",
+   54.82,
+   55.04
+  ],
+  [
+   " like",
+   55.04,
+   55.46
+  ],
+  [
+   " my",
+   55.46,
+   55.96
+  ],
+  [
+   " mother",
+   55.96,
+   56.14
+  ],
+  [
+   " -in",
+   56.14,
+   56.34
+  ],
+  [
+   " -law",
+   56.34,
+   56.56
+  ]
+ ],
+ "cover_at": 8.0,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube"
+ ],
+ "notes": "LydiaViolet Twitch clip \"vintage cars\" (17 Dec). Purple hot rod clips a car at 46s and barrel-rolls 47-51s, lands on its wheels. Cut 40.5-57.0 after \"a bit sensitive\" setup, ends on the mother-in-law line.",
+ "captions": {
+  "instagram": "\"These vintage cars are a bit sensitive\"... then it barrel-rolled \ud83d\udc80 Would you keep driving it?\n\n\ud83c\udfa5 @LydiaViolet on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Cars #GTA6Funny #LydiaViolet",
+  "tiktok": "",
+  "youtube_title": "GTA 6 Hot Rods Are A Bit Sensitive \ud83d\udc80 #Shorts",
+  "youtube_shorts": "\"These vintage cars are a bit sensitive\"... then it barrel-rolled. Would you keep driving it? Clip: LydiaViolet on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Cars #GTA6Funny #LydiaViolet #Shorts"
+ }
+}

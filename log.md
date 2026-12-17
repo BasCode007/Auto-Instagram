@@ -2461,3 +2461,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - TheBurntPeanut "SO CLOSE": not GTA VI. Skipped.
 - Credits today: 10. Disk: 13 GB free.
 - Counts: narrated 1, reactions 15 posted + 25 awaiting approval, fact 0.
+
+## 17 Dec 2026 18:50 UTC round (um5)
+- 3 new clips.
+  - LydiaViolet "vintage cars": hot rod barrel-roll. Built preview 26, lydiaviolet-hot-rod-flip (16.5 s reaction, cover at 8 s), and sent it.
+  - LydiaViolet "sneaking": rear-view sneak in a bikini with no payoff. Skipped.
+  - caseoh_ "present": Shift at Midnight, not GTA VI. Skipped.
+- Credits today: 10. Disk: 13 GB free.
+- Counts: narrated 1, reactions 15 posted + 26 awaiting approval, fact 0.
