@@ -2396,3 +2396,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Twitch 24h scrape: Dunc "Body Check !!!" (GTA VI, 25 s) skipped: dark night footage where the hit is hard to read, then wasted and black screens for over half the clip, F-word. Jerma985 "into orbit" (GTA VI, 12 s) skipped: about 5 s of scooter launch, rest is wasted screen. caseoh_ ×2 Fear Not: Christmas Night; jasontheween Just Chatting.
 - No new previews. Credits today: 5. Disk: 13 GB free.
 - Counts: narrated 1, reactions 15 posted + 25 awaiting approval, fact 0.
+
+## 17 Dec 2026 06:50 UTC round (ul2)
+- Twitch 24h scrape: andersonjph "queen shit" (GTA VI) skipped: sexual talk over a static radio menu (deleted). Jerma985 "THIS IS SPARTA!" (GTA VI) skipped: kicking flamingos (animal harm) then dark running, F-word. caseoh_ ×2 not GTA; fuslie 8 s.
+- No new previews. Credits today: 5. Disk: 13 GB free.
+- Counts: narrated 1, reactions 15 posted + 25 awaiting approval, fact 0.
