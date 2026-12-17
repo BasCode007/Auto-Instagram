@@ -2386,3 +2386,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Twitch 24h scrape: salomelons clip (tagged GTA VI) is an end-of-stream webcam goodbye with no gameplay; skipped and deleted. TheBurntPeanut clip is Abiotic Factor; skipped.
 - No new previews. Credits today: 5. Disk: 13 GB free.
 - Counts: narrated 1, reactions 15 posted + 25 awaiting approval, fact 0.
+
+## 17 Dec 2026 04:50 UTC round (uk9)
+- Twitch 24h scrape: caseoh_ clip is Games + Demos (not GTA); Dunc "Jessikah Stream Trailer" (GTA VI, 13 s) is a stream promo/trailer edit; both skipped.
+- No new previews. Credits today: 5. Disk: 13 GB free.
+- Counts: narrated 1, reactions 15 posted + 25 awaiting approval, fact 0.
