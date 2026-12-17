@@ -2401,3 +2401,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Twitch 24h scrape: andersonjph "queen shit" (GTA VI) skipped: sexual talk over a static radio menu (deleted). Jerma985 "THIS IS SPARTA!" (GTA VI) skipped: kicking flamingos (animal harm) then dark running, F-word. caseoh_ ×2 not GTA; fuslie 8 s.
 - No new previews. Credits today: 5. Disk: 13 GB free.
 - Counts: narrated 1, reactions 15 posted + 25 awaiting approval, fact 0.
+
+## 17 Dec 2026 07:50 UTC round (ul3)
+- Twitch 24h scrape: 1 new clip, mistermv (French stream); skipped. No new English GTA VI clips.
+- No new previews. Credits today: 5. Disk: 13 GB free.
+- Counts: narrated 1, reactions 15 posted + 25 awaiting approval, fact 0.
