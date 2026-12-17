@@ -249,3 +249,10 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
 - "STREAMER GTA 6" (233k): a streamer-reaction compilation. That's our format, so it supports the reaction previews.
 - RPM GAMING "GTA 6 Physics" is still listed.
 - Takeaways: an "in-game minigame or discovery" hook ("you can play X in GTA 6"), GTA 5 vs 6 comparisons, and streamer reactions. Our previews 21 (catsen nitrous) and 22 (tminnzy ending) fit the fail and reaction trends.
+
+## 17 Dec 2026 (vidiq_trending_videos, GTA 6 Shorts published since 10 Dec, English titles, sorted by recent views per hour, 15 results, 5 credits)
+- "GTA 5 Vs GTA 6: Driving off Mountains" (Ramo Akh) is now at 1.46M and still adding about 12k views per hour, so the comparison format keeps running. Small channels are riding it too: "Tire Blast in GTA 6 | GTA Comparison" got 38k on a 412-subscriber channel, and Heist Heroes posted two "Details Comparison" Shorts (51k and 8.5k).
+- Ending and story hooks are rising: "GTA 6's Secret Ending" got 47k on a 178-subscriber channel, and "GTA 6 DESERVES THIS ENDING!" got 13k on 366 subscribers. Small channels are getting traction with endings content, which backs the narrated "ending explained" Short idea.
+- Quirky gameplay experiments: "GTA 6 Workouts" got 107k on a 62-subscriber channel, "Very Important GTA 6 Experiment" (Ninye) and "Help GTA 6 Character" (79k, 7.7% engagement).
+- Utility lists: "Best Stealth Guns In GTA 6" got 14k with 5.2% engagement. Mods and PC are still around ("GTA 6 Mods before GTA 6 on PC", 17k).
+- Takeaways: (1) GTA 5 vs 6 comparisons, (2) ending/story explainers (spoilers allowed), (3) odd in-game experiments and discoveries. All three can come from footage we already have once the owner approves narrated videos.

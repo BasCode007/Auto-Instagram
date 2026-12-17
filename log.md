@@ -2426,3 +2426,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Twitch 24h scrape (12 channels + GTA VI category): no new clips beyond those already reviewed.
 - No new previews. Credits today: 5. Disk: 13 GB free.
 - Counts: narrated 1, reactions 15 posted + 25 awaiting approval, fact 0.
+
+## 17 Dec 2026 12:50 UTC round (ul8)
+- Trends check (vidiq_trending_videos, 5 credits): research/trends.md updated. Comparisons, ending/story explainers and odd in-game experiments lead; small channels are getting 13k-47k views on ending Shorts.
+- Twitch 24h scrape (12 channels + GTA VI category): no new clips beyond those already reviewed.
+- No new previews. Credits today: 10. Disk: 13 GB free.
+- Counts: narrated 1, reactions 15 posted + 25 awaiting approval, fact 0.
