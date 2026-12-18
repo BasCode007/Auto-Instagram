@@ -2564,3 +2564,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 1 new clip: xQc, Just Chatting. Skipped. No new previews.
 - Credits today: 5. Disk: 13 GB free.
 - Counts: narrated 1, reactions 15 posted + 26 awaiting approval, fact 0.
+
+## 18 Dec 2026 11:50 UTC round (uo4)
+- The session moved to a new container, and only what was pushed carried over.
+  - Lost: all rendered MP4s in media/edits, including the 26 preview renders, and the raw Twitch clips. Specs, captions and covers are in git, so each preview can be re-rendered after re-downloading its source clip from Twitch.
+  - Rebuilt the scratchpad round script and transcriber. The transcriber now decodes audio with ffmpeg, because the installed PyAV is incompatible with faster-whisper.
+  - Rebuilt the skip list from clip IDs in the repo, plus every older clip in today's 24-hour window. Clips older than 1 hour were already reviewed in earlier rounds.
+- 1 new clip: mcpieoff, GTA VI, but in Russian with Russian burned-in captions. Skipped. No new previews.
+- Credits today: 5. Disk: 59 GB free.
+- Counts: narrated 1, reactions 15 posted + 26 awaiting approval (renders need rebuilding before posting), fact 0.
