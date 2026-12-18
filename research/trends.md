@@ -256,3 +256,11 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
 - Quirky gameplay experiments: "GTA 6 Workouts" got 107k on a 62-subscriber channel, "Very Important GTA 6 Experiment" (Ninye) and "Help GTA 6 Character" (79k, 7.7% engagement).
 - Utility lists: "Best Stealth Guns In GTA 6" got 14k with 5.2% engagement. Mods and PC are still around ("GTA 6 Mods before GTA 6 on PC", 17k).
 - Takeaways: (1) GTA 5 vs 6 comparisons, (2) ending/story explainers (spoilers allowed), (3) odd in-game experiments and discoveries. All three can come from footage we already have once the owner approves narrated videos.
+
+## 18 Dec 2026 (vidiq_trending_videos, GTA 6 Shorts since 14 Dec, by recent VPH)
+- Dance-trend loops dominate again: "Gangnam style Trend" (21.2M views, 847k VPH) and several "Boom Clap Trend | VICE CITY" copies (0.8–3.4M each). These are 6–18 s character-dance edits, not clip content we can make.
+- "GTA 6: His Wife Must See This Receipt 💀" (11 s, 8.0M views, 2.4% engagement) from a 232-sub channel: short story beat + 💀 title still breaks out from zero.
+- Challenge format: "Draw Bridge Game in GTA 6" (21 s, 5.8M) and Scalpo's police-Lamborghini challenge (156 s, 583k in hours, 5.3% engagement).
+- Streamer compilation: "Valkyrae vs GTA 6: 8 Funniest Reactions in One Grid" (60 s, 117k) — reaction grids work but far below single-beat clips.
+- "Choose correct! Jason X Lucia" (7 s, 6.5M, 8.6k comments): comment-bait choice prompts drive comments.
+- Takeaway: keep hooks to one beat under 15 s with a 💀 payoff title; a comment prompt ("Which would you pick?") is worth testing in captions.
