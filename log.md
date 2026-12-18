@@ -2599,3 +2599,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraped 12 channels + GTA VI category. New: ishowspeed "www" (GTA VI, 30 s) is a dark night-vision cutscene (Operation Savage Glory) whose payoff is a "50 hours" stream milestone (off-game talk), so I skipped it. caseoh "album cover" is in Games + Demos, so I skipped it. The rest were already reviewed.
 - Credits today: 10. Disk: 58 GB free.
 - Counts: narrated 1, reactions 15 posted + 26 previews awaiting approval (need re-rendering after the container reset), fact 0.
+
+## 18 Dec 2026 17:50 UTC round (up1)
+- Scraped 12 channels + GTA VI category. New clips were non-GTA only: ishowspeed ×6 (Zelda: Ocarina of Time), Kai Cenat (Just Chatting). Skipped; the rest were already reviewed.
+- vidIQ balance renewed: 2,130 credits (2,000 renewable + 130 add-on), next renewal 2027-01-18 17:08 UTC. Credits today: 10.
+- Disk: 58 GB free.
+- Counts: narrated 1, reactions 15 posted + 26 previews awaiting approval (need re-rendering after the container reset), fact 0.
