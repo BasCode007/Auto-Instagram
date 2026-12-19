@@ -2686,3 +2686,13 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new previews. 28 previews still wait for the owner.
 - Credits today: 5. Disk: 58 GB free.
 - Counts: narrated 1, reactions 15 posted + 28 awaiting approval, fact 0.
+
+## 19 Dec 2026 06:50 UTC round (uq5)
+- Scrape: 3 GTA VI category clips checked. All 3 skipped:
+  - KSPKSP: contains a slur.
+  - Samwitch "Flavortown": walking only.
+  - TeaWithMandy train wasted: 60 s of a bikini outfit filling the frame, so it would be in the hook and cover.
+- The rest of the new clips were not GTA VI.
+- No new previews. 28 previews still wait for the owner.
+- Credits today: 5. Disk: 58 GB free.
+- Counts: narrated 1, reactions 15 posted + 28 awaiting approval, fact 0.
