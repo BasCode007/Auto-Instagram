@@ -2784,3 +2784,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new previews. 29 previews still wait for the owner.
 - Credits today: 10. Disk: 58 GB free.
 - Counts: narrated 1, reactions 15 posted + 29 awaiting approval, fact 0.
+
+## 19 Dec 2026 19:50 UTC round (ur8)
+- Scrape: 10 new clips.
+  - NEW PREVIEW 30: barbarousking-truck-bail (BarbarousKing, 12.5 s). Jason bails out of Brian's moving truck and ragdolls down the road; the streamer laughs. No swears. Sent to the owner and not posted.
+  - The rest were not GTA.
+- 30 previews now wait for the owner (27–30 rendered; 1–26 need re-rendering).
+- Credits today: 10. Disk: 58 GB free.
+- Counts: narrated 1, reactions 15 posted + 30 awaiting approval, fact 0.
