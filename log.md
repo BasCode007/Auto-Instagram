@@ -2645,3 +2645,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Engagement check (vidiq_user_videos, 5 credits): the newest Short is still from 8 Dec 22:50. The last 15 Shorts have 0–7 views each, with no likes or comments. Nothing has been posted since 8 Dec because the 26 previews are waiting for approval.
 - Credits today (19 Dec): 5. Balance 2,125. Disk: 58 GB free.
 - Counts: narrated 1, reactions 15 posted + 26 previews awaiting approval (need re-rendering after the container reset), fact 0.
+
+## 19 Dec 2026 01:50 UTC round (up9)
+- Scraped 12 channels + GTA VI category.
+- NEW PREVIEW 27: vinesauce-parking-gate-wasted (Vinesauce, 15.3 s, stack layout). Jason bikes into a parking-gate arm, ragdolls, WASTED; payoff line "That was a little worse than getting hit by a bus". Hook "THIS GATE HIT HARDER THAN A BUS..." (the 💀 was dropped from the hook because the font renders it as a box). Tags: base + #GTA6Fails #GTA6Physics #GTA6Funny #Vinesauce. Sent to the owner.
+- Skipped: IShowSpeed "GTA NPC FIGHT SCENE" (60 s). It's dense with swears, the key line is profane, and with those muted it's a ground beat-down of an NPC. Aliythia "did he just 'come on' me?" was skipped for its sexual-innuendo title. Others were non-GTA: Just Chatting, Chess, Fortnite, Marvel Rivals.
+- Credits today (19 Dec): 5. Disk: 58 GB free.
+- Counts: narrated 1, reactions 15 posted + 27 previews awaiting approval (the first 26 need re-rendering after the container reset), fact 0.
