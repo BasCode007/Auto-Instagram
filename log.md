@@ -2720,3 +2720,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new previews. 28 previews still wait for the owner.
 - Credits today: 5. Disk: 58 GB free.
 - Counts: narrated 1, reactions 15 posted + 28 awaiting approval, fact 0.
+
+## 19 Dec 2026 10:50 UTC round (uq9)
+- Scrape: 4 GTA VI category clips checked.
+  - NEW PREVIEW 29: bobbypoff-empanada-wasted (BobbyPoffGaming, 15 s). Lucia wheelies into a road worker, WASTED, "I just ate an empanada!". 2 swears muted; the clip's own captions are kept (burn_captions false). Sent to the owner and not posted.
+  - Skipped: Jerma "PPH" (explicit jokes), Aryssa jumpscare (constant swearing), Acie (swimwear club hug).
+- 29 previews now wait for the owner (27–29 rendered; 1–26 need re-rendering).
+- Credits today: 5. Disk: 58 GB free.
+- Counts: narrated 1, reactions 15 posted + 29 awaiting approval, fact 0.
