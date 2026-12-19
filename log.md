@@ -2657,3 +2657,16 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Scraped 12 channels + GTA VI category. New clips were non-GTA only: the Lacy/stableronaldo/jasontheween/Kai Cenat/xQc IRL basketball stream (Just Chatting), Jynxzi (Chess, GeoGuessr), Ludwig (Counter-Strike). Skipped.
 - Credits today (19 Dec): 5. Disk: 58 GB free.
 - Counts: narrated 1, reactions 15 posted + 27 previews awaiting approval (the first 26 need re-rendering after the container reset), fact 0.
+
+## 19 Dec 2026 03:50 UTC round (uq2)
+- Scraped 12 channels + GTA VI category. IShowSpeed was back on GTA 6, so several new GTA clips came in.
+- NEW PREVIEW 28: ishowspeed-steal-npc-girl (IShowSpeed, 33.6 s, stack layout, burn_captions false because the clip has burned-in captions). Speed tries to "steal his girl" at a beach bar; she says "I need you to back on up", the boyfriend steps in, "bro relax". The cut ends before "what the" at 33.8. Hook "TRYING TO STEAL AN NPC'S GIRL IN GTA 6...". Tags: base + #GTA6NPC #GTA6RandomEncounter #GTA6Funny #IShowSpeed. Sent to the owner.
+- Skipped:
+  - IShowSpeed "Collecting Brian's Rent" parts 1–2: acid-lab mission, swearing in nearly every line.
+  - IShowSpeed "Locks in": cutscene talk, swears.
+  - IShowSpeed "absolutely shocked": 15 s, swear, no clear payoff.
+  - Loserfruit jewelry store: bikini-outfit banter, no payoff.
+  - Jerma "SHOTGUN": cop chase with no reaction speech. Jerma "jumpscare": 9 s.
+  - Others were non-GTA: Lacy/stableronaldo/jasontheween basketball (Just Chatting), TheBurntPeanut, xQc.
+- Credits today (19 Dec): 5. Disk: 58 GB free.
+- Counts: narrated 1, reactions 15 posted + 28 previews awaiting approval (the first 26 need re-rendering after the container reset), fact 0.
