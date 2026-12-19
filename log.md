@@ -2753,3 +2753,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new previews. 29 previews still wait for the owner.
 - Credits today: 10. Disk: 58 GB free.
 - Counts: narrated 1, reactions 15 posted + 29 awaiting approval, fact 0.
+
+## 19 Dec 2026 15:50 UTC round (ur4)
+- Scrape: 8 new clips. The only GTA VI clip, Loserfruit's jewelry store robbery, was skipped: mostly walking, little reaction, uncensored swears in the game subtitles, and the same mission as an earlier skipped clip. The rest were not GTA.
+- No new previews. 29 previews still wait for the owner.
+- Credits today: 10. Disk: 58 GB free.
+- Counts: narrated 1, reactions 15 posted + 29 awaiting approval, fact 0.
