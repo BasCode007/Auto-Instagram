@@ -2765,3 +2765,13 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new previews. 29 previews still wait for the owner.
 - Credits today: 10. Disk: 58 GB free.
 - Counts: narrated 1, reactions 15 posted + 29 awaiting approval, fact 0.
+
+## 19 Dec 2026 17:50 UTC round (ur6)
+- Scrape: 5 new clips. GTA VI clips:
+  - xQc rooftop senator/Albanians cutscene: no reaction.
+  - IShowSpeed Raul mercy-kill scene: gore close-ups, so banned.
+  - Both are logged as story references in research/longform.md.
+- salomelons "fit check": an outfit showcase with no payoff.
+- No new previews. 29 previews still wait for the owner.
+- Credits today: 10. Disk: 58 GB free.
+- Counts: narrated 1, reactions 15 posted + 29 awaiting approval, fact 0.
