@@ -2711,3 +2711,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new previews. 28 previews still wait for the owner.
 - Credits today: 5. Disk: 58 GB free.
 - Counts: narrated 1, reactions 15 posted + 28 awaiting approval, fact 0.
+
+## 19 Dec 2026 09:50 UTC round (uq8)
+- Scrape: 9 new clips. GTA VI clips:
+  - Rainhoe night drive: skipped (dark, swears, low-cut avatar fills the frame).
+  - Michou: skipped (French).
+- The rest were not GTA.
+- No new previews. 28 previews still wait for the owner.
+- Credits today: 5. Disk: 58 GB free.
+- Counts: narrated 1, reactions 15 posted + 28 awaiting approval, fact 0.
