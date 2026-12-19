@@ -264,3 +264,17 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
 - Streamer compilation: "Valkyrae vs GTA 6: 8 Funniest Reactions in One Grid" (60 s, 117k) — reaction grids work but far below single-beat clips.
 - "Choose correct! Jason X Lucia" (7 s, 6.5M, 8.6k comments): comment-bait choice prompts drive comments.
 - Takeaway: keep hooks to one beat under 15 s with a 💀 payoff title; a comment prompt ("Which would you pick?") is worth testing in captions.
+
+## 19 Dec 2026 (vidiq_trending_videos, GTA 6 Shorts since 15 Dec, English, sorted by recent views per hour)
+- "GTA 6: Wrong Car 💀" (frynek, 1.5K subs): 1.05M views, 11.5K vph, 31 s. A one-joke animation-style skit with a 💀 title, from a tiny channel again.
+- "GTA 6's Mandy on Her First GTA 6 Audition" (GTA HeatSide, 12.5K subs): 101K views in under 14 h, 8.9K vph, 22 s. Cast/behind-the-scenes content, and a strong comment rate (40).
+- "GTA 6 is Draining" (big sherpa, 107K): 237K views, 390 comments. An opinion rant gets the most comments.
+- "GTA 6 vs GTA 5 - Details Comparison🎯" (Heist Heroes): 3.3K vph within hours, 14 s. Comparison remains a steady format.
+- "GTA'5' vs GTA'6' collision physics.." (510 subs): 24K views, 23 s. Crash physics plus a comparison.
+- "Driving in GTA 6 😭" (11 s): 20K views. Very short driving-fail loops.
+- Money glitch clickbait (1.6K vph, 92 comments) and "hidden fighting moves" (5 s) also show up. Skip glitch clickbait: those claims can't be verified.
+- Takeaways for us:
+  1. Fails under 15 s with a 💀 or 😭 title still win, and preview 29 (empanada wasted) fits.
+  2. GTA 5 vs GTA 6 physics comparisons keep getting views.
+  3. Character/cast Shorts (Mandy, Lucia) pull comments, which supports a narrated "who is X" or "ending explained" Short.
+  4. End with a question to invite comments.
