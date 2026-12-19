@@ -48,3 +48,4 @@ Only **Funniest Moments #1** now. The others are saved for later; on 25 Nov (rem
 
 ## Ending reference (19 Dec 2026)
 - satoru_kage clip ModernCharmingReindeerNotLikeThis-Di6yFbCjE9CeP84m ("Happy end in gta 6", 30 s): the ending/credits cutscene, with Lucia's family reunion on the porch, a prison cafeteria fight between credit cards, and the backyard scene. Use it as the visual check for a narrated "GTA 6 ending explained" Short. It's another streamer's capture, so for the edit find the same scene in a streamer VOD.
+- IShowSpeed clip CloudyCallousButterflyBrainSlug--btsRmLOqgTvL4SA (19 Dec, 51 s): a heist mission vault-drill tutorial. The crew sets a fail-safe, then drills the steel door to see the combination dials behind a glass sheet; breaking the glass triggers a hard lock and the vault has to be blown. Reference for a "how the vault heist works" story or fact Short. It isn't usable as a reaction (dialogue only, tiny facecam).
