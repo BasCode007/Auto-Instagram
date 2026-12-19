@@ -2676,3 +2676,13 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new previews. 28 previews (27, 28 rendered; 1–26 need re-rendering) still wait for the owner.
 - Credits today: 5. Disk: 58 GB free.
 - Counts: narrated 1, reactions 15 posted + 28 awaiting approval, fact 0.
+
+## 19 Dec 2026 05:50 UTC round (uq4)
+- Scrape: 9 new clips checked, 4 of them GTA VI. All 4 skipped:
+  - Nixstah cop swarm: the cops are barely visible and "holy shit" is burned into the captions.
+  - LuckyChamu: just talking.
+  - J0sh "stick": innuendo with no payoff.
+  - IShowSpeed NPC reactions: the same scene as preview 28.
+- No new previews. 28 previews still wait for the owner.
+- Credits today: 5. Disk: 58 GB free.
+- Counts: narrated 1, reactions 15 posted + 28 awaiting approval, fact 0.
