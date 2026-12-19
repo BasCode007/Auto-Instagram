@@ -2636,3 +2636,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Other new clips were non-GTA: Lacy ×3, Kai Cenat, stableronaldo (Just Chatting); jasontheween (Fortnite); Jynxzi, Ludwig (Chess). Skipped.
 - Credits today: 10. Disk: 58 GB free.
 - Counts: narrated 1, reactions 15 posted + 26 previews awaiting approval (need re-rendering after the container reset), fact 0.
+
+## 19 Dec 2026 00:50 UTC round (up8)
+- Scraped 12 channels + GTA VI category. Reviewed two GTA VI category clips with no earlier record:
+  - fanfan "Fanfan Loses Her Sh**": off-game laughing bit about an Instagram joke. Skipped.
+  - J0sh "J0sh is reckless": Lucia knocks out a janitor who confronts her. The setup has burned-in subtitles reading "Fuck it" plus a drug line; without them it's a plain beat-down with a weak reaction. Skipped.
+- Other new clips were non-GTA: TheBurntPeanut ×2 (Marvel Rivals), IShowSpeed (EA FC 27), Ludwig ×6 (Chess), Lacy/stableronaldo/Kai Cenat (Just Chatting). Skipped.
+- Engagement check (vidiq_user_videos, 5 credits): the newest Short is still from 8 Dec 22:50. The last 15 Shorts have 0–7 views each, with no likes or comments. Nothing has been posted since 8 Dec because the 26 previews are waiting for approval.
+- Credits today (19 Dec): 5. Balance 2,125. Disk: 58 GB free.
+- Counts: narrated 1, reactions 15 posted + 26 previews awaiting approval (need re-rendering after the container reset), fact 0.
