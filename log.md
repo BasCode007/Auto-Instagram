@@ -2826,3 +2826,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 31 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
 - Credits today (20 Dec): 5. Disk free: 58 GB.
 - Counts: narrated 1 / reactions 15 posted + 31 awaiting / fact 0.
+
+## 20 Dec 2026 01:50 UTC round (us4)
+- GTA VI category: IlloJuan (Spanish) and AdrianaChechik_ (adult-performer channel) skipped; nothing new.
+- Channels: lacy, stableronaldo (Just Chatting, checked), jynxzi, ludwig (CS / ad), loserfruit (Game Awards), ishowspeed, xqc: not GTA, skipped.
+- No new previews. 31 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
+- Credits today: 5. Disk free: 58 GB.
+- Counts: narrated 1 / reactions 15 posted + 31 awaiting / fact 0.
