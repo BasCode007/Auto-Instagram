@@ -2817,3 +2817,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 31 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
 - Credits today: 10. Disk free: 58 GB.
 - Counts: narrated 1 / reactions 15 posted + 31 awaiting / fact 0.
+
+## 20 Dec 2026 00:50 UTC round (us3)
+- Engagement check (vidiq_user_videos, 5 credits): newest Short is still 8 Dec 22:50 ("Jason Doesn't Read Manuals"); last 15 Shorts have 0-7 views each, no likes/comments. Nothing new posted while previews wait for approval.
+- Balance (free): 2,115 credits (1,985 renewable + 130 add-on), renews 2027-01-18.
+- GTA VI category: DarkViperAU airport-job cutscene (60 s, cutscene only, heavy swearing) -> logged in research/longform.md as story reference, no preview. AdrianaChechik_ skipped (adult-performer channel).
+- Channels: TheBurntPeanut (Goose Goose Duck / Meccha Chameleon), xqc, jasontheween, stableronaldo (Just Chatting), jynxzi, kaicenat, ishowspeed, ludwig: not GTA, skipped.
+- 31 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
+- Credits today (20 Dec): 5. Disk free: 58 GB.
+- Counts: narrated 1 / reactions 15 posted + 31 awaiting / fact 0.
