@@ -2935,3 +2935,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new previews. 32 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
 - Credits today: 10. Disk free: 57 GB.
 - Counts: narrated 1 / reactions 15 posted + 32 awaiting / fact 0.
+
+## 20 Dec 2026 17:50 UTC round (uu0)
+- Scraped 12 channels + GTA VI category. Two new GTA VI clips:
+  - ohnePixel "humpback" (33 s): an NPC is knocked off the Artist Village whale statue. Built **preview 33** `ohnepixel-whale-statue-fall` (stack, 0-28 s, 1 swear muted). Sent for approval.
+  - IShowSpeed "ghost" (30 s): dark stealth footage with no payoff. Skipped.
+- Other listed clips were Just Chatting, Chess or other games.
+- Credits today: 10. Counts: narrated 1, reactions 15 posted + 33 awaiting approval, fact 0.
