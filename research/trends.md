@@ -278,3 +278,19 @@ Ideas to act on: a "GTA 6 bugs and glitches" Short/compilation series from Twitc
   2. GTA 5 vs GTA 6 physics comparisons keep getting views.
   3. Character/cast Shorts (Mandy, Lucia) pull comments, which supports a narrated "who is X" or "ending explained" Short.
   4. End with a question to invite comments.
+
+## 20 Dec 2026 (vidiq_trending_videos, Shorts, "GTA 6", sorted by recent views/hour, published after 17 Dec)
+- "Gta 6 Aura...🔥🥶" (Zod Edits, 11.6K subs): 5.07M views in a day, 15 s edit, 26K comments. Aura/edit format with music; other pages' edits are banned for us, but it shows 15 s mood montages of our own footage can explode.
+- "Ranking Funny GTA 6 moments" (rankedgta6, 191 subs): 311K views, 53 s, 4.3% engagement. Tier-list ranking of funny clips: a compilation format we could build from our own approved reaction clips.
+- "Pokimane In GTA 6 💀" (Asmongold Shorts): 151K. Streamer-in-GTA-6 reaction titles keep working.
+- "GTA 6 Is Absolutely Cooked" (aj): 127K, 4.9% engagement. Opinion/hot-take.
+- "GTA Police Cars Evolution - GTA 3 to GTA 6": 206K, 79 s. Series-evolution comparisons (cars, cops, characters' ages) keep pulling.
+- "GTA 6 Focus Mode Explained" (4.7K subs): 223K, 56 s. Tips/mechanics explainers from small channels break out.
+- "GTA 6 needs to learn from GTA 5", "Gta 6 vs gta 5": 5 vs 6 continues.
+- "Best Stealth Guns In GTA 6", "GTA 6 CLEAN RAID": gameplay tips/how-to.
+
+Takeaways for us:
+1. Ranking/tier-list of funny moments (built from our approved reaction clips) is a fresh compilation format: 300K on a 191-sub channel.
+2. Mechanics explainers ("Focus Mode explained") are the "things I learned today" format; good for fact videos with narration.
+3. Keep "streamer + 💀" titles for reactions; keep ending questions.
+4. Evolution/comparison Shorts (GTA 3 to 6) remain strong but need footage from older games we don't have; skip unless sourced from Rockstar.

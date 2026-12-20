@@ -2902,3 +2902,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new previews. 32 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
 - Credits today: 5. Disk free: 58 GB.
 - Counts: narrated 1 / reactions 15 posted + 32 awaiting / fact 0.
+
+## 20 Dec 2026 12:50 UTC round (ut5)
+- Trends check (vidiq_trending_videos, 5 credits): research/trends.md updated. Funny-moment rankings (311K on a 191-sub channel), mechanics explainers ("Focus Mode explained" 223K), streamer-in-GTA-6 reaction titles and 5 vs 6 lead.
+- GTA VI category: kiara "Mission complete" (off-game talk about a restaurant) and IlloJuan (Spanish) skipped. Channels: none on GTA.
+- No new previews. 32 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
+- Credits today: 10. Disk free: 57 GB.
+- Counts: narrated 1 / reactions 15 posted + 32 awaiting / fact 0.
