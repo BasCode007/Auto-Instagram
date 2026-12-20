@@ -2957,3 +2957,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - IShowSpeed "lu shower" is flagged Sexual Themes, so skipped.
 - The 12 channels were otherwise on Chess, R6, Fortnite, CS, Minecraft or Just Chatting.
 - Credits today: 10. Counts: narrated 1, reactions 15 posted + 34 awaiting approval, fact 0.
+
+## 20 Dec 2026 20:50 UTC round (uu3)
+- No new previews. GTA VI clips skipped:
+  - DarkViperAU "sad matto": off-game talk.
+  - Staryuuki: Spanish.
+- The 12 channels were on CS, R6, Fortnite, other games and Just Chatting. The IShowSpeed clip was 9 s and French.
+- Credits today: 10. Counts: narrated 1, reactions 15 posted + 34 awaiting approval, fact 0.
