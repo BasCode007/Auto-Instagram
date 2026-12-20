@@ -2964,3 +2964,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - Staryuuki: Spanish.
 - The 12 channels were on CS, R6, Fortnite, other games and Just Chatting. The IShowSpeed clip was 9 s and French.
 - Credits today: 10. Counts: narrated 1, reactions 15 posted + 34 awaiting approval, fact 0.
+
+## 20 Dec 2026 21:50 UTC round (uu4)
+- No new previews. GTA VI clips skipped:
+  - CaseOh "dwnply pause": slurs in the in-game dialogue (banned).
+  - Zombey and Acie: German.
+- The 12 channels were otherwise on Just Chatting, IRL, Fortnite, R6 or CS.
+- Credits today: 10. Counts: narrated 1, reactions 15 posted + 34 awaiting approval, fact 0.
