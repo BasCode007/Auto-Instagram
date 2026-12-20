@@ -2892,3 +2892,13 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new previews. 32 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
 - Credits today: 5. Disk free: 58 GB.
 - Counts: narrated 1 / reactions 15 posted + 32 awaiting / fact 0.
+
+## 20 Dec 2026 11:50 UTC round (ut4)
+- GTA VI category, downloaded and checked, no preview:
+  - dragonboba_vt "woman with a bike" (5.6K views): bike explodes off to the side, then 8 s of phone-app menus; outfit shot from behind dominates. Weak.
+  - Stormfall33 "Where'd he go?": Jason appears after a date call, but half the clip is the map screen; heavy swearing.
+  - Spamfish "teleporting": 60 s of theorising about area loading; payoff unclear, swearing.
+- Recrent (Russian), IlloJuan (Spanish) skipped. Channels: none on GTA.
+- No new previews. 32 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
+- Credits today: 5. Disk free: 58 GB.
+- Counts: narrated 1 / reactions 15 posted + 32 awaiting / fact 0.
