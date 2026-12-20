@@ -2858,3 +2858,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new previews. 31 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
 - Credits today: 5. Disk free: 58 GB.
 - Counts: narrated 1 / reactions 15 posted + 31 awaiting / fact 0.
+
+## 20 Dec 2026 06:50 UTC round (us9)
+- GTA VI category: ZoReee "Scooter Trick Jumps" (2.5K views) -> preview 32 `zoreee-scooter-tricks` (0-23.2 s, full layout with streamer voice since the stream has no facecam, like the Peanut clips; burned-in captions kept). Sent to owner.
+- Also checked: ZoReee "I FOUND MY BABY" (finds pet snake nesting with eggs; no facecam, slow; possible discovery Short later), Joshimuz "Frame Perfect Mandy Square Press" (proposal QTE moment, mostly menu/cutscene), Peter "Jason kills a worker" (no reaction audio). Roier, IlloJuan (Spanish) skipped.
+- Channels: none on GTA (caseoh_, ishowspeed, jasontheween, lacy, kaicenat, ludwig, stableronaldo, theburntpeanut GGD, xqc, jynxzi).
+- 32 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
+- Credits today: 5. Disk free: 58 GB.
+- Counts: narrated 1 / reactions 15 posted + 32 awaiting / fact 0.
