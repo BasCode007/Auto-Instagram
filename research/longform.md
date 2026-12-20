@@ -54,3 +54,6 @@ Only **Funniest Moments #1** now. The others are saved for later; on 25 Nov (rem
 
 ### Airport job setup cutscene (20 Dec 2026)
 - DarkViperAU clip FaithfulSuavePterodactylJKanStyle-Jl0iXzdFqLZDgCkY (GTA VI category, 60 s): crew pep-talk ("100% commitment, all offense"), then the target is named: "The airport... It's got to be". They watched it all night; maybe a currency transport; Lucia's line about getting close to "the big hairy guy Nate" for info. Cutscene only, heavy swearing: script/story reference for a narrated heist-setup Short, not a reaction clip.
+
+### Epilogue after the credits (20 Dec 2026)
+- IShowSpeed clip SlipperyGracefulBobaEleGiggle-bgYd9_1opMWpw8uU (GTA VI, 39 s, "Story Complete"): Lucia in sunglasses in a car, older woman greeting her at a suburban house porch, credits roll ("Jason Duval played by Dylan Rourke", "Lucia Caminos played by Manni L. Perez"), then a backyard scene with a toddler playing with a volleyball as Lucia kneels beside him. Matches the 19 Dec satoru_kage ending reference (family reunion, backyard). Speed's facecam is tiny and silent: use as footage/script reference for the "GTA 6 ending explained" narrated Short, not a reaction preview.
