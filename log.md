@@ -2980,3 +2980,13 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - CaseOh "Kit-Kat": mostly plain driving with swear-heavy subtitles; weak payoff.
 - The 12 channels were otherwise on Just Chatting.
 - Credits today: 10. Counts: narrated 1, reactions 15 posted + 34 awaiting approval, fact 0.
+
+## 20 Dec 2026 23:50 UTC round (uu6)
+- CaseOh "Oh, That Ain't Good" (60 s, GTA VI story mission): plane fight, an enemy kicked out the door, the engine explodes. Built **preview 35** `caseoh-plane-door-fight` (stack, 20-44 s, starting at 20 s to skip a slur in the in-game dialogue). Sent for approval.
+  - faster-whisper word alignment crashed on the full clip, so I transcribed only the 20-44 s cut and offset the words.
+- Skipped:
+  - IShowSpeed "killing it on GTA6": dark night mission with no payoff.
+  - kyootbot: low-cut facecam.
+  - lovejenjen0102: Chinese.
+  - Lacy "showing a**": title suggests revealing content.
+- Credits today (20 Dec): 10. Counts: narrated 1, reactions 15 posted + 35 awaiting approval, fact 0.
