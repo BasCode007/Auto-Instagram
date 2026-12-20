@@ -2915,3 +2915,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new previews. 32 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
 - Credits today: 10. Disk free: 57 GB.
 - Counts: narrated 1 / reactions 15 posted + 32 awaiting / fact 0.
+
+## 20 Dec 2026 14:50 UTC round (ut7)
+- GTA VI category: dark_yosip (Japanese) skipped. Channels: none on GTA (caseoh_ Melisa/demos, ishowspeed, jasontheween IRL, jynxzi, kaicenat, ludwig, ohnepixel).
+- No new previews. 32 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
+- Credits today: 10. Disk free: 57 GB.
+- Counts: narrated 1 / reactions 15 posted + 32 awaiting / fact 0.
