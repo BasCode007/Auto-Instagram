@@ -2971,3 +2971,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - Zombey and Acie: German.
 - The 12 channels were otherwise on Just Chatting, IRL, Fortnite, R6 or CS.
 - Credits today: 10. Counts: narrated 1, reactions 15 posted + 34 awaiting approval, fact 0.
+
+## 20 Dec 2026 22:50 UTC round (uu5)
+- No new previews. Four GTA VI clips checked and skipped:
+  - Elina "catlady": near-topless character and a low-cut facecam.
+  - k3ymari3 "KEY???": roleplay-server footage with a Windows menu and crude lines.
+  - Terroriser: cutscene dialogue only, heavy swearing.
+  - CaseOh "Kit-Kat": mostly plain driving with swear-heavy subtitles; weak payoff.
+- The 12 channels were otherwise on Just Chatting.
+- Credits today: 10. Counts: narrated 1, reactions 15 posted + 34 awaiting approval, fact 0.
