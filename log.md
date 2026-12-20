@@ -2928,3 +2928,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new previews. 32 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
 - Credits today: 10. Disk free: 57 GB.
 - Counts: narrated 1 / reactions 15 posted + 32 awaiting / fact 0.
+
+## 20 Dec 2026 16:50 UTC round (ut9)
+- GTA VI: Elina "drunk woman 2" (explicit line, swearing) skipped; caseoh_ "gta6 explode" (Lucia sticky-bombs a car) is 10 s, under the 12 s reaction minimum, skipped.
+- Channels: otherwise none on GTA (jasontheween, jynxzi, loserfruit, ludwig, ohnepixel, stableronaldo, theburntpeanut).
+- No new previews. 32 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
+- Credits today: 10. Disk free: 57 GB.
+- Counts: narrated 1 / reactions 15 posted + 32 awaiting / fact 0.
