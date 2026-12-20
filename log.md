@@ -2949,3 +2949,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - Nadia "LOLOLOL" (23 s): skipped because a sportsbook ad banner covers the stream the whole time (ad slate / gambling).
 - The 12 channels had only Fortnite, CS, Minecraft, R6, Just Chatting and other games.
 - Credits today: 10. Counts: narrated 1, reactions 15 posted + 34 awaiting approval, fact 0.
+
+## 20 Dec 2026 19:50 UTC round (uu2)
+- No new previews. GTA VI category clips skipped:
+  - Staryuuki: Spanish.
+  - kyootbot gas-station fires: low-cut facecam; the same idea is already preview 18.
+- IShowSpeed "lu shower" is flagged Sexual Themes, so skipped.
+- The 12 channels were otherwise on Chess, R6, Fortnite, CS, Minecraft or Just Chatting.
+- Credits today: 10. Counts: narrated 1, reactions 15 posted + 34 awaiting approval, fact 0.
