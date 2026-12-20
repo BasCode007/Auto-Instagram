@@ -2866,3 +2866,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 32 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
 - Credits today: 5. Disk free: 58 GB.
 - Counts: narrated 1 / reactions 15 posted + 32 awaiting / fact 0.
+
+## 20 Dec 2026 07:50 UTC round (us10 / ut0)
+- GTA VI category: AngelMelly self-clip (off-game talk about VOD strikes, swearing) and AntoineDaniel (French) skipped.
+- Channels: caseoh_ (Just Chatting, checked), ishowspeed, jasontheween, kaicenat, lacy, ludwig (chess/Minecraft ad/Turok), theburntpeanut, xqc: not GTA, skipped.
+- No new previews. 32 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
+- Credits today: 5. Disk free: 58 GB.
+- Counts: narrated 1 / reactions 15 posted + 32 awaiting / fact 0.
