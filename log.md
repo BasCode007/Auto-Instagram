@@ -2942,3 +2942,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - IShowSpeed "ghost" (30 s): dark stealth footage with no payoff. Skipped.
 - Other listed clips were Just Chatting, Chess or other games.
 - Credits today: 10. Counts: narrated 1, reactions 15 posted + 33 awaiting approval, fact 0.
+
+## 20 Dec 2026 18:50 UTC round (uu1)
+- Two new GTA VI clips (category):
+  - DizzyKitten "How to park a plane" (29 s): she crash-lands a seaplane into the trees ("I'm parked!"). Built **preview 34** `dizzykitten-plane-parking` (stack, 0-24.5 s, cut before the map menu). Sent for approval.
+  - Nadia "LOLOLOL" (23 s): skipped because a sportsbook ad banner covers the stream the whole time (ad slate / gambling).
+- The 12 channels had only Fortnite, CS, Minecraft, R6, Just Chatting and other games.
+- Credits today: 10. Counts: narrated 1, reactions 15 posted + 34 awaiting approval, fact 0.
