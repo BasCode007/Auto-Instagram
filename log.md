@@ -2885,3 +2885,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new previews. 32 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
 - Credits today: 5. Disk free: 58 GB.
 - Counts: narrated 1 / reactions 15 posted + 32 awaiting / fact 0.
+
+## 20 Dec 2026 10:50 UTC round (ut3)
+- GTA VI category: PERSEPHANII "rockstar sickash" (NPC dragged along by the car door) skipped: low-cut avatar would fill the top of a stack layout/cover. Gawedziarz_ "Better Call Saul Vice City Edition" easter egg (Polish) skipped; possible "did you know" lead if confirmed in English footage.
+- Channels: none on GTA (caseoh_, kaicenat, ohnepixel, stableronaldo, theburntpeanut).
+- No new previews. 32 previews awaiting owner approval (1-26 need re-render after the 18 Dec reset).
+- Credits today: 5. Disk free: 58 GB.
+- Counts: narrated 1 / reactions 15 posted + 32 awaiting / fact 0.
