@@ -3129,3 +3129,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - New preview 43: clips/simonesaysss-atv-fence-crash.json (simonesaysss; ATV hits a farm fence, rider ragdolls over a trough; crash-physics trend; source 8-30 s, burned-in captions, no swears). Sent to the owner.
 - Skipped: MasterSnakou (French); ohnePixel plain drive with map menus, a Counter-Strike clip and a dark burning-building mission; rest not GTA VI (Fortnite, Act Normal, Backyard Baseball, Just Chatting).
 - Counts: narrated 1, reactions 15 posted + 43 awaiting approval, fact 0.
+
+## 21 Dec 21:50 (uw8)
+- 12 new clips listed. Only GTA VI one: IShowSpeed "lol", the same mobility-scooter bust already in preview 41 (repeat). Skipped.
+- Others: Counter-Strike, Games + Demos, Just Chatting, chess, Fortnite. No new previews.
+- Counts: narrated 1, reactions 15 posted + 43 awaiting approval, fact 0.
