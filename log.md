@@ -3114,3 +3114,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - AdrianaChechik_ skipped (brand-safety rule); rest Rainbow Six / Fortnite / Just Chatting.
 - No new previews. Credits today: 10. Disk 56 GB free.
 - Counts: narrated 1, reactions 15 posted + 41 awaiting, fact 0.
+
+## 21 Dec 18:50 (uw5)
+- 30 new clips listed. 7 IShowSpeed GTA VI clips (all one clipper, the Rocco ship-escape mission): carry footage, a chopper cutscene, and one fall-off-the-deck "wasted" with a flat reaction that repeats preview 39's mission failure. All skipped.
+- Other channels: Fortnite, Counter-Strike, Rainbow Six Siege, Just Chatting. No new previews.
+- Counts: narrated 1, reactions 15 posted + 41 awaiting approval, fact 0.
