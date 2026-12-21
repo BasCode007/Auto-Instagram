@@ -3050,3 +3050,14 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Captain_Tubesocks "Vodka gimlet" (GTA VI): static parked-car shot, alcohol talk; skipped. LuckyChamu: off-game talk.
 - No new previews. Credits today: 5. Disk 57 GB free.
 - Counts: narrated 1, reactions 15 posted + 38 awaiting, fact 0.
+
+## 21 Dec 2026 09:50 UTC round (uv6)
+- Checked 5 IShowSpeed GTA VI clips and Spite's. All skipped:
+  - Speed "found Raul" and a mission shootout: too dark to read on a phone.
+  - Speed bedroom cutscene: implied sex scene.
+  - Speed phone banking app: static menus.
+  - Speed "Hulk" encounter: blood-covered NPC in close-up, no real reaction ("What the?"), payoff under 12 s.
+  - Spite: anime avatar with a revealing top that would fill the stack band.
+- Also skipped: mertabimula (German), MenosTrece (Spanish), rest Just Chatting / Fortnite / IRL / Minecraft.
+- No new previews. Credits today: 5. Disk 57 GB free.
+- Counts: narrated 1, reactions 15 posted + 38 awaiting, fact 0.
