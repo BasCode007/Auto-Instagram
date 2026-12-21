@@ -2996,3 +2996,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Balance (free): 2,105 credits (1,975 renewable + 130 add-on). Renews 2027-01-18.
 - No new previews. Nadia "10/10 driving" (GTA VI) is skipped: a FanDuel sportsbook ad banner covers the stream the whole time. The 12 channels were on Chess, Fortnite, Minecraft, R6 and Just Chatting.
 - Credits today (21 Dec): 5. Counts: narrated 1, reactions 15 posted + 35 awaiting approval, fact 0.
+
+## 21 Dec 2026 01:50 UTC round (uu8)
+- No new previews. GTA VI clips checked and skipped:
+  - CaseOh "LOSE THE COPS": the night chase is cut by a pause menu and black screens (20-29 s).
+  - Saiiren: underwear scene plus a revealing avatar.
+  - LuckyChamu: off-game talk.
+  - Dili: German. Yavanah: French. kyootbot: 8 s.
+- The 12 channels were otherwise on Fortnite, R6 and Just Chatting.
+- Credits today: 5. Counts: narrated 1, reactions 15 posted + 35 awaiting approval, fact 0.
