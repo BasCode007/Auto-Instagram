@@ -3095,3 +3095,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Rest: Just Chatting / Games + Demos.
 - No new previews. Credits today: 10. Disk 56 GB free.
 - Counts: narrated 1, reactions 15 posted + 40 awaiting, fact 0.
+
+## 21 Dec 2026 15:50 UTC round (uw2)
+- Preview 41 ishowspeed-stole-scooter-busted (IShowSpeed, segments 0-8.5 + 41-59, stack, facecam [0,0.43,0.2,0.215], burn_captions false): knocks an NPC off a mobility scooter, apologizes, later flees the cops on it ("slow ass car"), busted. Starts the second part at 41 s to keep Speed's own burned-in "Oh shit Bro" caption off screen; 4 spoken swears muted. Hook says "a mobility scooter", not "grandpa" (age not clear on screen).
+- Whisper word alignment crashed on the whole clip and on 30 s cuts; 10 s audio chunks worked.
+- Skipped: AdrianaChechik_ (brand-safety rule), ohnePixel carry mission repeat / dark parking garage / rooftop sniper, xQc and Jynxzi other games.
+- Credits today: 10. Disk 56 GB free.
+- Counts: narrated 1, reactions 15 posted + 41 awaiting, fact 0.
