@@ -3124,3 +3124,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - New preview 42: clips/nadia-lucia-jewelry-store-brawl.json (Nadia; Lucia fights bikers outside a jewelry store, source 28-47 s, fight-mechanics trend). Sent to the owner.
 - Skipped: dragonboba_vt pink-car drive (no payoff, avatar covers a third of the frame); IShowSpeed phone/map menus and a plain dirt-bike ride; Speed sportsbrand (off-game); Speed red hulk (skipped before); AdrianaChechik_ (brand safety); ohnePixel "Sexual Themes" label; rest not GTA VI.
 - Counts: narrated 1, reactions 15 posted + 42 awaiting approval, fact 0.
+
+## 21 Dec 20:50 (uw7)
+- New preview 43: clips/simonesaysss-atv-fence-crash.json (simonesaysss; ATV hits a farm fence, rider ragdolls over a trough; crash-physics trend; source 8-30 s, burned-in captions, no swears). Sent to the owner.
+- Skipped: MasterSnakou (French); ohnePixel plain drive with map menus, a Counter-Strike clip and a dark burning-building mission; rest not GTA VI (Fortnite, Act Normal, Backyard Baseball, Just Chatting).
+- Counts: narrated 1, reactions 15 posted + 43 awaiting approval, fact 0.
