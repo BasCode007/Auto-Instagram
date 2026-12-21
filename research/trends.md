@@ -294,3 +294,11 @@ Takeaways for us:
 2. Mechanics explainers ("Focus Mode explained") are the "things I learned today" format; good for fact videos with narration.
 3. Keep "streamer + 💀" titles for reactions; keep ending questions.
 4. Evolution/comparison Shorts (GTA 3 to 6) remain strong but need footage from older games we don't have; skip unless sourced from Rockstar.
+
+## 21 Dec 2026 (vidiq_trending_videos, Shorts, "GTA 6", English, recent views/hour, published after 18 Dec)
+- GTA 5 vs GTA 6 comparisons still lead: "Physics Comparison: GTA 6 VS GTA 5" (Game Forensics, 27 s, 151K, ~8.1K vph), "GTA 6 vs GTA 5 - Details Comparison" (14 s, 338K), "GTA 5 vs GTA 6 - Explosion Physics" (9 s), "GTA 6 needs to learn from GTA 5" (18 s, 250K, 559 comments).
+- Memes/expectation: "GTA 6 Expectations VS Reality..." (NicsNite, 24 s, 455K, ~33K vph); "Real GTA 6" motovlog meme (680K).
+- Evolution/lists: "GTA Police Cars Evolution - GTA 3 to GTA 6" (79 s, 343K); "GTA Characters Age In GTA 6" (18 s, 142K).
+- Story/emotion: "SADDEST MOMENT IN GTA 6..." (Johnny GTA, 12 s, 28K in 10 h); "Playing GTA 6 as Tomas..." (26 s, 31K on a 2.4K-sub channel).
+- Wanted-level discovery: "He Escaped 6 Stars in GTA 6" (Grand Theft Lore, 30 s, 20K on 475 subs) - small channels can break out with discovery hooks.
+- Takeaways for us: physics/crash clips (our previews 33, 37, 38) fit the physics trend; a narrated "saddest moment" or "ending explained" story Short fits the story trend; 9-30 s is the sweet spot.

@@ -3072,3 +3072,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Checked 3 GTA VI clips, all skipped: IShowSpeed "wasted again" (about 10 s of action, then black loading screen); ohnePixel carrying "Papa Audacity" to his truck (story mission, quiet reaction); ohnePixel nightclub shootout (dark, strobe lights).
 - No new previews. Credits today: 5. Disk 56 GB free.
 - Counts: narrated 1, reactions 15 posted + 38 awaiting, fact 0.
+
+## 21 Dec 2026 12:50 UTC round (uv9)
+- Trends check (vidiq_trending_videos, 5 credits): research/trends.md updated. GTA 5 vs GTA 6 physics/details comparisons and "expectations vs reality" memes lead; "saddest moment" story Shorts and 6-star escapes break out on small channels.
+- Preview 39 ishowspeed-lost-rocco-failed (IShowSpeed, 4-30 s, stack, facecam [0,0.43,0.2,0.215], burn_captions false): Rocco chase on a yacht deck ends "FAILED - you lost Rocco"; Speed insists "the game thought I lost him".
+- Preview 40 ishowspeed-cops-raid-escape (IShowSpeed, 0-17.8 s, story spoiler): SWAT raid, Jason and Lucia flee in the convertible, "someone tipped off the cops". Clipper called it the ending; it isn't, so captions don't say so. Cut at 17.8 s to keep an on-screen in-game subtitle swear out; 1 spoken swear muted.
+- Skipped: other IShowSpeed GTA VI clips (sniper scope at night, nightclub too dark, duplicate Rocco chase), OverEzEggs (static phone menu), CaseOh Games + Demos.
+- Credits today: 10. Disk 56 GB free.
+- Counts: narrated 1, reactions 15 posted + 40 awaiting, fact 0.
