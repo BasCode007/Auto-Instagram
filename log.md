@@ -3108,3 +3108,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Rest: Games + Demos / Fortnite / Minecraft / Counter-Strike.
 - No new previews. Credits today: 10. Disk 56 GB free.
 - Counts: narrated 1, reactions 15 posted + 41 awaiting, fact 0.
+
+## 21 Dec 2026 17:50 UTC round (uw4)
+- IShowSpeed "epic story" parts 1-4: not GTA, it's Speed's shoe-brand announcement video (off-game). Skipped.
+- AdrianaChechik_ skipped (brand-safety rule); rest Rainbow Six / Fortnite / Just Chatting.
+- No new previews. Credits today: 10. Disk 56 GB free.
+- Counts: narrated 1, reactions 15 posted + 41 awaiting, fact 0.
