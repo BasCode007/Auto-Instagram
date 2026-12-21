@@ -3139,3 +3139,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - New preview 44: clips/xqc-roof-jump-no-parachute.json (xQc; night rooftop jump, PARACHUTE prompt shows but he's wasted, tries again, wasted again; "I thought my own parachute would be there"). Segments 4-15, 22-29.5, 41-53; source brightened into xqc_roofjump_bright.mp4 (facecam original); xQc's burned-in captions kept, burn_captions false. Sent to the owner.
 - Skipped: AdrianaChechik_ (brand safety), yaritaiji (Japanese), Kai Cenat (Just Chatting), Ludwig (Counter-Strike), Stable Ronaldo/Peanut (Fortnite), rest off-game.
 - Counts: narrated 1, reactions 15 posted + 44 awaiting approval, fact 0.
+
+## 21 Dec 23:50 (ux0)
+- 26 new clips listed. Only GTA VI one: nyanners "spinn' Life", Lucia dancing on a balcony in underwear plus a suggestive avatar (outfit rule). Skipped.
+- Others: Just Chatting, Counter-Strike, chess, Fortnite. No new previews.
+- Counts: narrated 1, reactions 15 posted + 44 awaiting approval, fact 0.
