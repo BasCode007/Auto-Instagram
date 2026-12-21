@@ -3080,3 +3080,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Skipped: other IShowSpeed GTA VI clips (sniper scope at night, nightclub too dark, duplicate Rocco chase), OverEzEggs (static phone menu), CaseOh Games + Demos.
 - Credits today: 10. Disk 56 GB free.
 - Counts: narrated 1, reactions 15 posted + 40 awaiting, fact 0.
+
+## 21 Dec 2026 13:50 UTC round (uw0)
+- Checked 7 GTA VI clips, all skipped:
+  - Spamfish "Noice" (14 s): great bike-into-police-car ragdoll, but Lucia's outfit reads as near-nude; would fill the cover.
+  - Ludwig "dont text and drive": scrolls the in-game phone while driving, no crash or payoff, several swears.
+  - IShowSpeed "ending part 2/3": convertible drive with cutscene talk, then a shootout with a blood-pool close-up.
+  - IShowSpeed warehouse shootout: dark. fallenshadow: strip club. BruceDropEmOff: 12 s cutscene.
+- No new previews. Credits today: 10. Disk 56 GB free.
+- Counts: narrated 1, reactions 15 posted + 40 awaiting, fact 0.
