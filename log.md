@@ -3089,3 +3089,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - IShowSpeed warehouse shootout: dark. fallenshadow: strip club. BruceDropEmOff: 12 s cutscene.
 - No new previews. Credits today: 10. Disk 56 GB free.
 - Counts: narrated 1, reactions 15 posted + 40 awaiting, fact 0.
+
+## 21 Dec 2026 14:50 UTC round (uw1)
+- Only GTA VI clip: Stormfall33 cutscene where a character subtitled "Niko" (Niko Bellic cameo) threatens Giorgio at gunpoint. Not used as a reaction (no real reaction, dark, swears in on-screen subtitles at 24 s). Logged in research/longform.md as a narrated "did you know" story source.
+- Rest: Just Chatting / Games + Demos.
+- No new previews. Credits today: 10. Disk 56 GB free.
+- Counts: narrated 1, reactions 15 posted + 40 awaiting, fact 0.

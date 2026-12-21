@@ -57,3 +57,8 @@ Only **Funniest Moments #1** now. The others are saved for later; on 25 Nov (rem
 
 ### Epilogue after the credits (20 Dec 2026)
 - IShowSpeed clip SlipperyGracefulBobaEleGiggle-bgYd9_1opMWpw8uU (GTA VI, 39 s, "Story Complete"): Lucia in sunglasses in a car, older woman greeting her at a suburban house porch, credits roll ("Jason Duval played by Dylan Rourke", "Lucia Caminos played by Manni L. Perez"), then a backyard scene with a toddler playing with a volleyball as Lucia kneels beside him. Matches the 19 Dec satoru_kage ending reference (family reunion, backyard). Speed's facecam is tiny and silent: use as footage/script reference for the "GTA 6 ending explained" narrated Short, not a reaction preview.
+
+## Story moment: Niko Bellic cameo (logged 21 Dec 2026)
+- Source: Twitch clip stormfall33/clip/CuriousTrustworthyBananaBrainSlug-hQRpOVIqOYj2RT19 (30 s, GTA VI category), local media/raw/twitch-clips/*CuriousTrustworthyBanana*.mp4.
+- 0-21 s: cutscene; subtitles label the speaker "Niko". He holds a shotgun over a shirtless man ("One more chance, Giorgio. I don't have to tell you what happens next."), then "See you around, tough guy." 24-29 s: Giorgio swears in the subtitles (on-screen text, keep out).
+- Use: narrated "Did you know Niko Bellic is in GTA 6?" story Short (full layout, crop the facecam at right, brighten). Only claim what the subtitles show: a character named Niko appears and threatens Giorgio. Don't claim why or where unless another clip shows it.
