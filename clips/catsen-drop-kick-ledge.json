@@ -1,0 +1,92 @@
+{
+  "id": "catsen-drop-kick-ledge",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/264560826__PerfectCaringGalagoHeyGuys-qoy87tZYFRPfembh.mp4",
+  "source_url": "https://www.twitch.tv/catsen/clip/PerfectCaringGalagoHeyGuys-qoy87tZYFRPfembh",
+  "creator": "catsen",
+  "hook": "I SAID DROP KICK...",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 12.0,
+      "end": 37.0,
+      "x": 0.42
+    }
+  ],
+  "facecam": [
+    0.77,
+    0.48,
+    0.23,
+    0.5
+  ],
+  "burn_captions": false,
+  "words": [
+    [
+      " I",
+      30.7,
+      31.3
+    ],
+    [
+      " Said",
+      32.22,
+      32.82
+    ],
+    [
+      " drop",
+      32.82,
+      33.1
+    ],
+    [
+      " kick",
+      33.1,
+      33.42
+    ],
+    [
+      " I",
+      33.42,
+      33.7
+    ],
+    [
+      " did",
+      33.7,
+      33.86
+    ],
+    [
+      " not",
+      33.86,
+      34.08
+    ],
+    [
+      " say",
+      34.08,
+      34.4
+    ],
+    [
+      " do",
+      34.4,
+      34.6
+    ],
+    [
+      " that",
+      34.6,
+      34.98
+    ]
+  ],
+  "cover_at": 16.5,
+  "platforms": {
+    "instagram": true,
+    "tiktok": true,
+    "youtube": true
+  },
+  "notes": "catsen (Twitch) GTA VI clip 21 Dec: Jason goes over the rooftop ledge instead of a drop kick; 'I said drop kick, I did not say do that'. Words start at 29 s (earlier transcript was misheard chat).",
+  "captions": {
+    "instagram": "She said drop kick... Jason had other plans \ud83d\udc80 GTA 6 \n\nWhat would you have done? \ud83d\udc47\n\n\ud83c\udfa5 @catsen on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Jason #GTA6Physics #Catsen",
+    "tiktok": "",
+    "youtube_title": "I Said DROP KICK, Jason \ud83d\udc80 GTA 6 #Shorts",
+    "youtube_shorts": "catsen asked Jason for a drop kick in GTA 6... and he did THIS \ud83d\udc80\n\n\ud83c\udfa5 catsen on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Jason #GTA6Physics #Catsen #Shorts"
+  }
+}

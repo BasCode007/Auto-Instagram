@@ -3022,3 +3022,13 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - CaseOh "Head On": long, low-energy beach drive running over pedestrians; no payoff.
 - The 12 channels were otherwise on Just Chatting, Fortnite and Goose Goose Duck.
 - Credits today: 5. Counts: narrated 1, reactions 15 posted + 35 awaiting approval, fact 0.
+
+## 21 Dec 2026 05:50 UTC round (uv2)
+- catsen "I said drop kick!" (GTA VI category, 37 s): Jason sends someone over the rooftop ledge. Built **preview 36** `catsen-drop-kick-ledge` (stack, 12-37 s, burn_captions false because the clip already has captions). Sent for approval.
+- **Fix:** make_clip takes word times in SOURCE seconds. Preview 35 `caseoh-plane-door-fight` had them shifted by -20 s, so its captions were early. Re-rendered and resent.
+- Skipped:
+  - Nexzou: mostly pause-menu and inventory screens.
+  - CaseOh "Pig": too dark to read on a phone.
+  - Stormfall33 "MOVE": weak night street clip.
+  - Vegetta777: Spanish.
+- Credits today: 5. Counts: narrated 1, reactions 15 posted + 36 awaiting approval, fact 0.
