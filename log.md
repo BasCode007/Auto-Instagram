@@ -3102,3 +3102,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Skipped: AdrianaChechik_ (brand-safety rule), ohnePixel carry mission repeat / dark parking garage / rooftop sniper, xQc and Jynxzi other games.
 - Credits today: 10. Disk 56 GB free.
 - Counts: narrated 1, reactions 15 posted + 41 awaiting, fact 0.
+
+## 21 Dec 2026 16:50 UTC round (uw3)
+- Checked 3 GTA VI-tagged clips, all skipped: Gingy "sorry" (night highway drive, small crash, no reaction payoff); IShowSpeed "locked in on story mode" (dark burning-building mission); ohnePixel "s1" (actually Counter-Strike footage).
+- Rest: Games + Demos / Fortnite / Minecraft / Counter-Strike.
+- No new previews. Credits today: 10. Disk 56 GB free.
+- Counts: narrated 1, reactions 15 posted + 41 awaiting, fact 0.
