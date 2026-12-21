@@ -3044,3 +3044,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Skipped: nyanners (implied in-game sex scene), Sackzi (French), CaseOh "cameo" (Games + Demos, not GTA VI), rest Just Chatting / Fortnite / ROBLOX.
 - Credits today: 5. Disk 57 GB free.
 - Counts: narrated 1, reactions 15 posted + 38 awaiting, fact 0.
+
+## 21 Dec 2026 08:50 UTC round (uv5)
+- IShowSpeed is back on GTA VI: checked 6 of their GTA VI clips (all 30-60 s, clipbazi etc.). All skipped: standing around talking to chat, dark night missions with menus, cutscene dialogue, a red-filtered "wasted" with no readable action. No clear payoff to cut 12-35 s from.
+- Captain_Tubesocks "Vodka gimlet" (GTA VI): static parked-car shot, alcohol talk; skipped. LuckyChamu: off-game talk.
+- No new previews. Credits today: 5. Disk 57 GB free.
+- Counts: narrated 1, reactions 15 posted + 38 awaiting, fact 0.
