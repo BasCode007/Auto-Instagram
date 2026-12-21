@@ -3061,3 +3061,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Also skipped: mertabimula (German), MenosTrece (Spanish), rest Just Chatting / Fortnite / IRL / Minecraft.
 - No new previews. Credits today: 5. Disk 57 GB free.
 - Counts: narrated 1, reactions 15 posted + 38 awaiting, fact 0.
+
+## 21 Dec 2026 10:50 UTC round (uv7)
+- Checked 5 IShowSpeed GTA VI clips: two dark night missions, a shop-robbery shootout with blood on the walls, a 60 s cutscene, a Lucia hug scene. All skipped (dark, no payoff, cutscene talk).
+- Also skipped: SHEVRONIN (Russian), rest Just Chatting / Counter-Strike.
+- No new previews. Credits today: 5. Disk 57 GB free.
+- Counts: narrated 1, reactions 15 posted + 38 awaiting, fact 0.
