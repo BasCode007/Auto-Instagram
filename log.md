@@ -3015,3 +3015,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - No new previews. Only GTA VI clip: CaseOh "LIL SANTA", skipped for slurs in the in-game dialogue.
 - The 12 channels were otherwise on Just Chatting, Fortnite and horror games. The GTA VI category had nothing new.
 - Credits today: 5. Counts: narrated 1, reactions 15 posted + 35 awaiting approval, fact 0.
+
+## 21 Dec 2026 04:50 UTC round (uv1)
+- No new previews. GTA VI clips skipped:
+  - Shylily "Ending on a High Note": implied sex scene ("mess around").
+  - CaseOh "Head On": long, low-energy beach drive running over pedestrians; no payoff.
+- The 12 channels were otherwise on Just Chatting, Fortnite and Goose Goose Duck.
+- Credits today: 5. Counts: narrated 1, reactions 15 posted + 35 awaiting approval, fact 0.
