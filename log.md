@@ -2990,3 +2990,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - lovejenjen0102: Chinese.
   - Lacy "showing a**": title suggests revealing content.
 - Credits today (20 Dec): 10. Counts: narrated 1, reactions 15 posted + 35 awaiting approval, fact 0.
+
+## 21 Dec 2026 00:50 UTC round (uu7)
+- Engagement check (vidiq_user_videos, 5 credits): no new Shorts since 8 Dec 22:50. Last 15 Shorts have 0-7 views each (top: "She Got SUSPENDED From GTA 6 Uber" 7, "No Restarts... Missed the Turn" 6).
+- Balance (free): 2,105 credits (1,975 renewable + 130 add-on). Renews 2027-01-18.
+- No new previews. Nadia "10/10 driving" (GTA VI) is skipped: a FanDuel sportsbook ad banner covers the stream the whole time. The 12 channels were on Chess, Fortnite, Minecraft, R6 and Just Chatting.
+- Credits today (21 Dec): 5. Counts: narrated 1, reactions 15 posted + 35 awaiting approval, fact 0.
