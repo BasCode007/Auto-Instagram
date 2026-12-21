@@ -1,0 +1,202 @@
+{
+ "id": "xqc-roof-jump-no-parachute",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/xqc_roofjump_bright.mp4",
+ "source_url": "https://www.twitch.tv/xqc/clip/AnimatedTrappedGiraffeCoolCat-EIaJrrrhtCRIu_SJ",
+ "creator": "xqc",
+ "hook": "HE JUMPED OFF THE ROOF. TWICE...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 4.0,
+   "end": 15.0,
+   "x": 0.55
+  },
+  {
+   "start": 22.0,
+   "end": 29.5,
+   "x": 0.55
+  },
+  {
+   "start": 41.0,
+   "end": 53.0,
+   "x": 0.55
+  }
+ ],
+ "facecam": [
+  0.0,
+  0.437,
+  0.207,
+  0.294
+ ],
+ "burn_captions": false,
+ "words": [
+  [
+   " Seriously?",
+   22.36,
+   22.74
+  ],
+  [
+   " Okay,",
+   26.52,
+   26.9
+  ],
+  [
+   " hold",
+   26.96,
+   27.04
+  ],
+  [
+   " on.",
+   27.04,
+   27.16
+  ],
+  [
+   " I",
+   28.06,
+   28.36
+  ],
+  [
+   " guess",
+   28.36,
+   28.52
+  ],
+  [
+   " I",
+   28.52,
+   28.64
+  ],
+  [
+   " can",
+   28.64,
+   28.7
+  ],
+  [
+   " try",
+   28.7,
+   28.88
+  ],
+  [
+   " it",
+   28.88,
+   28.98
+  ],
+  [
+   " with",
+   28.98,
+   29.02
+  ],
+  [
+   " the",
+   29.02,
+   29.1
+  ],
+  [
+   " bomb.",
+   29.1,
+   29.24
+  ],
+  [
+   " I",
+   48.2,
+   48.56
+  ],
+  [
+   " mean,",
+   48.56,
+   48.88
+  ],
+  [
+   " I",
+   49.04,
+   50.12
+  ],
+  [
+   " thought",
+   50.12,
+   50.3
+  ],
+  [
+   " that",
+   50.3,
+   50.46
+  ],
+  [
+   " my",
+   50.46,
+   50.6
+  ],
+  [
+   " own",
+   50.6,
+   50.74
+  ],
+  [
+   " parachute",
+   50.74,
+   50.94
+  ],
+  [
+   " would",
+   50.94,
+   51.36
+  ],
+  [
+   " be",
+   51.36,
+   51.56
+  ],
+  [
+   " there.",
+   51.56,
+   51.82
+  ],
+  [
+   " I",
+   52.04,
+   52.18
+  ],
+  [
+   " mean,",
+   52.18,
+   52.32
+  ],
+  [
+   " I",
+   52.4,
+   52.48
+  ],
+  [
+   " don't",
+   52.48,
+   52.58
+  ],
+  [
+   " get",
+   52.58,
+   52.72
+  ],
+  [
+   " it.",
+   52.72,
+   52.94
+  ]
+ ],
+ "cover_at": 9,
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "notes": "Streamer: xQc (twitch.tv/xqc). GTA VI clip 21 Dec: Jason jumps off a night rooftop with a backpack, a PARACHUTE prompt shows but he lands and is wasted; tries again, wasted again; xQc: 'I thought that my own parachute would be there.' Source brightened (gamma 1.5, facecam kept original) into xqc_roofjump_bright.mp4 from 1432093877__AnimatedTrappedGiraffeCoolCat-EIaJrrrhtCRIu_SJ.mp4. No swears. xQc stream has burned-in captions, so burn_captions false.",
+ "captions": {
+  "instagram": "He jumped off the roof. Twice. \ud83e\ude82\ud83d\udc80\nWould you have tried a third time? \ud83e\ude82\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Funny #GTA6Physics #xQc",
+  "tiktok": "",
+  "youtube_title": "He Jumped Off the Roof. Twice. \ud83e\ude82 #GTA6",
+  "youtube_shorts": "He jumped off the roof. Twice.\nWould you have tried a third time? \ud83e\ude82\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Funny #GTA6Physics #xQc #Shorts"
+ }
+}

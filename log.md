@@ -3134,3 +3134,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 12 new clips listed. Only GTA VI one: IShowSpeed "lol", the same mobility-scooter bust already in preview 41 (repeat). Skipped.
 - Others: Counter-Strike, Games + Demos, Just Chatting, chess, Fortnite. No new previews.
 - Counts: narrated 1, reactions 15 posted + 43 awaiting approval, fact 0.
+
+## 21 Dec 22:50 (uw9)
+- New preview 44: clips/xqc-roof-jump-no-parachute.json (xQc; night rooftop jump, PARACHUTE prompt shows but he's wasted, tries again, wasted again; "I thought my own parachute would be there"). Segments 4-15, 22-29.5, 41-53; source brightened into xqc_roofjump_bright.mp4 (facecam original); xQc's burned-in captions kept, burn_captions false. Sent to the owner.
+- Skipped: AdrianaChechik_ (brand safety), yaritaiji (Japanese), Kai Cenat (Just Chatting), Ludwig (Counter-Strike), Stable Ronaldo/Peanut (Fortnite), rest off-game.
+- Counts: narrated 1, reactions 15 posted + 44 awaiting approval, fact 0.
