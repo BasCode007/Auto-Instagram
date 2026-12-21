@@ -3037,3 +3037,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Twitch 24h clips: only GTA VI candidate was BadGalShay "SLOW PACE / CHAPTER 3" (30 s drive-by shootout); skipped, generic mission fight with a flat reaction. kyootbot clips skipped (suggestive titles/facecam), yaritaiji (Japanese). The rest were Just Chatting, Fortnite or Games + Demos.
 - No new previews. 36 previews still waiting for the owner's answer. Credits today: 5. Disk 57 GB free.
 - Counts: narrated 1, reactions 15 posted + 36 awaiting, fact 0.
+
+## 21 Dec 2026 07:50 UTC round (uv4)
+- Preview 37 criken-skyscraper-jump-landing (Criken, 18-43 s, stack, facecam [0,0.555,0.156,0.26], 1 swear muted): Lucia jumps off a Vice City skyscraper and "almost took the landing" on the rocks.
+- Preview 38 snapscube-scooter-launch-wasted (SnapsCube VTuber avatar, 2-29 s, stack, facecam [0,0.78,0.14,0.22], burn_captions false since the clip has its own): Jason messes with e-scooters, gets launched into the sky, wasted.
+- Skipped: nyanners (implied in-game sex scene), Sackzi (French), CaseOh "cameo" (Games + Demos, not GTA VI), rest Just Chatting / Fortnite / ROBLOX.
+- Credits today: 5. Disk 57 GB free.
+- Counts: narrated 1, reactions 15 posted + 38 awaiting, fact 0.
