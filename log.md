@@ -3249,3 +3249,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 11 new clips listed. GTA VI: hanner "the seagull incident" (killing seagulls = animal harm, thong outfit, sub-gifting talk). Skipped. MAKAR_FUN (Russian) skipped.
 - Others: Just Chatting, Siege. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 22 Dec 20:50 (uz3)
+- 16 new clips listed. IShowSpeed GTA VI: two supercar-showroom clips (picking a car with chat, a short drive; no payoff, similar to the 06:50 showroom clip). EpicVoyages "One less beak to worry about" (bird killing = animal harm). All skipped.
+- Others: IRL, Just Chatting, WE'RE ALL IN!, Siege. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
