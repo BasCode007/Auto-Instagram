@@ -3198,3 +3198,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - tools/make_clip.py: muted swear words are now also left out of burned-in captions (owner rule: no on-screen swear text). Earlier renders showed them asterisked.
 - Skipped: fuslie map-screen/elevator clip (no payoff), fuslie Jason/Lucia watch-deal cutscene (dialogue only), Speed Just Chatting/IRL/Fortnite; others Just Chatting, Siege.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 22 Dec 10:50 (uy1)
+- 6 new clips listed. Only GTA VI-tagged one: AngelMelly, camera-only singing, no gameplay. Skipped.
+- Others: Games + Demos, Counter-Strike, Just Chatting. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
