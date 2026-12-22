@@ -3150,3 +3150,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Daily engagement (vidiq_user_videos, 5 credits): 25 public Shorts on Vice City Replayz, newest still 8 Dec (nothing approved since). Views remain very low: best "Why Do The COP CARS Look Like This" 20, "She Got SUSPENDED From GTA 6 Uber" 7, "No Restarts... Missed the Turn" 6; most 0-3; no likes or comments.
 - Balance (free): 2,095 credits (1,965 renewable + 130 add-on), renews 18 Jan. 22 Dec credits used so far: 5.
 - Counts: narrated 1, reactions 15 posted + 44 awaiting approval, fact 0.
+
+## 22 Dec 01:50 (ux2)
+- 30 new clips listed. GTA VI: DarkViperAU "Chapter Four" (airport baggage-cart mission, no payoff), Stormfall33 and lunity clips under 12 s, MasterSnakou (French). All skipped.
+- Others: Just Chatting, chess, Sand: Raiders of Sophie, Fortnite. No new previews.
+- Counts: narrated 1, reactions 15 posted + 44 awaiting approval, fact 0.
