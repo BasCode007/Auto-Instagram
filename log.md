@@ -3259,3 +3259,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 21 new clips listed. GTA VI: SnapsCube "RIP bunny" (animal harm), forz9r and DinIceTea (Russian), IShowSpeed "car 1" (same showroom car-picking as earlier clips, repeat). All skipped.
 - Others: Just Chatting, Siege, IRL. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 22 Dec 22:50 (uz5)
+- 24 new clips listed. GTA VI: schpood "HOLYY" (Takis sponsor read over the pause menu = ad slate), IShowSpeed "gta 6" (silent yacht cruise), IShowSpeed "Its not even ready yet" (apartment walk + map, no payoff), DinIceTea and MAKAR_FUN (Russian). All skipped.
+- Others: Just Chatting, chess, IRL, xQc on another game. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
