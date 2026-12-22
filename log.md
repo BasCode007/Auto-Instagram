@@ -3182,3 +3182,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Note for story material: Speed reached the GTA 6 final mission on 22 Dec; watch for finale clips in the next rounds (claim only what is shown).
 - Others: IRL, Games + Demos, Siege, Just Chatting. No new previews.
 - Counts: narrated 1, reactions 15 posted + 44 awaiting approval, fact 0.
+
+## 22 Dec 07:50 (ux8)
+- New preview 45: clips/ishowspeed-npc-looks-like-him.json (IShowSpeed, 25.5 s). Lucia at a convenience store; chat says the clerk looks like Speed; Speed: "stop playing with me bro, it's too early in the morning." Word timings tidied (stretched filler words removed).
+- Skipped: Stormfall33 (mostly map screen), Aryssa614 (no payoff, outfit focus), Speed's game-intro replay (opening cutscene, no reaction payoff), Speed Just Chatting; others Games + Demos, Counter-Strike, Just Chatting.
+- Counts: narrated 1, reactions 15 posted + 45 awaiting approval, fact 0.
