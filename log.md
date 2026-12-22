@@ -3187,3 +3187,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - New preview 45: clips/ishowspeed-npc-looks-like-him.json (IShowSpeed, 25.5 s). Lucia at a convenience store; chat says the clerk looks like Speed; Speed: "stop playing with me bro, it's too early in the morning." Word timings tidied (stretched filler words removed).
 - Skipped: Stormfall33 (mostly map screen), Aryssa614 (no payoff, outfit focus), Speed's game-intro replay (opening cutscene, no reaction payoff), Speed Just Chatting; others Games + Demos, Counter-Strike, Just Chatting.
 - Counts: narrated 1, reactions 15 posted + 45 awaiting approval, fact 0.
+
+## 22 Dec 08:50 (ux9)
+- 13 new clips listed. IShowSpeed GTA VI: Lucia waking up in the apartment (no payoff), Rocco carry on the ship again, and a WASTED fall off the ship deck while carrying Rocco (no audible reaction from Speed, only game dialogue; same mission as preview 39). All skipped.
+- CaseOh "finds his own cameo" is tagged Games + Demos, not GTA VI; skipped. Others: Backrooms, Just Chatting, Siege. No new previews.
+- Counts: narrated 1, reactions 15 posted + 45 awaiting approval, fact 0.
