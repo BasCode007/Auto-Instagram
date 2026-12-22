@@ -64,3 +64,4 @@ Only **Funniest Moments #1** now. The others are saved for later; on 25 Nov (rem
 - Use: narrated "Did you know Niko Bellic is in GTA 6?" story Short (full layout, crop the facecam at right, brighten). Only claim what the subtitles show: a character named Niko appears and threatens Giorgio. Don't claim why or where unless another clip shows it.
 
 - 22 Dec, IShowSpeed Twitch clip AggressiveSlipperyMoonTF2John-2nvfWua5IqI468bB (GTA VI, night boat chase mission): helicopter shot down over the bridge at clip 0:07-0:09, explosion, boat escape. Good action b-roll; no streamer reaction (game dialogue only).
+- 22 Dec, chiblee Twitch clip BitterSourPicklesTF2John-PuyH_kKGLDXEoNiQ (GTA VI): Lucia rides a yellow scooter with Jason on the back, rear-ends a van on the highway (clip 0:07-0:09), both thrown; Lucia gets back on and Jason is left behind. Good crash/physics b-roll; no facecam or streamer reaction.

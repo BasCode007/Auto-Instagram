@@ -3239,3 +3239,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 11 new clips listed. GTA VI-tagged: DarkViperAU (camera-only talk about killing NPCs, off-game), Arckon (waiting screen + chat), IShowSpeed "demo2" (heist-planning cutscene, dialogue only). All skipped.
 - Others: IRL, Just Chatting, Siege, Counter-Strike. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 22 Dec 18:50 (uz0)
+- 19 new clips listed. GTA VI: chiblee "Jason you ok?" scooter crash into a van (no facecam, no reaction; logged to research/longform.md as crash b-roll). ControCalcio__ (Italian). No new previews.
+- Others: Just Chatting, Siege, Counter-Strike, Fortnite.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
