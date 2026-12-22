@@ -389,6 +389,8 @@ def write_ass(words, path: Path, y: int, size: int = 80,
         txt = _clean_word(w[0])
         if not txt:
             continue
+        if MUTE_RE.match(re.sub(r"[^a-z]", "", w[0].lower())):
+            continue                 # muted swear: keep it off screen too (owner rule)
         if txt[0] in "-'" and cur:   # Whisper splits "pull-ups" / "y'all" into two tokens
             cur[-1] = (cur[-1][0] + txt, cur[-1][1], w[2])
             continue

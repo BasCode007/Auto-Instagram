@@ -3192,3 +3192,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 13 new clips listed. IShowSpeed GTA VI: Lucia waking up in the apartment (no payoff), Rocco carry on the ship again, and a WASTED fall off the ship deck while carrying Rocco (no audible reaction from Speed, only game dialogue; same mission as preview 39). All skipped.
 - CaseOh "finds his own cameo" is tagged Games + Demos, not GTA VI; skipped. Others: Backrooms, Just Chatting, Siege. No new previews.
 - Counts: narrated 1, reactions 15 posted + 45 awaiting approval, fact 0.
+
+## 22 Dec 09:50 (uy0)
+- New preview 46: clips/vinesauce-scooter-launch-wasted.json (Vinesauce, 18 s). Steps off an e-scooter, physics launches the character high over the city onto a rooftop, WASTED; "Ugh! No! No, f-" with two swears muted.
+- tools/make_clip.py: muted swear words are now also left out of burned-in captions (owner rule: no on-screen swear text). Earlier renders showed them asterisked.
+- Skipped: fuslie map-screen/elevator clip (no payoff), fuslie Jason/Lucia watch-deal cutscene (dialogue only), Speed Just Chatting/IRL/Fortnite; others Just Chatting, Siege.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.

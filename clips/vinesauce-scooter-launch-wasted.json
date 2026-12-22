@@ -1,0 +1,67 @@
+{
+ "id": "vinesauce-scooter-launch-wasted",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/1395751970__TubularHandsomeMeatloafWTRuck-gx7peEsxcGOwT31c.mp4",
+ "source_url": "https://www.twitch.tv/vinesauce/clip/TubularHandsomeMeatloafWTRuck-gx7peEsxcGOwT31c",
+ "creator": "vinesauce",
+ "hook": "SHE GOT OFF THE SCOOTER AND LAUNCHED INTO THE SKY...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 9.0,
+   "end": 27.0,
+   "x": 0.5
+  }
+ ],
+ "facecam": [
+  0.017,
+  0.555,
+  0.156,
+  0.2
+ ],
+ "burn_captions": true,
+ "words": [
+  [
+   " ugh!",
+   17.5,
+   18.0
+  ],
+  [
+   " no!",
+   18.8,
+   19.3
+  ],
+  [
+   " no,",
+   20.0,
+   20.4
+  ],
+  [
+   " fuck!",
+   20.5,
+   20.9
+  ],
+  [
+   " fuck!",
+   21.6,
+   22.1
+  ]
+ ],
+ "cover_at": 7,
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "notes": "Streamer: Vinesauce (twitch.tv/vinesauce). GTA VI clip 22 Dec: player steps off an e-scooter, gets launched high over the city, lands on a rooftop, WASTED. Reaction 'Ugh! No! No, f-!' (two swears muted). No burned-in stream captions (on-screen text is game subtitles).",
+ "captions": {
+  "instagram": "Got off the scooter and GTA 6 sent her to space \ud83d\ude80\nHas GTA 6 physics ever done this to you? \ud83d\ude2d\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Glitch #GTA6Funny #Vinesauce",
+  "tiktok": "",
+  "youtube_title": "GTA 6 Scooter Launched Her Into The Sky \ud83d\ude2d #GTA6",
+  "youtube_shorts": "Got off the scooter and GTA 6 sent her flying over the city.\nHas GTA 6 physics ever done this to you? \ud83d\ude2d\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Glitch #GTA6Funny #Vinesauce #Shorts"
+ }
+}
