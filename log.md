@@ -3264,3 +3264,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 24 new clips listed. GTA VI: schpood "HOLYY" (Takis sponsor read over the pause menu = ad slate), IShowSpeed "gta 6" (silent yacht cruise), IShowSpeed "Its not even ready yet" (apartment walk + map, no payoff), DinIceTea and MAKAR_FUN (Russian). All skipped.
 - Others: Just Chatting, chess, IRL, xQc on another game. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 22 Dec 23:50 (uz6)
+- 28 new clips listed. GTA VI: Jacque "GTA CH 3" (mission dialogue while driving, contains a swear, only a quiet "oh damn" reaction), Chloe__IRL "Commercial, first try" (dark railway crossing, nothing happens before a restart). Both skipped.
+- Others: Just Chatting, IRL, Siege. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
