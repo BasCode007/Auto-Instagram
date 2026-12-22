@@ -3214,3 +3214,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 14 new clips listed. IShowSpeed: 7 clips of one night sniper-scope mission on a ship (dark scope view, game dialogue, no clear Speed reaction) and a dialogue cutscene. All skipped. HerrBergmann (German) skipped. Others: Just Chatting, Counter-Strike.
 - Credits used 22 Dec: 10 (user_videos 5, trending 5).
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 22 Dec 13:50 (uy5)
+- 13 new clips listed. IShowSpeed GTA VI: two more Rocco ship-mission clips (stealth knockout and Rocco carry), repeats. Skipped.
+- Others: Backrooms, The Game Awards, Just Chatting, Siege. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
