@@ -3160,3 +3160,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 30 new clips listed. Only GTA VI one: KandiCabri "Lucia irrécupérable" (French). Skipped.
 - Others: Just Chatting, chess, Counter-Strike, Minecraft, Fortnite. No new previews.
 - Counts: narrated 1, reactions 15 posted + 44 awaiting approval, fact 0.
+
+## 22 Dec 03:50 (ux4)
+- Container looked restarted (new OS build); scratchpad tools, repo and the 18 rendered previews were intact.
+- 30 new clips listed. GTA VI category: fuslie "Lenny can't be bought" (actually Counter-Strike footage), BruceDropEmOff "yooooo" (BDSM-style red room, sexual content), Nyusza 15 s street walk with no payoff or facecam. All skipped.
+- Others: Counter-Strike, Just Chatting, Fortnite. No new previews.
+- Counts: narrated 1, reactions 15 posted + 44 awaiting approval, fact 0.
