@@ -3166,3 +3166,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 30 new clips listed. GTA VI category: fuslie "Lenny can't be bought" (actually Counter-Strike footage), BruceDropEmOff "yooooo" (BDSM-style red room, sexual content), Nyusza 15 s street walk with no payoff or facecam. All skipped.
 - Others: Counter-Strike, Just Chatting, Fortnite. No new previews.
 - Counts: narrated 1, reactions 15 posted + 44 awaiting approval, fact 0.
+
+## 22 Dec 04:50 (ux5)
+- 25 new clips listed. GTA VI: hankstergirl "THE BIKERS" (14 s dark night drive, payoff not visible), IShowSpeed "cant believe what just happened" (Rocco ship mission again, repeat), Sabaku_no_Sutoriimaa (non-English, plain buggy driving), fuslie "take our clothes off" (suggestive title, skipped). All skipped.
+- Others: Counter-Strike, Just Chatting, Siege, Sea of Thieves-style ship clips from Peanut, xQc gambling "MAX WIN" (ad/gambling). No new previews.
+- Counts: narrated 1, reactions 15 posted + 44 awaiting approval, fact 0.
