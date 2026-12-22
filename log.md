@@ -3176,3 +3176,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 16 new clips listed. Only GTA VI one: Roier (Spanish). Skipped.
 - Others: Just Chatting, IRL, Counter-Strike, Siege. No new previews.
 - Counts: narrated 1, reactions 15 posted + 44 awaiting approval, fact 0.
+
+## 22 Dec 06:50 (ux7)
+- 17 new clips listed. IShowSpeed GTA VI (stream title "GTA 6 FINALE LAST MISSION 90%"): supercar showroom walkaround (no payoff), dark stealth section ending "FAILED" (too dark), Rocco carry again (repeat). juansguarnizo (Spanish). All skipped.
+- Note for story material: Speed reached the GTA 6 final mission on 22 Dec; watch for finale clips in the next rounds (claim only what is shown).
+- Others: IRL, Games + Demos, Siege, Just Chatting. No new previews.
+- Counts: narrated 1, reactions 15 posted + 44 awaiting approval, fact 0.
