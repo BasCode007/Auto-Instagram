@@ -3244,3 +3244,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 19 new clips listed. GTA VI: chiblee "Jason you ok?" scooter crash into a van (no facecam, no reaction; logged to research/longform.md as crash b-roll). ControCalcio__ (Italian). No new previews.
 - Others: Just Chatting, Siege, Counter-Strike, Fortnite.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 22 Dec 19:50 (uz1)
+- 11 new clips listed. GTA VI: hanner "the seagull incident" (killing seagulls = animal harm, thong outfit, sub-gifting talk). Skipped. MAKAR_FUN (Russian) skipped.
+- Others: Just Chatting, Siege. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
