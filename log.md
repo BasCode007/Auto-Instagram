@@ -3208,3 +3208,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 9 new clips listed. IShowSpeed GTA VI: night boat chase, helicopter shot down (clip 0:07-0:09). No reaction from Speed, only game dialogue; logged to research/longform.md as b-roll, no preview. Gawedziarz_ (Polish) skipped.
 - Others: Just Chatting, Siege, Counter-Strike. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 22 Dec 12:50 (uy3)
+- Trends check done (vidiq_trending_videos, 5 credits; research/trends.md updated): GTA 6 vs GTA 5 comparisons and physics Shorts lead; a "never save Fitzroy" story-choice Short is rising.
+- 14 new clips listed. IShowSpeed: 7 clips of one night sniper-scope mission on a ship (dark scope view, game dialogue, no clear Speed reaction) and a dialogue cutscene. All skipped. HerrBergmann (German) skipped. Others: Just Chatting, Counter-Strike.
+- Credits used 22 Dec: 10 (user_videos 5, trending 5).
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.

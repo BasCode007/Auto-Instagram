@@ -302,3 +302,11 @@ Takeaways for us:
 - Story/emotion: "SADDEST MOMENT IN GTA 6..." (Johnny GTA, 12 s, 28K in 10 h); "Playing GTA 6 as Tomas..." (26 s, 31K on a 2.4K-sub channel).
 - Wanted-level discovery: "He Escaped 6 Stars in GTA 6" (Grand Theft Lore, 30 s, 20K on 475 subs) - small channels can break out with discovery hooks.
 - Takeaways for us: physics/crash clips (our previews 33, 37, 38) fit the physics trend; a narrated "saddest moment" or "ending explained" story Short fits the story trend; 9-30 s is the sweet spot.
+
+## 22 Dec 2026 (vidiq_trending_videos, Shorts, "GTA 6", English, recent views/hour, published after 19 Dec)
+- GTA 6 vs GTA 5 comparisons still lead: "Physics Comparison: GTA 6 VS GTA 5" (Game Forensics, 27 s, 1.38M views, ~32.5k vph), "GTA 6 vs GTA 5 - Details Comparison" (Heist Heroes, 14 s, 550k), "Tire Logic: GTA 6 VS GTA 5" (12 s), "GTA 6 VS GTA 5" (Diegolincraft, 11 s), "GTA 6 needs to learn from GTA 5" (18 s, 372k, 756 comments). New: "GTA 6 vs GTA 4" variant.
+- "GTA 6 Aura" edit (Zod Edits, 15 s, 7.0M views, 30k comments): aura/edit memes, other pages' edits, not for us.
+- "GTA 6 Expectations VS Reality" (NicsNite, 24 s, 1.2M, 2.8% engagement): expectations-vs-reality format works for big channels.
+- Story: "NEVER SAVE FITZROY IN GTA 6" (WBX, 61 s, 437k, 2.4% engagement): a story-choice warning Short; storyline-choice angle is growing.
+- Physics Shorts steady ("GTA 6 Physics", RPM GAMING, 14-16 s, ~1-1.6k vph) and "WTF GTA 6" fails (25 s).
+- Takeaways: (1) our physics clips (e.g. preview 46 scooter launch, 43 ATV, 44 roof jump) fit the physics trend; (2) a narrated "story choice" Short (only with real footage of the choice) fits the Fitzroy trend; (3) GTA 5 vs GTA 6 comparisons remain the top format but need our own GTA 5 footage, which we don't have.
