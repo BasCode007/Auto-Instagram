@@ -3254,3 +3254,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 16 new clips listed. IShowSpeed GTA VI: two supercar-showroom clips (picking a car with chat, a short drive; no payoff, similar to the 06:50 showroom clip). EpicVoyages "One less beak to worry about" (bird killing = animal harm). All skipped.
 - Others: IRL, Just Chatting, WE'RE ALL IN!, Siege. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 22 Dec 21:50 (uz4)
+- 21 new clips listed. GTA VI: SnapsCube "RIP bunny" (animal harm), forz9r and DinIceTea (Russian), IShowSpeed "car 1" (same showroom car-picking as earlier clips, repeat). All skipped.
+- Others: Just Chatting, Siege, IRL. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
