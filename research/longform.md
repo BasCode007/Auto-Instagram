@@ -62,3 +62,5 @@ Only **Funniest Moments #1** now. The others are saved for later; on 25 Nov (rem
 - Source: Twitch clip stormfall33/clip/CuriousTrustworthyBananaBrainSlug-hQRpOVIqOYj2RT19 (30 s, GTA VI category), local media/raw/twitch-clips/*CuriousTrustworthyBanana*.mp4.
 - 0-21 s: cutscene; subtitles label the speaker "Niko". He holds a shotgun over a shirtless man ("One more chance, Giorgio. I don't have to tell you what happens next."), then "See you around, tough guy." 24-29 s: Giorgio swears in the subtitles (on-screen text, keep out).
 - Use: narrated "Did you know Niko Bellic is in GTA 6?" story Short (full layout, crop the facecam at right, brighten). Only claim what the subtitles show: a character named Niko appears and threatens Giorgio. Don't claim why or where unless another clip shows it.
+
+- 22 Dec, IShowSpeed Twitch clip AggressiveSlipperyMoonTF2John-2nvfWua5IqI468bB (GTA VI, night boat chase mission): helicopter shot down over the bridge at clip 0:07-0:09, explosion, boat escape. Good action b-roll; no streamer reaction (game dialogue only).

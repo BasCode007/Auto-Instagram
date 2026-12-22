@@ -3203,3 +3203,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 6 new clips listed. Only GTA VI-tagged one: AngelMelly, camera-only singing, no gameplay. Skipped.
 - Others: Games + Demos, Counter-Strike, Just Chatting. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 22 Dec 11:50 (uy2)
+- 9 new clips listed. IShowSpeed GTA VI: night boat chase, helicopter shot down (clip 0:07-0:09). No reaction from Speed, only game dialogue; logged to research/longform.md as b-roll, no preview. Gawedziarz_ (Polish) skipped.
+- Others: Just Chatting, Siege, Counter-Strike. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
