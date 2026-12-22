@@ -3229,3 +3229,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 11 new clips listed. Only GTA VI one: IShowSpeed "pick rocco" (Rocco ship mission again, repeat). Skipped.
 - Others: Backrooms, Just Chatting, Counter-Strike. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 22 Dec 16:50 (uy8)
+- 12 new clips listed. IShowSpeed "street fight", "robbed store", "wtf is with jamal" are IRL (real world, not GTA). Skipped. Speed GTA VI "Its not even ready yet": apartment walkaround and map screen, no payoff. Skipped.
+- Aryssa614 "not getting laid" (title innuendo, no payoff) and MasterSnakou (French) skipped. Others: Siege, Counter-Strike, WE'RE ALL IN!. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
