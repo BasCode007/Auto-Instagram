@@ -3367,3 +3367,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 9 new clips listed. GTA VI: carmen "What just happened?!" (747 nosedive + parachute bail-out; skipped as a reaction: Razer sponsor overlays = ad slate, and a low-cut top on camera; logged as b-roll in research/longform.md). IShowSpeed "gta" (heist-briefing cutscene, no reaction), skipped.
 - Others: IRL, Zelda, Fortnite, Just Chatting. No new previews.
 - Counts: narrated 1, reactions 15 posted + 47 awaiting approval, fact 0.
+
+## 23 Dec 20:50 (vb7)
+- 14 new clips listed. GTA VI category: dark_yosip (Japanese), andersonjph "Welcome to Leonida" (plain highway drive, no facecam or payoff), Stokes "WOKESSSS" (real-world photo on screen, off-game), Elina "grindset" (dark interior, real-person reference, drug joke, swear). All skipped.
+- Others: Goose Goose Duck (TheBurntPeanut), Just Chatting, Fortnite, Siege. No new previews.
+- Counts: narrated 1, reactions 15 posted + 47 awaiting approval, fact 0.
