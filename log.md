@@ -3377,3 +3377,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 30 new clips listed (mostly Just Chatting: Lacy + Clix TapCap event, Kai, JasonTheWeen). GTA VI: three IShowSpeed clips, all night cutscenes or walking (rooftop deal and helicopter hostage scene, briefcase drop, walking while ranting about a chat insult). Skipped: dark, cutscene dialogue, off-game talk, swears.
 - No new previews.
 - Counts: narrated 1, reactions 15 posted + 47 awaiting approval, fact 0.
+
+## 23 Dec 22:50 (vb9)
+- 30 new clips listed. GTA VI: TvgNobrega x2 (Portuguese), Staryuuki (Spanish), Acie "Papa Audacity down" (long idle start, then a mission carry; little payoff), two IShowSpeed clips (dark red-lit nightclub cutscenes, heavy swearing, a shirtless bed scene). All skipped.
+- Others: Just Chatting (Lacy/Clix, Kai, JasonTheWeen), IRL, Siege. No new previews.
+- Counts: narrated 1, reactions 15 posted + 47 awaiting approval, fact 0.
