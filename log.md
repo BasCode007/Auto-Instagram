@@ -3307,3 +3307,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 23 Dec 07:50 (va4)
 - 12 new clips listed. GTA VI: IlloJuan "chatgpt furry" (Spanish), skipped. Channel clips: The Backrooms, Games + Demos, IRL, Goose Goose Duck, Just Chatting. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 23 Dec 08:50 (va5)
+- 12 new clips listed. GTA VI: IShowSpeed "is" (dark night bike ride + loading transition, then a cutscene starts with a masked figure holding an axe; "there's no way" lands as the clip ends, no payoff), m5aoi (Arabic). Both skipped.
+- Others: IRL, Just Chatting, other games. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
