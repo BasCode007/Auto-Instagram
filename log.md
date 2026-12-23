@@ -3275,3 +3275,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 20 new clips listed. GTA VI: DooleyNoted "Premature celebration" (dark pool game, reaction only in the last 9 s, with a swear), Shylily "his shoes fell off" (dark club, 19 s, weak), Chloe__IRL kiss clip (no usable speech; kiss/innuendo title). All skipped.
 - Others: Just Chatting, chess, IRL, The Game Awards. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 23 Dec 01:50 (uz8)
+- 24 new clips listed. GTA VI: WhatifJulia "Whale Explosion" (animal harm), Vinesauce "Vinny reacts to Jerma's Jason and Lucia" (reaction to another creator's content). Both skipped. IShowSpeed "ppt" is Just Chatting.
+- Others: Just Chatting, IRL, Siege, other games. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
