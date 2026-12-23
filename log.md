@@ -3348,3 +3348,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 6 new clips listed. GTA VI: IShowSpeed "speed" (night-vision stealth sneak in the dark mission series, almost no speech or reaction), skipped.
 - Others: Just Chatting, chess, Siege. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 23 Dec 16:50 (vb3)
+- 12 new clips listed. NEW PREVIEW 47: speed-mobility-scooter-busted (IShowSpeed flees a cop on a mobility scooter, knocked off, tackled, BUSTED; 21.5 s, stack layout). Speed's burned-in captions (incl. a censored swear) cropped off with zoom 1.12 / y 0; our captions on; 4 swears muted and hidden. tr.py failed on this clip, so it was transcribed with faster-whisper + VAD. Sent to owner.
+- Skipped: Speed night-vision sneak ("uu", dark, mission dialogue), Speed "sp" (carrying a body, red damage tint, no speech); nyanners "faceplant" (VTuber avatar with a revealing outfit, swears); parkenharbor "normal interaction" (swear + catfishing talk, little action). Rest Just Chatting / chess / Polish clip.
+- Counts: narrated 1, reactions 15 posted + 47 awaiting approval, fact 0.
