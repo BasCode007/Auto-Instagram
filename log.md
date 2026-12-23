@@ -3322,3 +3322,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 8 new clips listed. GTA VI: IShowSpeed "ishowspeed" (console home screen + paused menu with music = static menu), Michou "2EME FIN" (French ending footage; noted with the other two Michou ending clips: https://www.twitch.tv/michou/clip/DeadWildSpiderBrainSlug-MkIcXk8QwJ90G3Lp). Both skipped as reactions.
 - Others: other games. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 23 Dec 11:50 (va8)
+- 7 new clips listed. GTA VI: IShowSpeed "gaming" (Lucia standing by the road calling a taxi, no payoff), Michou "FIN 3" (French ending footage: https://www.twitch.tv/michou/clip/ExquisitePolitePenguinSpicyBoy-6rkVhmducqEf9OAF). Both skipped as reactions.
+- Others: IRL, Just Chatting. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
