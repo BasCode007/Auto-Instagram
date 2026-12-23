@@ -3269,3 +3269,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 28 new clips listed. GTA VI: Jacque "GTA CH 3" (mission dialogue while driving, contains a swear, only a quiet "oh damn" reaction), Chloe__IRL "Commercial, first try" (dark railway crossing, nothing happens before a restart). Both skipped.
 - Others: Just Chatting, IRL, Siege. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 23 Dec 00:50 (uz7)
+- Daily checks: vidIQ balance 2,085 credits (1,955 renewable + 130 add-on; renews 18 Jan). vidiq_user_videos (5 credits): last public Short is still 8 Dec 22:50 (nothing new posted since the 18 Dec reset). Top views: "She Got SUSPENDED From GTA 6 Uber" 7, "No Restarts in GTA 6" 6, the rest 0-3. Credits used on 23 Dec so far: 5.
+- 20 new clips listed. GTA VI: DooleyNoted "Premature celebration" (dark pool game, reaction only in the last 9 s, with a swear), Shylily "his shoes fell off" (dark club, 19 s, weak), Chloe__IRL kiss clip (no usable speech; kiss/innuendo title). All skipped.
+- Others: Just Chatting, chess, IRL, The Game Awards. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
