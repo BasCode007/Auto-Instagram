@@ -3289,3 +3289,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 30 new clips listed. GTA VI: IShowSpeed "3" (night boat ride, repeated "Who's C?" chant, no payoff, ends on the pause menu), skipped.
 - Others: Just Chatting, Fortnite, Valorant, chess, a Ludwig #AD demo stream. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 23 Dec 04:50 (va1)
+- 27 new clips listed. GTA VI: caseoh_ "gta6 cut 2 - unwritten" (fan cut over a copyrighted song, no speech, parking + cutscene), Silvervale truck crash (music over it; VTuber avatar outfit is revealing = outfit rule), MasterSnakou (French). All skipped.
+- Others: Just Chatting, Fortnite, CS, a Ludwig #AD stream. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
