@@ -3338,3 +3338,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 6 new clips listed. GTA VI: ohnePixel "back w föhn after coffee spill" (off-game talk about ad notes and a giveaway, a swear, character idle), skipped.
 - Others: Just Chatting, chess, Counter-Strike. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 23 Dec 14:50 (vb1)
+- 8 new clips listed. GTA VI: Sweet_Anita "Lucia and Jason do everything together" (dirt-bike race with crashes and a wasted ending: strong footage, but the streamer's avatar wears a low-cut top and the overlay shows a "FEET OBSERVED" counter, so it breaks the outfit rule as a reaction). Skipped as a reaction; logged as b-roll in research/longform.md.
+- Others: Just Chatting, other games. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
