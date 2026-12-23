@@ -3317,3 +3317,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 10 new clips listed. GTA VI: Michou "FIN 1" and "1ERE FIN" (French, ending footage). Skipped as reactions; noted as possible footage for the narrated "ending" Short if the owner approves that batch (https://www.twitch.tv/michou/clip/CrypticHandsomeLlamaPeteZarollTie-1eZnC98bIxcUAYmI, https://www.twitch.tv/michou/clip/HomelyAuspiciousKuduSeemsGood-tEQWl6U_QVdgopQ-).
 - Others: The Game Awards, Just Chatting, other games. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 23 Dec 10:50 (va7)
+- 8 new clips listed. GTA VI: IShowSpeed "ishowspeed" (console home screen + paused menu with music = static menu), Michou "2EME FIN" (French ending footage; noted with the other two Michou ending clips: https://www.twitch.tv/michou/clip/DeadWildSpiderBrainSlug-MkIcXk8QwJ90G3Lp). Both skipped as reactions.
+- Others: other games. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
