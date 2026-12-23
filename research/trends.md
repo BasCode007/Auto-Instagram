@@ -310,3 +310,11 @@ Takeaways for us:
 - Story: "NEVER SAVE FITZROY IN GTA 6" (WBX, 61 s, 437k, 2.4% engagement): a story-choice warning Short; storyline-choice angle is growing.
 - Physics Shorts steady ("GTA 6 Physics", RPM GAMING, 14-16 s, ~1-1.6k vph) and "WTF GTA 6" fails (25 s).
 - Takeaways: (1) our physics clips (e.g. preview 46 scooter launch, 43 ATV, 44 roof jump) fit the physics trend; (2) a narrated "story choice" Short (only with real footage of the choice) fits the Fitzroy trend; (3) GTA 5 vs GTA 6 comparisons remain the top format but need our own GTA 5 footage, which we don't have.
+
+## 23 Dec 2026 (vidiq_trending_videos, Shorts, "GTA 6", English, recent views/hour, published after 20 Dec)
+- GTA 6 vs GTA 5 comparisons still lead: "Physics Comparison" (Game Forensics) 1.81M views, 27k vph; "SUPER DETAILS COMPARISON" 1.17M; "Details Comparison" 135k; new "GTA 5 vs GTA 6 – Tire Physics" 7 s Short at 40k in under a day; ReidBoehm "GTA 5 versus GTA 6 logic" 78k in 14 h (8% engagement).
+- "GTA 6 Expectations VS Reality" (NicsNite) 1.43M, 23k vph: the format keeps growing.
+- Money-glitch Shorts are rising ("NEVER SEEN money glitch" 92k, 4.5% engagement). Unverified glitch claims break our rules, so skip the format unless we see it work in real footage.
+- Short meme/logic formats: "Police Logic" 38k, "GTA 6 #memes" 8 s at 58k, "Car Crash" 6 s at 22k with 10% engagement. Very short (6-8 s) crash/meme Shorts are getting high engagement.
+- "Coolest Ending In GTA 6" edit 240k (another page's edit; not for us, but endings content is in demand: supports the narrated ending Short).
+- Takeaway for us: reaction Shorts with crash/physics or "logic" hooks, and a narrated ending Short (owner decision pending).

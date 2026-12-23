@@ -3327,3 +3327,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 7 new clips listed. GTA VI: IShowSpeed "gaming" (Lucia standing by the road calling a taxi, no payoff), Michou "FIN 3" (French ending footage: https://www.twitch.tv/michou/clip/ExquisitePolitePenguinSpicyBoy-6rkVhmducqEf9OAF). Both skipped as reactions.
 - Others: IRL, Just Chatting. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 23 Dec 12:50 (va9)
+- Daily trends check done (vidiq_trending_videos, 5 credits); research/trends.md updated. GTA 5 vs 6 comparisons and Expectations vs Reality still lead; very short crash/meme Shorts have high engagement; ending content is in demand. Credits used on 23 Dec: 10.
+- 11 new clips listed. GTA VI: ohnePixel is now playing GTA VI; "lucias face close up" zooms on an NPC in a revealing leopard outfit (outfit rule), skipped. IShowSpeed "g g" (mission briefing dialogue + helicopter takeoff, a swear, little reaction), skipped.
+- Others: Counter-Strike, IRL, Just Chatting. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
