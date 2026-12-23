@@ -3298,3 +3298,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 23 Dec 05:50 (va2)
 - 24 new clips listed, none GTA VI (no new category clips; channel clips are Just Chatting, The Backrooms, chess, other games). No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 23 Dec 06:50 (va3)
+- 21 new clips listed. GTA VI: IShowSpeed "car2" (same clipper and showroom car-picking series as "car 1", repeat), skipped. TheBurntPeanut is on Goose Goose Duck.
+- Others: Just Chatting, Siege, other games. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
