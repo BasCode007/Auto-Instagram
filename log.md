@@ -3372,3 +3372,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 14 new clips listed. GTA VI category: dark_yosip (Japanese), andersonjph "Welcome to Leonida" (plain highway drive, no facecam or payoff), Stokes "WOKESSSS" (real-world photo on screen, off-game), Elina "grindset" (dark interior, real-person reference, drug joke, swear). All skipped.
 - Others: Goose Goose Duck (TheBurntPeanut), Just Chatting, Fortnite, Siege. No new previews.
 - Counts: narrated 1, reactions 15 posted + 47 awaiting approval, fact 0.
+
+## 23 Dec 21:50 (vb8)
+- 30 new clips listed (mostly Just Chatting: Lacy + Clix TapCap event, Kai, JasonTheWeen). GTA VI: three IShowSpeed clips, all night cutscenes or walking (rooftop deal and helicopter hostage scene, briefcase drop, walking while ranting about a chat insult). Skipped: dark, cutscene dialogue, off-game talk, swears.
+- No new previews.
+- Counts: narrated 1, reactions 15 posted + 47 awaiting approval, fact 0.
