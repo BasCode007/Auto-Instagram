@@ -3343,3 +3343,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 8 new clips listed. GTA VI: Sweet_Anita "Lucia and Jason do everything together" (dirt-bike race with crashes and a wasted ending: strong footage, but the streamer's avatar wears a low-cut top and the overlay shows a "FEET OBSERVED" counter, so it breaks the outfit rule as a reaction). Skipped as a reaction; logged as b-roll in research/longform.md.
 - Others: Just Chatting, other games. No new previews.
 - Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
+
+## 23 Dec 15:50 (vb2)
+- 6 new clips listed. GTA VI: IShowSpeed "speed" (night-vision stealth sneak in the dark mission series, almost no speech or reaction), skipped.
+- Others: Just Chatting, chess, Siege. No new previews.
+- Counts: narrated 1, reactions 15 posted + 46 awaiting approval, fact 0.
