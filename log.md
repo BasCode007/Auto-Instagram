@@ -3358,3 +3358,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 10 new clips listed. GTA VI: ohnePixel jewelry-store robbery (no speech or reaction; logged as b-roll), two dark ohnePixel cutscenes (dialogue, a swear, no reaction), IShowSpeed "i show speed" (same scooter bust as preview 47, repeat). All skipped.
 - Others: Zelda, IRL, Siege, Just Chatting. No new previews.
 - Counts: narrated 1, reactions 15 posted + 47 awaiting approval, fact 0.
+
+## 23 Dec 18:50 (vb6)
+- 15 new clips listed. Only GTA VI one: AntoineDaniel "COASSÉ" (French, non-English), skipped. Others: Just Chatting, IRL, Counter-Strike, Games + Demos. No new previews.
+- Counts: narrated 1, reactions 15 posted + 47 awaiting approval, fact 0.
