@@ -3403,3 +3403,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 30 new clips listed. NEW PREVIEW 48: vinesauce-first-parachute-wasted (Vinesauce grabs a parachute on a night rooftop, "I don't think I've ever parachuted in this game. How do you do it?", jumps, WASTED; 18.8 s, stack layout, inventory menu cut, no swears). tr.py failed again; transcribed with faster-whisper + VAD. Sent to owner.
 - Skipped: Staryuuki x2 (Spanish); the rest Just Chatting (JasonTheWeen, Kai, Lacy/Clix TapCap store), chess, Deadlock, VEIN.
 - Counts: narrated 1, reactions 15 posted + 48 awaiting approval, fact 0.
+
+## 24 Dec 03:50 (vc4)
+- 20 new clips listed. GTA VI: Vinesauce "Car's Haunted" (dark parking lot, trunk opens, no reaction lines, payoff unclear), TvgNobrega (Portuguese). Both skipped.
+- Others: Games + Demos, Just Chatting, chess. No new previews.
+- Counts: narrated 1, reactions 15 posted + 48 awaiting approval, fact 0.
