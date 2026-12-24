@@ -3463,3 +3463,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 24 Dec 16:50 (vd8)
 - 10 new clips listed. GTA VI: parkenharbor "LUCIA WHY?" (dark night street, police car, LUCIA DIED wasted; the action is unclear on a phone and the only reaction line comes after a loading screen; skipped), Samwitch "wrestling match" (sexual mission scene; banned, skipped), TvgNobrega (Portuguese), Elquaria (German). Others: Games + Demos, Just Chatting, VEIN. No new previews.
 - Counts: narrated 1, reactions 15 posted + 50 awaiting approval, fact 0.
+
+## 24 Dec 17:50 (vd9)
+- 20 new clips listed. NEW PREVIEW 51: nolz-helicopter-drift-wasted (NolzWanted, GTA VI category top clip: "You ever see someone drift a helicopter before? You better see one right now", spins into a rooftop, "My helicopter!", WASTED; 23.5 s, stack layout, stream captions cropped with zoom 1.12, no swears). Sent to owner.
+- Skipped: ohnePixel AntediluvianWimpySpindle (GTA VI road-rage, nearly every line a swear, bikini NPC in frame), xQc RenownedWittyMilk (GTA VI quad bike through cows, hardly any reaction), orakeloli (Danish); the rest Speed IRL, Lacy/Kai Just Chatting, Loserfruit Game Awards, CS2, Tetris.
+- Counts: narrated 1, reactions 15 posted + 51 awaiting approval, fact 0.
