@@ -3438,3 +3438,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 24 Dec 10:50 (vd2)
 - 12 new clips listed, none in the GTA VI category list. Spot checks: Just Chatting, Fortnite; Speed "falls off his bike in new york" has no category (IRL). No new previews.
 - Counts: narrated 1, reactions 15 posted + 50 awaiting approval, fact 0.
+
+## 24 Dec 11:50 (vd3)
+- 9 new clips listed. GTA VI: CaseOh "LULU GOT SHOCKED" (dark warehouse shootout, unclear payoff, almost no reaction speech; skipped), dark_yosip (Japanese). Others: VEIN, Just Chatting, Speed IRL. No new previews.
+- Counts: narrated 1, reactions 15 posted + 50 awaiting approval, fact 0.
