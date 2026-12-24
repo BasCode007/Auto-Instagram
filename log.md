@@ -3434,3 +3434,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 8 new clips listed. NEW PREVIEW 50: speed-shot-swimming-wasted (IShowSpeed "Speed on GTA VI": shot at while swimming underwater, "they're like properly shooting at me bro, this is bad, nah I'm done", climbs onto a boat, WASTED; 21 s, stack layout, stream captions cropped with zoom 1.12, no swears). Sent to owner.
 - Skipped: TvgNobrega (Portuguese), Speed "dele ali vs speed" (IRL football), Kai/JasonTheWeen/CaseOh Just Chatting.
 - Counts: narrated 1, reactions 15 posted + 50 awaiting approval, fact 0.
+
+## 24 Dec 10:50 (vd2)
+- 12 new clips listed, none in the GTA VI category list. Spot checks: Just Chatting, Fortnite; Speed "falls off his bike in new york" has no category (IRL). No new previews.
+- Counts: narrated 1, reactions 15 posted + 50 awaiting approval, fact 0.
