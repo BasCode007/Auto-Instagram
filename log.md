@@ -3451,3 +3451,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 24 Dec 13:50 (vd5)
 - 7 new clips listed, none GTA VI (Games + Demos, Just Chatting, Speed IRL, card packs, xQc react). No new previews.
 - Counts: narrated 1, reactions 15 posted + 50 awaiting approval, fact 0.
+
+## 24 Dec 14:50 (vd6)
+- 11 new clips listed. GTA VI: DarkViperAU "wrong way around" (taxi skip-journey fade, chat talk, no payoff; skipped), orakeloli (Danish). Others: Speed IRL (Bahamas, Saint Lucia), Lacy/Clix Just Chatting, xQc, Ludwig. No new previews.
+- Counts: narrated 1, reactions 15 posted + 50 awaiting approval, fact 0.
