@@ -3472,3 +3472,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 24 Dec 18:50 (ve1)
 - 16 new clips listed. GTA VI: Elquaria (German), TvgNobrega (Portuguese). Spot checks: Just Chatting, Counter-Strike. No new previews.
 - Counts: narrated 1, reactions 15 posted + 51 awaiting approval, fact 0.
+
+## 24 Dec 19:50 (ve2)
+- 15 new clips listed. GTA VI: Marzzzzy "Rough landing" (helicopter crash onto a roof, WASTED; same idea as preview 51 today and almost no reaction speech; skipped), Vinesauce "Biking in the bathroom" (dim bathroom, no payoff; skipped), salomelons "Outfit xmas check" (outfit clip; skipped), GameNem (Arabic). Others: Minecraft, Just Chatting. No new previews.
+- Counts: narrated 1, reactions 15 posted + 51 awaiting approval, fact 0.
