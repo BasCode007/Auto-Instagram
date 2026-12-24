@@ -3412,3 +3412,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 24 Dec 04:50 (vc5)
 - 22 new clips listed. GTA VI: TvgNobrega only (Portuguese), skipped. Others: Counter-Strike, Goose Goose Duck, Just Chatting, chess, Siege. No new previews.
 - Counts: narrated 1, reactions 15 posted + 48 awaiting approval, fact 0.
+
+## 24 Dec 05:50 (vc6)
+- 29 new clips listed, none in the GTA VI category list. Category check found CaseOh VastSavageWheel is GTA VI. NEW PREVIEW 49: caseoh-bike-backflip-fail (bike up a giant waterfront ramp, "I'ma commit to a backflip", wipes out; "Jason, how did you not get more air than that, dude?"; 22.9 s, stack layout, stream captions cropped with zoom 1.12, no swears). Sent to owner.
+- Others: Just Chatting (xQc, Ron, Kai, Lacy/Clix, JasonTheWeen), VEIN, Siege, chess.
+- Counts: narrated 1, reactions 15 posted + 49 awaiting approval, fact 0.
