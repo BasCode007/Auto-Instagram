@@ -3476,3 +3476,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 24 Dec 19:50 (ve2)
 - 15 new clips listed. GTA VI: Marzzzzy "Rough landing" (helicopter crash onto a roof, WASTED; same idea as preview 51 today and almost no reaction speech; skipped), Vinesauce "Biking in the bathroom" (dim bathroom, no payoff; skipped), salomelons "Outfit xmas check" (outfit clip; skipped), GameNem (Arabic). Others: Minecraft, Just Chatting. No new previews.
 - Counts: narrated 1, reactions 15 posted + 51 awaiting approval, fact 0.
+
+## 24 Dec 20:50 (ve3)
+- 17 new clips listed. GTA VI category: only Elquaria (German). Spot checks: Kai, xQc, Lacy Just Chatting; Jynxzi Rainbow Six; CaseOh Games + Demos. No new previews.
+- Counts: narrated 1, reactions 15 posted + 51 awaiting approval, fact 0.
