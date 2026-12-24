@@ -3484,3 +3484,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 24 Dec 21:50 (ve4)
 - 30 new clips listed. GTA VI: Nexzou "i am a really good driver" (17 s of plain driving, then a pause menu; no payoff; skipped), nyanners "santa on a shelf" (VTuber avatar, not gameplay; skipped). Kai "GUN EXPLODES ON KAI" and xQc checked: Just Chatting. Rest Lacy/Clix IRL, Jynxzi, Jason, Ronaldo off-game. No new previews.
 - Counts: narrated 1, reactions 15 posted + 51 awaiting approval, fact 0.
+
+## 24 Dec 22:50 (ve5)
+- 30 new clips listed. GTA VI: LuckyChamu "Why is Lucia outside?" (the whole clip is a blurred pause-menu screen with the streamer ranting; static menu plus a drug line; skipped), orakeloli (Danish), IlloJuan (Spanish), dark_yosip (Japanese). xQc/Ronaldo spot checks: Just Chatting. Rest Jason, Jynxzi, Lacy IRL. No new previews.
+- Counts: narrated 1, reactions 15 posted + 51 awaiting approval, fact 0.
