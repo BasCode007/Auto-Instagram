@@ -3398,3 +3398,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 24 Dec 01:50 (vc2)
 - 30 new clips listed, none in the GTA VI category list; spot-checked ones are Just Chatting (StableRonaldo, Kai, Lacy/Clix, JasonTheWeen), chess, VEIN (TheBurntPeanut). No new previews.
 - Counts: narrated 1, reactions 15 posted + 47 awaiting approval, fact 0.
+
+## 24 Dec 02:50 (vc3)
+- 30 new clips listed. NEW PREVIEW 48: vinesauce-first-parachute-wasted (Vinesauce grabs a parachute on a night rooftop, "I don't think I've ever parachuted in this game. How do you do it?", jumps, WASTED; 18.8 s, stack layout, inventory menu cut, no swears). tr.py failed again; transcribed with faster-whisper + VAD. Sent to owner.
+- Skipped: Staryuuki x2 (Spanish); the rest Just Chatting (JasonTheWeen, Kai, Lacy/Clix TapCap store), chess, Deadlock, VEIN.
+- Counts: narrated 1, reactions 15 posted + 48 awaiting approval, fact 0.
