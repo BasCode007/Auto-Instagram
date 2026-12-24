@@ -3429,3 +3429,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 24 Dec 08:50 (vc9)
 - 24 new clips listed. GTA VI: PaigeTheWitch "Drop And Roll" (Razer sponsor overlay all through = ad slate, skipped), Fibii x2 (German), Mads_Frandsen (Danish, vomit stream). Speed clips have no category (IRL). Others: Backrooms, Just Chatting. No new previews.
 - Counts: narrated 1, reactions 15 posted + 49 awaiting approval, fact 0.
+
+## 24 Dec 09:50 (vd1)
+- 8 new clips listed. NEW PREVIEW 50: speed-shot-swimming-wasted (IShowSpeed "Speed on GTA VI": shot at while swimming underwater, "they're like properly shooting at me bro, this is bad, nah I'm done", climbs onto a boat, WASTED; 21 s, stack layout, stream captions cropped with zoom 1.12, no swears). Sent to owner.
+- Skipped: TvgNobrega (Portuguese), Speed "dele ali vs speed" (IRL football), Kai/JasonTheWeen/CaseOh Just Chatting.
+- Counts: narrated 1, reactions 15 posted + 50 awaiting approval, fact 0.
