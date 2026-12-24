@@ -3455,3 +3455,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 24 Dec 14:50 (vd6)
 - 11 new clips listed. GTA VI: DarkViperAU "wrong way around" (taxi skip-journey fade, chat talk, no payoff; skipped), orakeloli (Danish). Others: Speed IRL (Bahamas, Saint Lucia), Lacy/Clix Just Chatting, xQc, Ludwig. No new previews.
 - Counts: narrated 1, reactions 15 posted + 50 awaiting approval, fact 0.
+
+## 24 Dec 15:50 (vd7)
+- 11 new clips listed, none in the GTA VI category list. Category check: CaseOh HelplessSpookyCrab is GTA VI (mission bike chase through a construction zone, "this is wet concrete... no way"); no clear payoff, skipped. Others: VEIN, Just Chatting, Speed IRL, Lacy IRL (Ferrari). No new previews.
+- Counts: narrated 1, reactions 15 posted + 50 awaiting approval, fact 0.
