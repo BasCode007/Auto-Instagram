@@ -3421,3 +3421,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 24 Dec 06:50 (vc7)
 - 24 new clips listed. GTA VI: TUSOVED only (Russian), skipped. Spot checks: VEIN, Fleshbound, I'm Only Sleeping, Just Chatting. No new previews.
 - Counts: narrated 1, reactions 15 posted + 49 awaiting approval, fact 0.
+
+## 24 Dec 07:50 (vc8)
+- 14 new clips listed. GTA VI: dark_yosip only (Japanese), skipped. Spot checks: Just Chatting, The Backrooms: Threshold; Speed "ghostface at the window" has no category (not GTA). No new previews.
+- Counts: narrated 1, reactions 15 posted + 49 awaiting approval, fact 0.
