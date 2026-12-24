@@ -3425,3 +3425,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 24 Dec 07:50 (vc8)
 - 14 new clips listed. GTA VI: dark_yosip only (Japanese), skipped. Spot checks: Just Chatting, The Backrooms: Threshold; Speed "ghostface at the window" has no category (not GTA). No new previews.
 - Counts: narrated 1, reactions 15 posted + 49 awaiting approval, fact 0.
+
+## 24 Dec 08:50 (vc9)
+- 24 new clips listed. GTA VI: PaigeTheWitch "Drop And Roll" (Razer sponsor overlay all through = ad slate, skipped), Fibii x2 (German), Mads_Frandsen (Danish, vomit stream). Speed clips have no category (IRL). Others: Backrooms, Just Chatting. No new previews.
+- Counts: narrated 1, reactions 15 posted + 49 awaiting approval, fact 0.
