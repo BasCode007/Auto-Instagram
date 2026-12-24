@@ -3388,3 +3388,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Others: IShowSpeed IRL (Grenada), Just Chatting (Lacy/Clix, Kai, JasonTheWeen, StableRonaldo), Fortnite, Deadlock. No new previews.
 - 23 Dec totals: 1 new preview (47, Speed scooter bust); vidIQ credits used 10 (user_videos + trending_videos).
 - Counts: narrated 1, reactions 15 posted + 47 awaiting approval, fact 0.
+
+## 24 Dec 00:50 (vc1) - daily checks
+- vidiq_balance (free): 2,080 credits (1,950 renewable + 130 add-on), renews 18 Jan.
+- vidiq_user_videos (5 credits): YouTube still shows the 8 Dec 22:50 Short as the latest public upload; no new uploads since (nothing approved). Views stay tiny: best "She Got SUSPENDED From GTA 6 Uber" 7, "No Restarts in GTA 6" 6, "Cyclist Wanted an APOLOGY" 3; the rest 0-3. Credits used 24 Dec: 5.
+- Round: 20 new clips listed. GTA VI category only dark_yosip (Japanese) and TvgNobrega (Portuguese), skipped. TheBurntPeanut now on VEIN; others Just Chatting / Games + Demos. No new previews.
+- Counts: narrated 1, reactions 15 posted + 47 awaiting approval, fact 0.
