@@ -3442,3 +3442,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 24 Dec 11:50 (vd3)
 - 9 new clips listed. GTA VI: CaseOh "LULU GOT SHOCKED" (dark warehouse shootout, unclear payoff, almost no reaction speech; skipped), dark_yosip (Japanese). Others: VEIN, Just Chatting, Speed IRL. No new previews.
 - Counts: narrated 1, reactions 15 posted + 50 awaiting approval, fact 0.
+
+## 24 Dec 12:50 (vd4)
+- 4 new clips listed. GTA VI: TvgNobrega (Portuguese), ElChr1sti4n (German, 5 s). Others: Ludwig, xQc song find. No new previews.
+- Trends check done (vidiq_trending_videos, 5 credits); research/trends.md updated: GTA 5 vs 6 detail comparisons lead (2.9M), "Does GTA 6 Track You?", Jason song credit, police evolution, endings edits. Credits used 24 Dec: 10.
+- Counts: narrated 1, reactions 15 posted + 50 awaiting approval, fact 0.

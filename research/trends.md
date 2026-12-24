@@ -318,3 +318,10 @@ Takeaways for us:
 - Short meme/logic formats: "Police Logic" 38k, "GTA 6 #memes" 8 s at 58k, "Car Crash" 6 s at 22k with 10% engagement. Very short (6-8 s) crash/meme Shorts are getting high engagement.
 - "Coolest Ending In GTA 6" edit 240k (another page's edit; not for us, but endings content is in demand: supports the narrated ending Short).
 - Takeaway for us: reaction Shorts with crash/physics or "logic" hooks, and a narrated ending Short (owner decision pending).
+
+## 24 Dec 12:50 UTC (vidiq_trending_videos, Shorts, "GTA 6", recentVph, since 17 Dec, 5 credits)
+- GTA 5 vs GTA 6 comparisons dominate again: "SUPER DETAILS COMPARISON" 2.9M (14 s, 34k vph), Stunt Master "GTA 6 needs to learn from GTA 5" 814k and "GTA 6 vs GTA 5" 143k in a day, "Tire Logic: GTA 6 VS GTA 5" 194k (12 s). Very short (9-18 s) detail comparisons keep winning.
+- New angles: "Does GTA 6 Track You?" (33 s, 67k in 11 h, 2.9% engagement), "GTA 6 Jason Song Credit" (story/easter-egg detail, 252k), police evolution GTA 3 -> 6 (678k), 6-star cops vs GTA 5 police.
+- Endings still pull ("GTA 6 DESERVES THIS ENDING" cinematic edit, 682k), so an ending-explained narrated Short fits.
+- Money-glitch titles still trend; still skipped (unverifiable and against our no-unverified-claims rule).
+- Takeaway for us: when footage allows, a 10-15 s "GTA 6 detail" Short (police, tires, physics) with a GTA 5 comparison line in the hook; and reaction clips with a physics/fail payoff (backflip, parachute, underwater) as in previews 48-50.
