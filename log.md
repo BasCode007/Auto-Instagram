@@ -3459,3 +3459,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 24 Dec 15:50 (vd7)
 - 11 new clips listed, none in the GTA VI category list. Category check: CaseOh HelplessSpookyCrab is GTA VI (mission bike chase through a construction zone, "this is wet concrete... no way"); no clear payoff, skipped. Others: VEIN, Just Chatting, Speed IRL, Lacy IRL (Ferrari). No new previews.
 - Counts: narrated 1, reactions 15 posted + 50 awaiting approval, fact 0.
+
+## 24 Dec 16:50 (vd8)
+- 10 new clips listed. GTA VI: parkenharbor "LUCIA WHY?" (dark night street, police car, LUCIA DIED wasted; the action is unclear on a phone and the only reaction line comes after a loading screen; skipped), Samwitch "wrestling match" (sexual mission scene; banned, skipped), TvgNobrega (Portuguese), Elquaria (German). Others: Games + Demos, Just Chatting, VEIN. No new previews.
+- Counts: narrated 1, reactions 15 posted + 50 awaiting approval, fact 0.
