@@ -3503,3 +3503,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 30 new clips listed. NEW PREVIEW 52: lunity-shark-no-no-no (Lunity, GTA VI category: night scuba dive, a shark swims at her, a long string of "no"s, escapes to a Christmas-lit boat, shark circles back, "how do I use this?"; 30.5 s, stack layout, stream captions cropped with zoom 1.12, no swears). Sent to owner.
 - Skipped (GTA VI): PrimatePaige "JUMPSCARE" (masked ambush, then 16 s on the map screen), salmmus (furry/fetish dialogue), velvetvisions "bridge" (no payoff, innuendo line), salomelons (buying from NPCs, little reaction), Carola (Spanish). Rest Speed IRL, Lacy IRL, Kai Xmas songs, Jynxzi, Jason, CaseOh, xQc, Peanut off-GTA.
 - Counts: narrated 1, reactions 15 posted + 52 awaiting approval, fact 0.
+
+## 25 Dec 02:50 (ve9)
+- 30 new clips listed. NEW PREVIEW 53: pat-trivial-highway-crash (PatStaresAt, GTA VI category top clip, 503 views: escaping cops at dusk, "We're on the open highway... this is gonna be trivial", hits roadworks barriers seconds later, car wrecked; 28.5 s, stack layout, starts at 13 s so the in-game subtitle swear stays out, zoom 1.3 crops the stream banner). Sent to owner.
+- DarkViperAU "Solving GTA 6's Mysteries" (ghost lady, unique pets/zombie cat, candy fish, abandoned cat house) is a 30 s stream-title clip; noted the topics in research/longform.md as fact-video ideas, to verify from footage before use.
+- Skipped: Xiuder_ (Italian, innuendo title); TheBurntPeanut clips are a new game ("WE'RE ALL IN!"); rest Speed IRL, Jynxzi chess, Lacy IRL, Jason, Ronaldo.
+- Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.

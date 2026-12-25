@@ -68,3 +68,6 @@ Only **Funniest Moments #1** now. The others are saved for later; on 25 Nov (rem
 - 23 Dec b-roll (no facecam use; footage only): Lucia dirt-bike race, knocked off the bike by rival cars, multiple wipeouts, ends wasted. https://www.twitch.tv/sweet_anita/clip/HonestRelievedPotatoSMOrc-zl9zRfm0LxLl64fv clip 0:14-0:32 (corner facecam + overlay must be cropped out).
 - 23 Dec b-roll: jewelry-store robbery with smash-and-grab, escape to a getaway car (no speech). https://www.twitch.tv/ohnepixel/clip/WiseCrowdedFlyFrankerZ-n46N3yqX5PMYxf-r 0:00-0:28 (facecam bottom-left, crop out).
 - 23 Dec b-roll: Jason flies a Driftair 747 into a nosedive, bails out at the last second and parachutes onto a highway verge. https://www.twitch.tv/carmen/clip/OilySullenAsparagusShazBotstix-75eys7vCOntIQpWI 0:04-0:30 (facecam + Razer sponsor overlays bottom-left/right must be cropped out; streamer audio not usable).
+
+### 25 Dec: fact-video leads (unverified)
+- DarkViperAU stream "Solving GTA 6's Mysteries" (24-25 Dec): ghost lady, unique pets + "zombie cat", human sacrifice, candy fish, abandoned cat house. Leads only; each needs real GTA 6 footage before a "did you know" Short.
