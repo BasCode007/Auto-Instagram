@@ -3558,3 +3558,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 25 Dec 14:50 (vg3)
 - 8 new clips listed. GTA VI: izzygreenxo "xmas" (9 s, under the 12 s minimum). Rest CaseOh, Jason (Coach Lacy IRL bit), Ludwig, ohnePixel (flagged sexual themes) off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
+
+## 25 Dec 15:50 (vg4)
+- 11 new clips listed, none GTA VI (no new category clips; CaseOh other games, Lacy Just Chatting, ohnePixel). No new previews.
+- Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
