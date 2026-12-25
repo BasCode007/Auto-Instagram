@@ -3579,3 +3579,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 25 Dec 19:50 (vg8)
 - 17 new clips listed. GTA VI: takamiyarion x2 (Japanese). Speed clips are a shoe-brand reveal video (off-game). Rest Kai, Lacy Just Chatting/IRL, ohnePixel, Ronaldo off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 54 awaiting approval, fact 0.
+
+## 25 Dec 20:50 (vg9)
+- 25 new clips listed. GTA VI: joshseki "first time flyer" (seaplane crashes into a hillside, WASTED; skipped because Razer sponsor overlays are on screen throughout = ad slate), TvgNobrega (Portuguese), m5aoi (Arabic). Speed GTA VI x2: dark night helicopter-defence mission with no payoff, and a cutscene with a swear (skipped). Rest CaseOh/Jason Just Chatting, Jynxzi, Lacy, Ludwig, Ronaldo, xQc off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 54 awaiting approval, fact 0.
