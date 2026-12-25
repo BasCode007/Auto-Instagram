@@ -3591,3 +3591,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 25 Dec 22:50 (vh2)
 - 30 new clips listed. ohnePixel is near the end of a GTA 6 full playthrough ("ALMOST DONE"); today's clip is phone menus and a car delivery (static menus, swear, no payoff). Watch ohnePixel's next clips for ending reactions. Nikos (French). Rest Jason, Jynxzi, Kai, Lacy, Loserfruit, Ludwig, Ronaldo x7, xQc x8 off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 54 awaiting approval, fact 0. Credits used on 25 Dec: 10.
+
+## 25 Dec 23:50 (vh3)
+- 27 new clips listed. NEW PREVIEW 55: clips/vinesauce-parachute-wasted.json (Vinesauce, GTA VI category: "I don't think I've ever parachuted in this game. How do you do it?", jumps off a downtown rooftop and gets WASTED). 18.2 s, weapon menu cut, no swears. Sent to the owner.
+- Skipped: chrismelberger heist vault (swear, no payoff), Speed walking and stealing a car (no payoff), Aryssa614 "jiggle physics" (body-focused), attachingboy (French). Rest CaseOh, Jason, Jynxzi, Kai, Lacy, Ronaldo x9, xQc off-GTA.
+- Counts: narrated 1, reactions 15 posted + 55 awaiting approval, fact 0.

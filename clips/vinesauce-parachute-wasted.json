@@ -1,0 +1,154 @@
+{
+ "id": "vinesauce-parachute-wasted",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/173962604__PeacefulColdbloodedEyeballTTours-CPdu_-M3zPj8ZJ0p.mp4",
+ "source_url": "https://www.twitch.tv/vinesauce/clip/PeacefulColdbloodedEyeballTTours-CPdu_-M3zPj8ZJ0p",
+ "source_range": null,
+ "creator": "Vinesauce",
+ "hook": "\"HOW DO YOU PARACHUTE IN THIS GAME?\"...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 1.5,
+   "end": 7.4,
+   "x": 0.5,
+   "zoom": 1.12,
+   "y": 0.0
+  },
+  {
+   "start": 10.7,
+   "end": 23.0,
+   "x": 0.5,
+   "zoom": 1.12,
+   "y": 0.0
+  }
+ ],
+ "words": [
+  [
+   "Okay,",
+   2.22,
+   2.72
+  ],
+  [
+   "so",
+   2.76,
+   3.62
+  ],
+  [
+   "how",
+   3.62,
+   3.82
+  ],
+  [
+   "do",
+   3.82,
+   3.9
+  ],
+  [
+   "you",
+   3.9,
+   4.04
+  ],
+  [
+   "actually",
+   4.04,
+   4.32
+  ],
+  [
+   "I",
+   4.32,
+   4.5
+  ],
+  [
+   "don't",
+   4.5,
+   4.68
+  ],
+  [
+   "think",
+   4.68,
+   4.76
+  ],
+  [
+   "I've",
+   4.76,
+   4.92
+  ],
+  [
+   "ever",
+   4.92,
+   5.1
+  ],
+  [
+   "parachuted",
+   5.1,
+   5.62
+  ],
+  [
+   "in",
+   5.62,
+   5.76
+  ],
+  [
+   "this",
+   5.76,
+   5.88
+  ],
+  [
+   "game.",
+   5.88,
+   6.04
+  ],
+  [
+   "How",
+   6.14,
+   6.22
+  ],
+  [
+   "do",
+   6.22,
+   6.3
+  ],
+  [
+   "you",
+   6.3,
+   6.36
+  ],
+  [
+   "do",
+   6.36,
+   6.5
+  ],
+  [
+   "it?",
+   6.5,
+   6.7
+  ]
+ ],
+ "burn_captions": true,
+ "facecam": [
+  0.018,
+  0.556,
+  0.156,
+  0.204
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "notes": "Streamer: Vinesauce (twitch.tv/vinesauce), GTA VI category clip 25 Dec ('How do I shot parachute'): standing on a downtown rooftop at night, 'I don't think I've ever parachuted in this game. How do you do it?', jumps, falls and gets WASTED (~18-22 s). Weapon menu 7.4-10.7 s cut out. No swears.",
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "cover_at": 7.0,
+ "captions": {
+  "instagram": "\"I've never parachuted in this game... how do you do it?\" 🪂💀\nJason found out 😭\n\nWhat button is it? 👇\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Funny #GTA6Parachute #Vinesauce",
+  "tiktok": "",
+  "youtube_title": "First Time Parachuting in GTA 6 💀🪂 #GTA6",
+  "youtube_shorts": "\"I've never parachuted in this game... how do you do it?\" 🪂💀\nJason found out\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Funny #GTA6Parachute #Vinesauce #Shorts"
+ }
+}
