@@ -3554,3 +3554,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 25 Dec 13:50 (vg2)
 - 14 new clips listed. GTA VI: DarkViperAU (map menu and night driving to a boiled-peanuts stand, no payoff; skipped), CeMka x2 (Russian). Speed/Jason/Jynxzi Just Chatting or IRL; rest CaseOh, Lacy, ohnePixel, Ronaldo off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
+
+## 25 Dec 14:50 (vg3)
+- 8 new clips listed. GTA VI: izzygreenxo "xmas" (9 s, under the 12 s minimum). Rest CaseOh, Jason (Coach Lacy IRL bit), Ludwig, ohnePixel (flagged sexual themes) off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
