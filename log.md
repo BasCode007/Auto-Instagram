@@ -3570,3 +3570,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 25 Dec 17:50 (vg6)
 - 23 new clips listed. Speed is back on GTA VI (Chapter 5 missions, "Birds in the Hand"; long-stream timer around 48 h). Checked three GTA VI clips: two are the pause menu over a blurred screen (static menu) and one is a binocular cutscene with swear subtitles and no reaction. andersonjph "Headshot!" (17 s, skipped unreviewed). Rest Jason Just Chatting/IRL, Kai, Jynxzi, CaseOh, ohnePixel off-GTA. No new previews; Speed GTA clips worth watching next rounds.
 - Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
+
+## 25 Dec 18:50 (vg7)
+- 27 new clips listed. NEW PREVIEW 54: clips/speed-alligator-florida.json (IShowSpeed, GTA VI: an alligator lunges out of the swamp grass and grabs Jason, Speed screams, then "you gotta be careful out here in Florida"). 16.3 s; segments 0-9.8 / 17.6-20.5 / 45-48.6 cut every shot at the alligator and the wounded animal (no animal harm on screen); 4 swears muted. Sent to the owner.
+- Other Speed GTA clips: Valkyrie heist planning and a rooftop entry (talky, swears, no payoff). Elquaria (German). Lacy Just Chatting x13, CaseOh, Jason, Jynxzi, ohnePixel, Ronaldo off-GTA.
+- Counts: narrated 1, reactions 15 posted + 54 awaiting approval, fact 0.
