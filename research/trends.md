@@ -325,3 +325,12 @@ Takeaways for us:
 - Endings still pull ("GTA 6 DESERVES THIS ENDING" cinematic edit, 682k), so an ending-explained narrated Short fits.
 - Money-glitch titles still trend; still skipped (unverifiable and against our no-unverified-claims rule).
 - Takeaway for us: when footage allows, a 10-15 s "GTA 6 detail" Short (police, tires, physics) with a GTA 5 comparison line in the hook; and reaction clips with a physics/fail payoff (backflip, parachute, underwater) as in previews 48-50.
+
+## 25 Dec 12:50 UTC (vidiq_trending_videos, Shorts, "GTA 6", English, recentVph, since 18 Dec, 5 credits)
+- "You Finished GTA 6 Wrong..." (Vice Lore, 7.4k subs, 456k views, 3.7% engagement, 64 s): a lore/secrets explainer from a small channel. This is our "did you know"/ending format, and it is still the best ratio of views to subscribers.
+- "GTA 6 Jason Song Credit" (422k): music/studio-mission easter egg. Another discovery-format hit.
+- "GTA 6 needs to learn from GTA 5" (1.2M) and "GTA 6 vs GTA 5" (356k), both Stunt Master: GTA 5 vs 6 comparisons keep winning, with high comment counts (947–1,586).
+- "GTA 6 Mods are INSANE" (Ben Esherick, 424k): mods are now a topic.
+- "Best Aiming Settings GTA 6" (36k in 14 h, 2.9% engagement): tips/settings Shorts still work.
+- "Coolest Ending In GTA 6" edit (465k): endings stay hot; we don't repost edits, but an "ending explained" narration fits rule 5.
+- Takeaway: the narrated ending/secrets Short is still the gap in our output (0 fact videos so far). It needs the owner's go-ahead on the narrated batch.
