@@ -3492,3 +3492,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 24 Dec 23:50 (ve6)
 - 30 new clips listed, none from the GTA VI category. Spot checks: Kai/xQc Just Chatting, CaseOh Games + Demos; rest Speed IRL, Lacy IRL, Ronaldo, Jason, Jynxzi off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 51 awaiting approval, fact 0.
+
+## 25 Dec 00:50 (ve7)
+- 30 new clips listed, none from the GTA VI category. Spot checks: Kai/xQc/Ronaldo Just Chatting, TheBurntPeanut Goose Goose Duck; rest Speed IRL, Jason, Jynxzi off-GTA. No new previews.
+- Daily checks: vidiq_balance 2,070 credits (1,940 renewable + 130 add-on; renews 18 Jan). vidiq_user_videos (5 credits): no YouTube uploads since 8 Dec 22:50 (last scheduled slot); the 15 latest Shorts sit at 0-7 views each (best: "She Got SUSPENDED From GTA 6 Uber" 7, "No Restarts in GTA 6" 6). Nothing new posted while the 51 previews wait for approval.
+- Credits used 25 Dec: 5.
+- Counts: narrated 1, reactions 15 posted + 51 awaiting approval, fact 0.
