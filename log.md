@@ -3513,3 +3513,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 25 Dec 03:50 (vf1)
 - 30 new clips listed, none from the GTA VI category list. Speed had two GTA VI clips: "gta" (dark night mission, demolition charges, only NPC dialogue, no reaction) and "runnn" (13 s red-lit escape to a helicopter, in-game subtitle swears, no reaction); both skipped. Rest Speed Zelda, Kai Just Chatting, Lacy IRL, Jason, Jynxzi, Ronaldo, Peanut's other game. No new previews.
 - Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
+
+## 25 Dec 04:50 (vf2)
+- 30 new clips listed. GTA VI: KoraaAura "wrong way to say it" (facecam-only chat moment, no gameplay; off-game talk, skipped), 5opka "top 5 GTA 6 bugs" (Russian, 11 s; skipped). Spot checks: Kai/Ronaldo Just Chatting, CaseOh Games + Demos; rest Lacy IRL, Jason, Jynxzi, ohnePixel, Peanut's other game, xQc. No new previews.
+- Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
