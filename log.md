@@ -3566,3 +3566,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 25 Dec 16:50 (vg5)
 - 12 new clips listed. GTA VI: DarkViperAU stray cats (very dark scene, Jason petting cats, almost no speech, no payoff), OhLivez (Lucia telling Jason to drive faster during a mission drive; slow, mild payoff, opens with a swear; skipped), Mehdoche (French). Rest Speed, Jason, Jynxzi, Lacy, Loserfruit, Peanut off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
+
+## 25 Dec 17:50 (vg6)
+- 23 new clips listed. Speed is back on GTA VI (Chapter 5 missions, "Birds in the Hand"; long-stream timer around 48 h). Checked three GTA VI clips: two are the pause menu over a blurred screen (static menu) and one is a binocular cutscene with swear subtitles and no reaction. andersonjph "Headshot!" (17 s, non-English channel). Rest Jason Just Chatting/IRL, Kai, Jynxzi, CaseOh, ohnePixel off-GTA. No new previews; Speed GTA clips worth watching next rounds.
+- Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
