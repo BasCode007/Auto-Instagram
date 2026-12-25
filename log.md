@@ -3529,3 +3529,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 25 Dec 07:50 (vf5)
 - 12 new clips listed. GTA VI: Geestargames "Where does the BBL come from?" (body-surgery joke; skipped as body-focused, keep out of hooks/covers), Neskanell (German). Rest CaseOh other games, Speed 10 s, Jason, Peanut other game, xQc. No new previews.
 - Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
+
+## 25 Dec 08:50 (vf6)
+- 6 new clips listed (quiet Christmas morning). GTA VI: MenosTrece (Spanish, 13 s). Rest CaseOh other games, Jason, Ronaldo IRL. No new previews.
+- Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
