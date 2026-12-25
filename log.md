@@ -3541,3 +3541,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 25 Dec 10:50 (vf8)
 - 9 new clips listed. GTA VI: SHEVRONIN, CeMka, bavin_e (all Russian; skipped). Speed clips have no category (IRL); rest CaseOh, Jason, Lacy off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
+
+## 25 Dec 11:50 (vf9)
+- 10 new clips listed. GTA VI: DarkViperAU "accurate canadian descriptors" (plain driving while a voice jokes about xQc and zombies; no gameplay payoff, references another creator; skipped). Speed Just Chatting; rest CaseOh, Lacy, ohnePixel, xQc off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
