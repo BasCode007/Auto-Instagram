@@ -71,3 +71,6 @@ Only **Funniest Moments #1** now. The others are saved for later; on 25 Nov (rem
 
 ### 25 Dec: fact-video leads (unverified)
 - DarkViperAU stream "Solving GTA 6's Mysteries" (24-25 Dec): ghost lady, unique pets + "zombie cat", human sacrifice, candy fish, abandoned cat house. Leads only; each needs real GTA 6 footage before a "did you know" Short.
+
+### 25 Dec: physics b-roll
+- pokelawls clip SingleThoughtfulBottleHumbleLife-F2rrmsYu7Rhom8Ad ("Your normal GTA jank"), 38 s: a crashed truck's crane arm keeps spinning at an intersection, knocking cyclists over; at ~22 s it catapults Jason over the rooftops and he lands WASTED (~28 s). No streamer speech and a tiny dark facecam, so not a reaction; strong candidate for a narrated physics/glitch Short or the long-form physics compilation. File: media/raw/twitch-clips/*__SingleThoughtfulBottle*.mp4 (0-34 s usable).

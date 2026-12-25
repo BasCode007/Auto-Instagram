@@ -3533,3 +3533,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 25 Dec 08:50 (vf6)
 - 6 new clips listed (quiet Christmas morning). GTA VI: MenosTrece (Spanish, 13 s). Rest CaseOh other games, Jason, Ronaldo IRL. No new previews.
 - Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
+
+## 25 Dec 09:50 (vf7)
+- 8 new clips listed. GTA VI: pokelawls "Your normal GTA jank" (crane-arm physics glitch launches Jason across the city, WASTED; great footage but no streamer voice and a dark facecam, so not usable as a reaction; logged in research/longform.md as narrated-glitch/b-roll material), joshseki (7 s). Speed IRL/Fortnite, CaseOh, Peanut, xQc off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
