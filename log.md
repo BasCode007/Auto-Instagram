@@ -3562,3 +3562,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 25 Dec 15:50 (vg4)
 - 11 new clips listed, none GTA VI (no new category clips; CaseOh other games, Lacy Just Chatting, ohnePixel). No new previews.
 - Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
+
+## 25 Dec 16:50 (vg5)
+- 12 new clips listed. GTA VI: DarkViperAU stray cats (very dark scene, Jason petting cats, almost no speech, no payoff), OhLivez (Lucia telling Jason to drive faster during a mission drive; slow, mild payoff, opens with a swear; skipped), Mehdoche (French). Rest Speed, Jason, Jynxzi, Lacy, Loserfruit, Peanut off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
