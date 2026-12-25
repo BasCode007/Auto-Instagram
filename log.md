@@ -3509,3 +3509,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - DarkViperAU "Solving GTA 6's Mysteries" (ghost lady, unique pets/zombie cat, candy fish, abandoned cat house) is a 30 s stream-title clip; noted the topics in research/longform.md as fact-video ideas, to verify from footage before use.
 - Skipped: Xiuder_ (Italian, innuendo title); TheBurntPeanut clips are a new game ("WE'RE ALL IN!"); rest Speed IRL, Jynxzi chess, Lacy IRL, Jason, Ronaldo.
 - Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
+
+## 25 Dec 03:50 (vf1)
+- 30 new clips listed, none from the GTA VI category list. Speed had two GTA VI clips: "gta" (dark night mission, demolition charges, only NPC dialogue, no reaction) and "runnn" (13 s red-lit escape to a helicopter, in-game subtitle swears, no reaction); both skipped. Rest Speed Zelda, Kai Just Chatting, Lacy IRL, Jason, Jynxzi, Ronaldo, Peanut's other game. No new previews.
+- Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
