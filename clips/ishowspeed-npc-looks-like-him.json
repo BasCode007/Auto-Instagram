@@ -1,0 +1,202 @@
+{
+ "id": "ishowspeed-npc-looks-like-him",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/1621237734__ConsiderateNiceBarracudaOSfrog-O8jEcqGanZTfOugZ.mp4",
+ "source_url": "https://www.twitch.tv/ishowspeed/clip/ConsiderateNiceBarracudaOSfrog-O8jEcqGanZTfOugZ",
+ "creator": "ishowspeed",
+ "hook": "CHAT SAYS THIS NPC LOOKS LIKE SPEED...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 3.0,
+   "end": 28.5,
+   "x": 0.55
+  }
+ ],
+ "facecam": [
+  0.0,
+  0.43,
+  0.2,
+  0.215
+ ],
+ "burn_captions": true,
+ "words": [
+  [
+   " y'all",
+   14.36,
+   14.66
+  ],
+  [
+   " saying",
+   14.66,
+   14.82
+  ],
+  [
+   " this",
+   14.82,
+   14.96
+  ],
+  [
+   " person",
+   14.96,
+   15.14
+  ],
+  [
+   " look",
+   15.14,
+   15.3
+  ],
+  [
+   " like",
+   15.3,
+   15.5
+  ],
+  [
+   " me",
+   15.5,
+   15.86
+  ],
+  [
+   " y'all",
+   17.64,
+   17.94
+  ],
+  [
+   " saying",
+   17.94,
+   18.18
+  ],
+  [
+   " this",
+   18.18,
+   18.34
+  ],
+  [
+   " person",
+   18.34,
+   18.58
+  ],
+  [
+   " look",
+   18.58,
+   18.76
+  ],
+  [
+   " like",
+   18.76,
+   18.98
+  ],
+  [
+   " me",
+   18.98,
+   19.72
+  ],
+  [
+   " like",
+   23.040000000000003,
+   23.44
+  ],
+  [
+   " stop",
+   23.44,
+   23.74
+  ],
+  [
+   " playing",
+   23.74,
+   24.18
+  ],
+  [
+   " with",
+   24.18,
+   24.36
+  ],
+  [
+   " me",
+   24.36,
+   24.46
+  ],
+  [
+   " bro",
+   24.46,
+   24.72
+  ],
+  [
+   " it's",
+   24.72,
+   25.56
+  ],
+  [
+   " too",
+   25.56,
+   25.72
+  ],
+  [
+   " early",
+   25.72,
+   26.12
+  ],
+  [
+   " in",
+   26.12,
+   26.3
+  ],
+  [
+   " the",
+   26.3,
+   26.38
+  ],
+  [
+   " morning",
+   26.38,
+   26.6
+  ],
+  [
+   " for",
+   26.6,
+   26.8
+  ],
+  [
+   " y'all",
+   26.8,
+   26.98
+  ],
+  [
+   " to",
+   26.98,
+   27.04
+  ],
+  [
+   " be",
+   27.04,
+   27.16
+  ],
+  [
+   " playing",
+   27.16,
+   27.54
+  ],
+  [
+   " bro",
+   27.54,
+   27.96
+  ]
+ ],
+ "cover_at": 12,
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "notes": "Streamer: IShowSpeed (twitch.tv/ishowspeed). GTA VI clip 22 Dec: Lucia walks into a convenience store; close-ups of the clerk; Speed: 'Y'all saying this person look like me? Stop playing with me bro, it's too early in the morning.' The lookalike claim is chat's, framed as such. No burned-in captions in this clip, so burn_captions true. No swears.",
+ "captions": {
+  "instagram": "Chat says this GTA 6 clerk looks like Speed \ud83d\ude2d\nDoes he look like Speed? \ud83d\udc40\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6NPC #GTA6Memes #IShowSpeed",
+  "tiktok": "",
+  "youtube_title": "Chat Says This GTA 6 NPC Looks Like Speed \ud83d\ude2d #GTA6",
+  "youtube_shorts": "Chat says this GTA 6 clerk looks like Speed.\nDoes he look like Speed? \ud83d\udc40\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6NPC #GTA6Memes #IShowSpeed #Shorts"
+ }
+}

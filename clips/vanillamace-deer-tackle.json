@@ -1,0 +1,159 @@
+{
+ "id": "vanillamace-deer-tackle",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/604832904__OilyRespectfulDotterelTheRinger-JH0t9buDu1ZWEmJa.mp4",
+ "source_url": "https://www.twitch.tv/vanillamace/clip/OilyRespectfulDotterelTheRinger-JH0t9buDu1ZWEmJa",
+ "creator": "vanillamace",
+ "hook": "GTA 6 DEER DO NOT PLAY...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 18.5,
+   "x": 0.5
+  }
+ ],
+ "facecam": [
+  0.0,
+  0.0,
+  0.24,
+  0.245
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": true,
+ "words": [
+  [
+   " This",
+   1.5400000000000005,
+   2.0
+  ],
+  [
+   " one's",
+   2.0,
+   2.24
+  ],
+  [
+   " got",
+   2.24,
+   2.38
+  ],
+  [
+   " to",
+   2.38,
+   2.5
+  ],
+  [
+   " be",
+   2.5,
+   2.58
+  ],
+  [
+   " the",
+   2.58,
+   2.68
+  ],
+  [
+   " one.",
+   2.68,
+   2.92
+  ],
+  [
+   " Oh",
+   5.380000000000001,
+   5.84
+  ],
+  [
+   " hey",
+   5.84,
+   6.06
+  ],
+  [
+   " guys,",
+   6.06,
+   6.44
+  ],
+  [
+   " maybe",
+   6.9,
+   7.08
+  ],
+  [
+   " one",
+   7.08,
+   7.24
+  ],
+  [
+   " of",
+   7.24,
+   7.32
+  ],
+  [
+   " these",
+   7.32,
+   7.42
+  ],
+  [
+   " ones.",
+   7.42,
+   7.62
+  ],
+  [
+   " Ouch!",
+   7.84,
+   8.3
+  ],
+  [
+   " How",
+   15.020000000000001,
+   15.48
+  ],
+  [
+   " the",
+   15.48,
+   15.94
+  ],
+  [
+   " fuck",
+   15.94,
+   16.2
+  ],
+  [
+   " did",
+   16.2,
+   16.4
+  ],
+  [
+   " that",
+   16.4,
+   16.52
+  ],
+  [
+   " even",
+   16.52,
+   16.68
+  ],
+  [
+   " happen?",
+   16.68,
+   16.96
+  ]
+ ],
+ "cover_at": 7.0,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube"
+ ],
+ "notes": "vanillamace (Twitch), GTA VI category, 11 Dec. Lucia runs through the grass looking for something, a deer charges and knocks her flat, then she gets up. The deer is unharmed. One swear auto-muted. 18.5 s.",
+ "captions": {
+  "instagram": "The deer in GTA 6 fight back 😭🦌 She never saw it coming... Have you been tackled yet? 👇\n🎥 @vanillamace on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #RandomEncounters #GTA6Wildlife #vanillamace",
+  "tiktok": "The deer in GTA 6 fight back 😭🦌 Have you been tackled yet? 🎥 vanillamace on Twitch #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #RandomEncounters #GTA6Wildlife #vanillamace",
+  "youtube_title": "GTA 6 Deer Do Not Play 😭🦌 #Shorts",
+  "youtube_shorts": "The deer in GTA 6 fight back. She never saw it coming... Have you been tackled yet? Clip: vanillamace on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #RandomEncounters #GTA6Wildlife #Shorts"
+ }
+}

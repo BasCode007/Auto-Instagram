@@ -1,0 +1,218 @@
+{
+ "id": "banks-cop-car-glitch",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/190861339__FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n.mp4",
+ "source_url": "https://www.twitch.tv/banksatkin/clip/FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n",
+ "source_range": null,
+ "creator": "banksatkin",
+ "hook": "WHY DO THE *COP CARS* LOOK LIKE THIS IN GTA 6?!",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 6.0,
+   "end": 8.6,
+   "x": 0.5
+  },
+  {
+   "start": 10.6,
+   "end": 14.8,
+   "x": 0.68
+  },
+  {
+   "start": 16.6,
+   "end": 24.1,
+   "x": 0.62
+  }
+ ],
+ "words": [
+  [
+   "What",
+   3.98,
+   4.64
+  ],
+  [
+   "the",
+   4.64,
+   4.78
+  ],
+  [
+   "fuck",
+   4.78,
+   4.98
+  ],
+  [
+   "is",
+   4.98,
+   5.14
+  ],
+  [
+   "that?",
+   5.14,
+   5.26
+  ],
+  [
+   "Yo!",
+   7.88,
+   8.54
+  ],
+  [
+   "Why",
+   9.64,
+   10.08
+  ],
+  [
+   "the",
+   10.08,
+   10.24
+  ],
+  [
+   "car",
+   10.24,
+   10.48
+  ],
+  [
+   "look",
+   10.48,
+   10.7
+  ],
+  [
+   "like",
+   10.7,
+   10.94
+  ],
+  [
+   "that?",
+   10.94,
+   11.22
+  ],
+  [
+   "Why",
+   12.74,
+   13.08
+  ],
+  [
+   "the...",
+   13.08,
+   14.02
+  ],
+  [
+   "Hey!",
+   14.02,
+   14.38
+  ],
+  [
+   "Yo!",
+   14.78,
+   15.16
+  ],
+  [
+   "Rockstar!",
+   15.72,
+   16.36
+  ],
+  [
+   "13",
+   16.68,
+   17.02
+  ],
+  [
+   "years!",
+   17.02,
+   17.36
+  ],
+  [
+   "Look",
+   17.56,
+   17.68
+  ],
+  [
+   "at",
+   17.68,
+   17.82
+  ],
+  [
+   "the",
+   17.82,
+   17.96
+  ],
+  [
+   "fucking",
+   17.96,
+   18.26
+  ],
+  [
+   "cop",
+   18.26,
+   19.08
+  ],
+  [
+   "car!",
+   19.08,
+   19.38
+  ],
+  [
+   "Nah!",
+   19.88,
+   20.4
+  ],
+  [
+   "Why",
+   21.24,
+   21.8
+  ],
+  [
+   "is",
+   21.8,
+   22.2
+  ],
+  [
+   "the",
+   22.2,
+   22.36
+  ],
+  [
+   "cop",
+   22.36,
+   22.62
+  ],
+  [
+   "car",
+   22.62,
+   22.9
+  ],
+  [
+   "looking",
+   22.9,
+   23.18
+  ],
+  [
+   "like",
+   23.18,
+   23.52
+  ],
+  [
+   "that?",
+   23.52,
+   23.76
+  ]
+ ],
+ "burn_captions": true,
+ "notes": "BanksAtkin GTA VI top clip 'GTA6 Cop car glitch' (2.4K views): police cars render as white sheet-like blobs mid-chase. Glitch format.",
+ "facecam": [
+  0.017,
+  0.067,
+  0.212,
+  0.26
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ }
+}

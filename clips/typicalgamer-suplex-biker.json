@@ -1,0 +1,354 @@
+{
+ "id": "typicalgamer-suplex-biker",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/1610477941__DeadHomelyCattleHumbleLife-kLn2jUvxmV1jxQQl.mp4",
+ "source_url": "https://www.twitch.tv/typicalgamer/clip/DeadHomelyCattleHumbleLife-kLn2jUvxmV1jxQQl",
+ "creator": "TypicalGamer",
+ "hook": "YOU GET SUPLEXED FOR THAT IN GTA 6...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 2.5,
+   "end": 14.85,
+   "x": 0.5
+  },
+  {
+   "start": 15.9,
+   "end": 28.5,
+   "x": 0.5
+  }
+ ],
+ "facecam": [
+  0.008,
+  0.4,
+  0.225,
+  0.25
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": true,
+ "words": [
+  [
+   " You",
+   10.48,
+   10.84
+  ],
+  [
+   " know",
+   10.84,
+   11.02
+  ],
+  [
+   " I",
+   11.02,
+   11.18
+  ],
+  [
+   " didn't",
+   11.18,
+   11.42
+  ],
+  [
+   " know",
+   11.42,
+   11.54
+  ],
+  [
+   " you",
+   11.54,
+   11.68
+  ],
+  [
+   " know",
+   11.68,
+   11.76
+  ],
+  [
+   " you",
+   11.76,
+   11.92
+  ],
+  [
+   " get",
+   11.92,
+   12.1
+  ],
+  [
+   " suplex",
+   12.1,
+   12.42
+  ],
+  [
+   " for",
+   12.42,
+   12.64
+  ],
+  [
+   " that.",
+   12.64,
+   12.82
+  ],
+  [
+   " I'm",
+   12.86,
+   13.08
+  ],
+  [
+   " gonna",
+   13.08,
+   13.18
+  ],
+  [
+   " be",
+   13.18,
+   13.38
+  ],
+  [
+   " honest",
+   13.38,
+   13.38
+  ],
+  [
+   " you",
+   13.38,
+   13.56
+  ],
+  [
+   " get",
+   13.56,
+   13.64
+  ],
+  [
+   " suplex",
+   13.64,
+   13.96
+  ],
+  [
+   " for",
+   13.96,
+   14.12
+  ],
+  [
+   " that",
+   14.12,
+   14.3
+  ],
+  [
+   " You",
+   26.42,
+   26.78
+  ],
+  [
+   " call",
+   26.78,
+   27.14
+  ],
+  [
+   " me",
+   27.14,
+   27.26
+  ],
+  [
+   " the",
+   27.26,
+   27.4
+  ],
+  [
+   " suplex",
+   27.4,
+   27.76
+  ],
+  [
+   " God",
+   27.76,
+   28.3
+  ],
+  [
+   " I'm",
+   33.5,
+   33.9
+  ],
+  [
+   " so",
+   33.9,
+   34.16
+  ],
+  [
+   " good",
+   34.16,
+   34.34
+  ],
+  [
+   " at",
+   34.34,
+   34.48
+  ],
+  [
+   " like",
+   34.48,
+   34.7
+  ],
+  [
+   " wait,",
+   34.7,
+   35.0
+  ],
+  [
+   " how",
+   35.06,
+   35.58
+  ],
+  [
+   " good",
+   35.58,
+   35.7
+  ],
+  [
+   " is",
+   35.7,
+   35.82
+  ],
+  [
+   " this",
+   35.82,
+   35.96
+  ],
+  [
+   " off",
+   35.96,
+   36.12
+  ],
+  [
+   "-road?",
+   36.12,
+   36.3
+  ],
+  [
+   " It's",
+   38.84,
+   39.24
+  ],
+  [
+   " not",
+   39.24,
+   39.36
+  ],
+  [
+   " horrible",
+   39.36,
+   39.7
+  ],
+  [
+   " Do",
+   43.3,
+   43.7
+  ],
+  [
+   " we",
+   43.7,
+   44.1
+  ],
+  [
+   " try",
+   44.1,
+   44.26
+  ],
+  [
+   " the",
+   44.26,
+   44.4
+  ],
+  [
+   " motorcycle?",
+   44.4,
+   44.8
+  ],
+  [
+   " I",
+   52.74,
+   53.14
+  ],
+  [
+   " Need",
+   53.14,
+   53.24
+  ],
+  [
+   " to",
+   53.24,
+   53.3
+  ],
+  [
+   " get",
+   53.3,
+   53.38
+  ],
+  [
+   " my",
+   53.38,
+   53.46
+  ],
+  [
+   " guns,",
+   53.46,
+   53.7
+  ],
+  [
+   " but",
+   53.72,
+   53.92
+  ],
+  [
+   " let",
+   53.92,
+   54.04
+  ],
+  [
+   " me",
+   54.04,
+   54.14
+  ],
+  [
+   " get",
+   54.14,
+   54.46
+  ],
+  [
+   " my",
+   54.46,
+   54.74
+  ],
+  [
+   " food",
+   54.74,
+   54.98
+  ],
+  [
+   " first",
+   54.98,
+   55.22
+  ],
+  [
+   " Hey",
+   55.22,
+   56.22
+  ]
+ ],
+ "cover_at": 17.0,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube"
+ ],
+ "notes": "TypicalGamer (Twitch), GTA VI category, 10 Dec. A biker crashes into his parked car; he pulls the rider off and suplexes him twice ('you get suplex for that', 'call me the suplex God'). Fist fight only, no weapons, no blood. Cut 2.5-28.5 (26 s), ends before he rides off. No swears. Fist-fight trend. Weapon wheel flash (source 14.9-15.8) cut out; total 25 s.",
+ "captions": {
+  "instagram": "Crash into his car? You get suplexed 😭🤼 GTA 6 fight physics are unreal... Rate the suplex 1-10 👇\n🎥 @typicalgamer on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fights #GTA6Funny #GTA6Physics #TypicalGamer",
+  "tiktok": "Crash into his car? You get suplexed 😭🤼 Rate the suplex 1-10 🎥 typicalgamer on Twitch #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fights #GTA6Funny #GTA6Physics #TypicalGamer",
+  "youtube_title": "You Get Suplexed for That in GTA 6 😭🤼 #Shorts",
+  "youtube_shorts": "Crash into his car? You get suplexed. GTA 6 fight physics are unreal... Rate the suplex 1-10. Clip: TypicalGamer on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fights #GTA6Funny #GTA6Physics #Shorts"
+ }
+}

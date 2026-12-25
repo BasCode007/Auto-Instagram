@@ -1,0 +1,264 @@
+{
+ "id": "missmikkaa-fire-hose",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/604109024__ColdbloodedMistyFennelSpicyBoy-kopoq9WoSaW5sgB-.mp4",
+ "source_url": "https://www.twitch.tv/missmikkaa/clip/ColdbloodedMistyFennelSpicyBoy-kopoq9WoSaW5sgB-",
+ "creator": "MissMikkaa",
+ "hook": "THE FIRE CREW WOULDN'T STOP SPRAYING HIM IN GTA 6...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 0.5,
+   "end": 33.5,
+   "x": 0.5
+  }
+ ],
+ "facecam": [
+  0.72,
+  0.48,
+  0.26,
+  0.27
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": false,
+ "words": [
+  [
+   " Oh",
+   2.7,
+   3.62
+  ],
+  [
+   " My",
+   4.44,
+   4.98
+  ],
+  [
+   " god",
+   4.98,
+   5.76
+  ],
+  [
+   " Stop",
+   7.12,
+   8.04
+  ],
+  [
+   " foaming",
+   8.04,
+   8.58
+  ],
+  [
+   " me.",
+   8.58,
+   8.88
+  ],
+  [
+   " I",
+   9.16,
+   9.56
+  ],
+  [
+   " didn't",
+   9.56,
+   10.02
+  ],
+  [
+   " know",
+   10.02,
+   10.24
+  ],
+  [
+   " it",
+   10.24,
+   10.34
+  ],
+  [
+   " was",
+   10.34,
+   10.44
+  ],
+  [
+   " gonna",
+   10.44,
+   10.56
+  ],
+  [
+   " be",
+   10.56,
+   10.7
+  ],
+  [
+   " like",
+   10.7,
+   10.94
+  ],
+  [
+   " that",
+   10.94,
+   11.4
+  ],
+  [
+   " Help",
+   13.4,
+   14.32
+  ],
+  [
+   " No,",
+   20.08,
+   21.0
+  ],
+  [
+   " let",
+   21.0,
+   21.24
+  ],
+  [
+   " me",
+   21.24,
+   21.38
+  ],
+  [
+   " oh",
+   21.38,
+   21.9
+  ],
+  [
+   " God",
+   27.02,
+   27.94
+  ],
+  [
+   " stop",
+   27.94,
+   28.86
+  ],
+  [
+   " it",
+   28.86,
+   29.32
+  ],
+  [
+   " I",
+   30.0,
+   30.1
+  ],
+  [
+   " need",
+   30.1,
+   30.2
+  ],
+  [
+   " to",
+   30.2,
+   30.34
+  ],
+  [
+   " get",
+   30.34,
+   30.44
+  ],
+  [
+   " my",
+   30.44,
+   30.6
+  ],
+  [
+   " bike",
+   30.6,
+   30.96
+  ],
+  [
+   " No,",
+   35.24,
+   35.68
+  ],
+  [
+   " no,",
+   39.06,
+   39.12
+  ],
+  [
+   " no",
+   39.12,
+   39.24
+  ],
+  [
+   " between",
+   39.24,
+   39.44
+  ],
+  [
+   " the",
+   39.44,
+   39.74
+  ],
+  [
+   " between",
+   39.74,
+   39.94
+  ],
+  [
+   " the",
+   39.94,
+   40.16
+  ],
+  [
+   " squirts",
+   40.16,
+   40.52
+  ],
+  [
+   " How",
+   47.72,
+   48.16
+  ],
+  [
+   " is",
+   48.16,
+   48.6
+  ],
+  [
+   " the",
+   48.6,
+   48.74
+  ],
+  [
+   " fire",
+   48.74,
+   48.96
+  ],
+  [
+   " not",
+   48.96,
+   49.22
+  ],
+  [
+   " gone",
+   49.22,
+   49.64
+  ],
+  [
+   " yet",
+   49.64,
+   50.12
+  ]
+ ],
+ "cover_at": 30.0,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube"
+ ],
+ "notes": "MissMikkaa (Twitch), GTA VI category, 9 Dec. A plane wreck burns in the street; the fire crew's hose keeps knocking Jason over while he tries to get his bike back ('stop foaming me', 'my bike! please'). Different moment from the military-jet clip. The stream has its own burned-in captions, so burn_captions is false; the words only drive swear mutes (none found). Cut 0.5-33.5 to end before the weapon wheel (34 s) and the clip's 'between the squirts' line / title innuendo. Facecam crop is face only.",
+ "captions": {
+  "instagram": "He just wanted his bike back 😭🚒 The fire crew in GTA 6 had other plans... How many times would you have tried? 👇\n🎥 @missmikkaa on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Physics #GTA6Fails #MissMikkaa",
+  "tiktok": "He just wanted his bike back 😭🚒 How many times would you have tried? 🎥 missmikkaa on Twitch #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Physics #GTA6Fails #MissMikkaa",
+  "youtube_title": "The GTA 6 Fire Crew Wouldn't Stop Spraying Him 😭🚒 #Shorts",
+  "youtube_shorts": "He just wanted his bike back. The fire crew in GTA 6 had other plans... How many times would you have tried? Clip: MissMikkaa on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Physics #GTA6Fails #Shorts"
+ }
+}

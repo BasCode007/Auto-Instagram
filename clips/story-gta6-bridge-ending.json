@@ -1,0 +1,79 @@
+{
+  "id": "story-gta6-bridge-ending",
+  "pillar": "narrated story",
+  "kind": "reel",
+  "source": "ending1/src.mp4",
+  "source_url": null,
+  "source_range": null,
+  "creator": null,
+  "hook": "GTA 6 *ENDING*",
+  "layout": "full",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "burn_captions": false,
+  "caption_y": 1640,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.69,
+      "x": 0.45,
+      "zoom": 1.12
+    },
+    {
+      "start": 2.69,
+      "end": 6.74,
+      "x": 0.34,
+      "zoom": 1.12
+    },
+    {
+      "start": 6.74,
+      "end": 10.45,
+      "x": 0.48,
+      "zoom": 1.12
+    },
+    {
+      "start": 10.45,
+      "end": 14.24,
+      "x": 0.48,
+      "zoom": 1.12
+    },
+    {
+      "start": 14.24,
+      "end": 17.32,
+      "x": 0.48,
+      "zoom": 1.12
+    }
+  ],
+  "voiceover": {
+    "audio": "https://assets.vidiq.com/voiceovers/ca76f78c-d497-41e8-890c-459d833fda35/1f89013f-6157-4492-9ad7-bdf7c5f8f135.mp3",
+    "voice": "Liam (vidIQ)",
+    "game_volume": 0
+  },
+  "script": [
+    "This is one way GTA 6 can end.",
+    "Jason, surrounded on a bridge, with a helicopter overhead.",
+    "He raises his hands... but it's already too late.",
+    "Police everywhere, the car full of bullet holes.",
+    "And then the credits roll. Did you get this ending?"
+  ],
+  "facts": [
+    "Bridge with police cars and officers (wide shots)",
+    "Jason with hands raised, officers aiming, helicopter overhead (0-4 s of source)",
+    "Convertible with bullet holes and police around it",
+    "Credits 'Executive Producer Sam Houser' roll over the scene"
+  ],
+  "notes": "Narrated ending Short from stableronaldo clip CooperativeDifficultWasabiCharlietheUnicorn-IbnUN4mJCQTdzngs. Bloody close-ups (source 4-21 s) excluded; facecam cropped out; no streamer name, no credit line. Calls it 'one way' it can end (chat calls it the bad ending, not verified).",
+  "spoiler": true,
+  "platforms": {
+    "instagram": true,
+    "tiktok": true,
+    "youtube": true
+  },
+  "captions": {
+    "instagram": "SPOILER ⚠️ This is one way GTA 6 can end 😳\n\nDid you get this ending? 👇\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Story #GTA6Ending #GTA6Spoilers",
+    "tiktok": "SPOILER ⚠️ This is one way GTA 6 can end 😳 Did you get this ending? #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Story #GTA6Ending #GTA6Spoilers",
+    "youtube_title": "SPOILER: One Way GTA 6 Can End 😳 #Shorts",
+    "youtube_shorts": "SPOILER ⚠️ Jason is surrounded by police on a bridge, and then the credits roll. One way GTA 6 can end. Did you get this ending?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Story #GTA6Ending #GTA6Spoilers #Shorts"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "dizzykitten-plane-parking",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/36017609__TallBoringVultureChocolateRain-smecMn2Qcp1Fz6Kj.mp4",
+  "source_url": "https://www.twitch.tv/dizzykitten/clip/TallBoringVultureChocolateRain-smecMn2Qcp1Fz6Kj",
+  "creator": "DizzyKitten",
+  "hook": "HOW TO PARK A PLANE...",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 24.5,
+      "x": 0.58
+    }
+  ],
+  "facecam": [
+    0.0,
+    0.254,
+    0.193,
+    0.49
+  ],
+  "burn_captions": true,
+  "words": [
+    [
+      " I'm",
+      10.9,
+      12.14
+    ],
+    [
+      " parked!",
+      12.14,
+      12.52
+    ],
+    [
+      " Wait,",
+      15.88,
+      17.12
+    ],
+    [
+      " wait,",
+      17.26,
+      17.26
+    ],
+    [
+      " wait.",
+      17.26,
+      19.14
+    ],
+    [
+      " Uh",
+      21.94,
+      23.18
+    ],
+    [
+      "-oh.",
+      23.18,
+      23.44
+    ],
+    [
+      " Wait,",
+      24.1,
+      24.44
+    ]
+  ],
+  "cover_at": 13.0,
+  "platforms": {
+    "instagram": true,
+    "tiktok": true,
+    "youtube": true
+  },
+  "notes": "DizzyKitten (Twitch) GTA VI clip 20 Dec: crash-lands a seaplane into the trees, says 'I'm parked!'. Cut before the map menu at 25 s.",
+  "captions": {
+    "instagram": "How to park a plane in GTA 6 \u2708\ufe0f ...she said 'I'm parked!' \ud83d\udc80 Rate this landing 1-10 \ud83d\udc47\n\n\ud83c\udfa5 @DizzyKitten on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Funny #GTA6Planes #DizzyKitten",
+    "tiktok": "",
+    "youtube_title": "How to Park a Plane in GTA 6 \ud83d\udc80 #Shorts",
+    "youtube_shorts": "DizzyKitten's GTA 6 plane landing... straight into the trees \ud83d\udc80 Rate it 1-10!\n\n\ud83c\udfa5 DizzyKitten on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Funny #GTA6Planes #DizzyKitten #Shorts"
+  }
+}

@@ -1,0 +1,158 @@
+{
+ "id": "stormfall-manual-wasted",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/164539801__RepletePuzzledHorseHoneyBadger-HqONcCJsm72lR8HX.mp4",
+ "source_url": "https://www.twitch.tv/stormfall33/clip/RepletePuzzledHorseHoneyBadger-HqONcCJsm72lR8HX",
+ "creator": "stormfall33",
+ "hook": "\"I DON'T READ *MANUALS*\"...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 13.2,
+   "x": 0.5
+  }
+ ],
+ "facecam": [
+  0.79,
+  0.52,
+  0.18,
+  0.33
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": false,
+ "words": [
+  [
+   " Hey,",
+   0.0,
+   0.42
+  ],
+  [
+   " maybe",
+   0.86,
+   1.16
+  ],
+  [
+   " there's",
+   1.16,
+   1.41
+  ],
+  [
+   " a",
+   1.36,
+   1.61
+  ],
+  [
+   " manual",
+   1.46,
+   1.8
+  ],
+  [
+   " on",
+   1.8,
+   2.05
+  ],
+  [
+   " the",
+   2.0,
+   2.25
+  ],
+  [
+   " glove",
+   2.06,
+   2.31
+  ],
+  [
+   " compartment.",
+   2.26,
+   2.76
+  ],
+  [
+   " I",
+   3.28,
+   3.78
+  ],
+  [
+   " don't",
+   3.78,
+   4.12
+  ],
+  [
+   " read",
+   4.12,
+   4.37
+  ],
+  [
+   " those.",
+   4.28,
+   4.6
+  ],
+  [
+   " What",
+   6.58,
+   7.26
+  ],
+  [
+   " did",
+   7.26,
+   7.94
+  ],
+  [
+   " I",
+   7.94,
+   8.19
+  ],
+  [
+   " just",
+   8.04,
+   8.29
+  ],
+  [
+   " hit?",
+   8.28,
+   8.72
+  ],
+  [
+   " What",
+   10.7,
+   11.38
+  ],
+  [
+   " the",
+   11.38,
+   11.7
+  ],
+  [
+   " fuck",
+   11.7,
+   11.95
+  ],
+  [
+   " just",
+   11.9,
+   12.24
+  ],
+  [
+   " happened?",
+   12.24,
+   12.72
+  ]
+ ],
+ "cover_at": 7.0,
+ "captions": {
+  "instagram": "Lucia: \"Maybe there's a manual in the glove compartment.\" Jason: \"I don't read those.\" ...2 seconds later 😭💀 Should he have read it? 👇\n🎥 @stormfall33 on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Wasted #Jason #Stormfall33",
+  "tiktok": "Jason doesn't read manuals... and it shows 😭💀 #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Wasted",
+  "youtube_title": "Jason Doesn't Read Manuals in GTA 6 😭💀 #Shorts",
+  "youtube_shorts": "\"I don't read those.\" 2 seconds later: WASTED 😭 Should he have read it? Clip: Stormfall33 on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Wasted #Jason #Shorts"
+ },
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube"
+ ]
+}

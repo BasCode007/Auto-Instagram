@@ -1,0 +1,252 @@
+{
+ "id": "ishowspeed-cops-raid-escape",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/1616881334__CuteProductiveTitanCmonBruh-DMZXhRxSG2aNyEIJ.mp4",
+ "source_url": "https://www.twitch.tv/ishowspeed/clip/CuteProductiveTitanCmonBruh-DMZXhRxSG2aNyEIJ",
+ "creator": "ishowspeed",
+ "hook": "COPS RAIDED THEIR HIDEOUT...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 17.8,
+   "x": 0.5
+  }
+ ],
+ "facecam": [
+  0.0,
+  0.43,
+  0.2,
+  0.215
+ ],
+ "burn_captions": false,
+ "words": [
+  [
+   " unit",
+   0.0,
+   0.14
+  ],
+  [
+   " 2",
+   0.14,
+   0.34
+  ],
+  [
+   " this",
+   0.34,
+   0.62
+  ],
+  [
+   " is",
+   0.62,
+   0.74
+  ],
+  [
+   " command",
+   0.74,
+   1.0
+  ],
+  [
+   " suspects",
+   1.0,
+   1.46
+  ],
+  [
+   " are",
+   1.46,
+   1.74
+  ],
+  [
+   " in",
+   1.74,
+   1.82
+  ],
+  [
+   " the",
+   1.82,
+   1.92
+  ],
+  [
+   " area",
+   1.92,
+   2.1
+  ],
+  [
+   " let's",
+   2.1,
+   2.8
+  ],
+  [
+   " go",
+   2.8,
+   2.96
+  ],
+  [
+   " oh",
+   2.96,
+   4.72
+  ],
+  [
+   " my",
+   4.72,
+   5.02
+  ],
+  [
+   " god",
+   5.02,
+   5.62
+  ],
+  [
+   " this",
+   5.62,
+   6.22
+  ],
+  [
+   " is",
+   6.22,
+   6.4
+  ],
+  [
+   " the",
+   6.4,
+   6.5
+  ],
+  [
+   " bad",
+   6.5,
+   6.8
+  ],
+  [
+   " part",
+   6.8,
+   7.08
+  ],
+  [
+   " ain't",
+   7.08,
+   7.38
+  ],
+  [
+   " it",
+   7.38,
+   7.48
+  ],
+  [
+   " bro",
+   7.48,
+   7.82
+  ],
+  [
+   " oh",
+   7.82,
+   9.32
+  ],
+  [
+   " shit",
+   9.32,
+   9.82
+  ],
+  [
+   " this",
+   9.82,
+   12.56
+  ],
+  [
+   " is",
+   12.56,
+   12.72
+  ],
+  [
+   " the",
+   12.72,
+   12.84
+  ],
+  [
+   " bad",
+   12.84,
+   13.14
+  ],
+  [
+   " part",
+   13.14,
+   13.44
+  ],
+  [
+   " ain't",
+   13.44,
+   13.68
+  ],
+  [
+   " it",
+   13.68,
+   13.76
+  ],
+  [
+   " bro",
+   13.76,
+   14.06
+  ],
+  [
+   " that's",
+   14.06,
+   15.78
+  ],
+  [
+   " too",
+   15.78,
+   15.94
+  ],
+  [
+   " late",
+   15.94,
+   16.24
+  ],
+  [
+   " so",
+   16.24,
+   16.92
+  ],
+  [
+   " I'm",
+   16.92,
+   17.06
+  ],
+  [
+   " tipped",
+   17.06,
+   17.22
+  ],
+  [
+   " off",
+   17.22,
+   17.38
+  ],
+  [
+   " the",
+   17.38,
+   17.52
+  ],
+  [
+   " cops",
+   17.52,
+   17.8
+  ]
+ ],
+ "cover_at": 9.0,
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "notes": "IShowSpeed (Twitch) GTA VI clip 21 Dec: SWAT team raids the porch, Jason and Lucia flee in the convertible ('It's too late. Someone tipped off the cops'), heading to Flaming Key; Speed: 'this is the bad part ain't it bro'. Clipper titled it 'ending' but it is a story mission, not the ending; captions do not say ending. 1 swear muted; ends at 17.8 s, before the on-screen in-game subtitle swear at 18 s.",
+ "captions": {
+  "instagram": "SPOILER ⚠️ The cops showed up and someone tipped them off... Jason and Lucia had to run 😳 GTA 6\n\nWho do you think snitched? 👇\n\n🎥 @ishowspeed on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Story #GTA6Spoilers #GTA6Jason #IShowSpeed",
+  "tiktok": "",
+  "youtube_title": "IShowSpeed Reacts: Someone Tipped Off The Cops 😳 GTA 6 #Shorts",
+  "youtube_shorts": "SPOILER ⚠️ SWAT raids the hideout in GTA 6 and Jason and Lucia have to run... IShowSpeed knew this was the bad part 😳\n\n🎥 IShowSpeed on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Story #GTA6Spoilers #GTA6Jason #IShowSpeed #Shorts"
+ }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "speed-robber-fights-back",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/1319320363__YawningRudeWoodpeckerKappaWealth-tViTXi0YMg8wna6Q.mp4",
+  "source_url": "https://www.twitch.tv/ishowspeed/clip/YawningRudeWoodpeckerKappaWealth-tViTXi0YMg8wna6Q",
+  "creator": "ishowspeed",
+  "hook": "HE TRIED TO *ROB* SPEED IN GTA 6",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 22.0,
+      "x": 0.5
+    },
+    {
+      "start": 24.6,
+      "end": 27.2,
+      "x": 0.5
+    }
+  ],
+  "facecam": [
+    0.0,
+    0.43,
+    0.2,
+    0.22
+  ],
+  "facecam_h": 640,
+  "gzoom": 1.08,
+  "burn_captions": false,
+  "words": [
+    [
+      "You",
+      13.0,
+      13.3
+    ],
+    [
+      "try",
+      13.3,
+      13.5
+    ],
+    [
+      "to",
+      13.5,
+      13.6
+    ],
+    [
+      "rob",
+      13.6,
+      13.9
+    ],
+    [
+      "me",
+      13.9,
+      14.1
+    ],
+    [
+      "bro",
+      14.1,
+      14.4
+    ]
+  ],
+  "notes": "IShowSpeed: NPC mugger grabs Jason, Speed fights him off, chases and drops him, 'Worst robber ever'. Clip has burned-in captions. Weapon wheel (22-24.5 s) cut out.",
+  "platforms": {
+    "instagram": true,
+    "tiktok": true,
+    "youtube": true
+  },
+  "captions": {
+    "instagram": "This NPC really tried to rob Speed in GTA 6 💀\n\n\"Worst robber ever\" 😭\n\n🎥 @ishowspeed on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6NPC #IShowSpeed",
+    "tiktok": "This NPC really tried to rob Speed in GTA 6 💀 \"Worst robber ever\" 😭 🎥 @ishowspeed on Twitch #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6NPC #IShowSpeed",
+    "youtube_title": "He Tried to Rob Speed in GTA 6 💀 #Shorts",
+    "youtube_shorts": "An NPC tries to mug Speed in GTA 6 and picks the wrong guy. Worst robber ever 😭\n\n🎥 IShowSpeed on Twitch\nClip: https://www.twitch.tv/ishowspeed/clip/YawningRudeWoodpeckerKappaWealth-tViTXi0YMg8wna6Q\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6NPC #IShowSpeed #Shorts"
+  }
+}

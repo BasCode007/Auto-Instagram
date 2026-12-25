@@ -1,0 +1,85 @@
+{
+  "id": "lacy-lucia-crane-escape",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/lacy_crane_blur.mp4",
+  "source_url": "https://www.twitch.tv/lacy/clip/HappyNaiveHorseradishBrokeBack-fCDILSLOrUrxJ4xK",
+  "creator": "lacy",
+  "hook": "DOES LUCIA *SURVIVE* THIS?",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.5,
+      "x": 0.5
+    }
+  ],
+  "facecam": [
+    0.0,
+    0.0,
+    0.258,
+    0.26
+  ],
+  "facecam_h": 640,
+  "gzoom": 1.08,
+  "burn_captions": true,
+  "caption_y": 1640,
+  "words": [
+    [
+      "Run,",
+      1.8,
+      3.3
+    ],
+    [
+      "Lu!",
+      3.4,
+      3.85
+    ],
+    [
+      "Run,",
+      3.9,
+      4.5
+    ],
+    [
+      "Lu!",
+      4.6,
+      5.2
+    ],
+    [
+      "Run!",
+      5.3,
+      6.4
+    ],
+    [
+      "Run!",
+      6.6,
+      7.5
+    ],
+    [
+      "No!",
+      8.3,
+      9.2
+    ],
+    [
+      "No!",
+      12.8,
+      13.6
+    ]
+  ],
+  "spoiler": true,
+  "notes": "Lacy story mission (game 99%): Lucia escapes a helicopter across a crane at night, jumps; crane collapses. Big story spoiler, allowed since 1 Dec.",
+  "platforms": {
+    "instagram": true,
+    "tiktok": true,
+    "youtube": true
+  },
+  "captions": {
+    "instagram": "SPOILER ⚠️ GTA 6 story\n\nLucia vs the helicopter on top of a crane 😳🚁\n\nDid she make it? 👇\n\n🎥 @lacy on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Story #GTA6Spoilers #Lacy",
+    "tiktok": "SPOILER ⚠️ GTA 6 story: Lucia vs the helicopter on top of a crane 😳🚁 Did she make it? 🎥 @lacy on Twitch #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Story #GTA6Spoilers #Lacy",
+    "youtube_title": "SPOILER: Does Lucia Survive This? GTA 6 😳 #Shorts",
+    "youtube_shorts": "SPOILER ⚠️ Late GTA 6 story mission: Lucia runs across a crane to escape a helicopter.\n\n🎥 Lacy on Twitch\nClip: https://www.twitch.tv/lacy/clip/HappyNaiveHorseradishBrokeBack-fCDILSLOrUrxJ4xK\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Story #GTA6Spoilers #Lacy #Shorts"
+  }
+}
