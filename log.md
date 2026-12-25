@@ -3587,3 +3587,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 25 Dec 21:50 (vg10)
 - 27 new clips listed. Speed GTA VI "first robbery": the check-cashing store stick-up cutscene and rooftop escape, with swear subtitles throughout and little live reaction; skipped as a reaction, logged in research/longform.md as narrated-story footage. D4WS7N (French). Rest CaseOh, Jason, Jynxzi, Kai x10, Lacy, Loserfruit, Ronaldo, xQc off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 54 awaiting approval, fact 0.
+
+## 25 Dec 22:50 (vh2)
+- 30 new clips listed. ohnePixel is near the end of a GTA 6 full playthrough ("ALMOST DONE"); today's clip is phone menus and a car delivery (static menus, swear, no payoff). Watch ohnePixel's next clips for ending reactions. Nikos (French). Rest Jason, Jynxzi, Kai, Lacy, Loserfruit, Ludwig, Ronaldo x7, xQc x8 off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 54 awaiting approval, fact 0. Credits used on 25 Dec: 10.
