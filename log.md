@@ -3583,3 +3583,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 25 Dec 20:50 (vg9)
 - 25 new clips listed. GTA VI: joshseki "first time flyer" (seaplane crashes into a hillside, WASTED; skipped because Razer sponsor overlays are on screen throughout = ad slate), TvgNobrega (Portuguese), m5aoi (Arabic). Speed GTA VI x2: dark night helicopter-defence mission with no payoff, and a cutscene with a swear (skipped). Rest CaseOh/Jason Just Chatting, Jynxzi, Lacy, Ludwig, Ronaldo, xQc off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 54 awaiting approval, fact 0.
+
+## 25 Dec 21:50 (vg10)
+- 27 new clips listed. Speed GTA VI "first robbery": the check-cashing store stick-up cutscene and rooftop escape, with swear subtitles throughout and little live reaction; skipped as a reaction, logged in research/longform.md as narrated-story footage. D4WS7N (French). Rest CaseOh, Jason, Jynxzi, Kai x10, Lacy, Loserfruit, Ronaldo, xQc off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 54 awaiting approval, fact 0.
