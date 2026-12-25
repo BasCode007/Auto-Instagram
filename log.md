@@ -3525,3 +3525,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 25 Dec 06:50 (vf4)
 - 16 new clips listed. GTA VI: Carola (Spanish), LuckyChamu "Santa came early" (9 s, under the 12 s minimum). Rest CaseOh other games, Lacy IRL, Peanut Goose Goose Duck/other game, Jason, Jynxzi, Kai, Ronaldo. No new previews.
 - Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
+
+## 25 Dec 07:50 (vf5)
+- 12 new clips listed. GTA VI: Geestargames "Where does the BBL come from?" (body-surgery joke; skipped as body-focused, keep out of hooks/covers), Neskanell (German). Rest CaseOh other games, Speed 10 s, Jason, Peanut other game, xQc. No new previews.
+- Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
