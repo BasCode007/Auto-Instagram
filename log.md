@@ -3550,3 +3550,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 7 new clips listed. GTA VI: CeMka (Russian, 9 s). Rest CaseOh, Speed, Kai, Ronaldo off-GTA. No new previews.
 - Trends check (5 credits): lore/ending explainers, GTA 5 vs 6, mods and settings tips lead; see research/trends.md. Credits used on 25 Dec: 10.
 - Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
+
+## 25 Dec 13:50 (vg2)
+- 14 new clips listed. GTA VI: DarkViperAU (map menu and night driving to a boiled-peanuts stand, no payoff; skipped), CeMka x2 (Russian). Speed/Jason/Jynxzi Just Chatting or IRL; rest CaseOh, Lacy, ohnePixel, Ronaldo off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
