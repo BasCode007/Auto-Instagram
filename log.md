@@ -3517,3 +3517,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 25 Dec 04:50 (vf2)
 - 30 new clips listed. GTA VI: KoraaAura "wrong way to say it" (facecam-only chat moment, no gameplay; off-game talk, skipped), 5opka "top 5 GTA 6 bugs" (Russian, 11 s; skipped). Spot checks: Kai/Ronaldo Just Chatting, CaseOh Games + Demos; rest Lacy IRL, Jason, Jynxzi, ohnePixel, Peanut's other game, xQc. No new previews.
 - Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
+
+## 25 Dec 05:50 (vf3)
+- 26 new clips listed. GTA VI category: only MiziTW (French bot clip about a platinum trophy; skipped). Spot checks: Speed Zelda, xQc/Ronaldo Just Chatting; rest CaseOh other games, Lacy IRL, Jason, Jynxzi, Peanut's other game. No new previews.
+- Counts: narrated 1, reactions 15 posted + 53 awaiting approval, fact 0.
