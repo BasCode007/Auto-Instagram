@@ -3498,3 +3498,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Daily checks: vidiq_balance 2,070 credits (1,940 renewable + 130 add-on; renews 18 Jan). vidiq_user_videos (5 credits): no YouTube uploads since 8 Dec 22:50 (last scheduled slot); the 15 latest Shorts sit at 0-7 views each (best: "She Got SUSPENDED From GTA 6 Uber" 7, "No Restarts in GTA 6" 6). Nothing new posted while the 51 previews wait for approval.
 - Credits used 25 Dec: 5.
 - Counts: narrated 1, reactions 15 posted + 51 awaiting approval, fact 0.
+
+## 25 Dec 01:50 (ve8)
+- 30 new clips listed. NEW PREVIEW 52: lunity-shark-no-no-no (Lunity, GTA VI category: night scuba dive, a shark swims at her, a long string of "no"s, escapes to a Christmas-lit boat, shark circles back, "how do I use this?"; 30.5 s, stack layout, stream captions cropped with zoom 1.12, no swears). Sent to owner.
+- Skipped (GTA VI): PrimatePaige "JUMPSCARE" (masked ambush, then 16 s on the map screen), salmmus (furry/fetish dialogue), velvetvisions "bridge" (no payoff, innuendo line), salomelons (buying from NPCs, little reaction), Carola (Spanish). Rest Speed IRL, Lacy IRL, Kai Xmas songs, Jynxzi, Jason, CaseOh, xQc, Peanut off-GTA.
+- Counts: narrated 1, reactions 15 posted + 52 awaiting approval, fact 0.
