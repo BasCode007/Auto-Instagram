@@ -3689,3 +3689,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 22 new clips listed. NEW PREVIEW 57: clips/speed-full-pardon.json (IShowSpeed GTA VI story cutscene: the lawyer says a senator and a shipping magnate are offering Jason & Lucia a full pardon -> "Oh my God"). Stack layout, 20.5 s, segments 3.0-8.95 + 15.5-30.0 (cuts the "bullshit" and "f***ing lowlifes" subtitles), burn_captions false, SPOILER caption. Sent to owner.
 - Skipped: Speed Fortnite, Peanut Tarkov (1.7K-view clip), Jynxzi IRL, CaseOh, Kai, Lacy, ohnePixel, Ronaldo, xQc off-GTA.
 - Counts: narrated 1, reactions 15 posted + 57 awaiting approval, fact 0. Credits used on 26 Dec: 10.
+
+## 26 Dec 22:50 (vj8)
+- 27 new clips listed. Speed GTA VI x3: the game's opening (diner -> "PROLOGUE" in prison) saved to longform for a narrated story Short; dark police foot chase in the rain (no payoff); cruise-ship crouch-walk (no payoff). kiara GTA VI is a black screen with VTuber only. Speed Fortnite, Lacy Just Chatting, Staryuuki (Spanish), CaseOh, Jynxzi, Kai, Ronaldo, Peanut off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 57 awaiting approval, fact 0. Credits used on 26 Dec: 10.
