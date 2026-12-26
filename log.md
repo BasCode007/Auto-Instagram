@@ -3672,3 +3672,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 26 Dec 17:50 (vj3)
 - 21 new clips listed. Speed is back on GTA VI: two clips checked (dark drop-off mission with an NPC saying "Get out"; wandering a penthouse asking for the elevator, rear-focused avatar camera), neither has a payoff, skipped. Speed/Kai others IRL or Just Chatting, Peanut on Escape from Tarkov, DanielaAzuaje (Spanish), CaseOh Backrooms, ohnePixel, Ronaldo off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 56 awaiting approval, fact 0. Credits used on 26 Dec: 10.
+
+## 26 Dec 18:50 (vj4)
+- 22 new clips listed. Speed GTA VI x2: knocked a mobility-scooter NPC over then apologises as cops arrive (skipped, punching-down), phone call with no payoff (skipped). kiara (VTuber) reading a static phone message about the pigs (static menu, skipped). TvgNobrega (Portuguese), LRU_ROSE (Russian), Peanut Tarkov, ohnePixel Minecraft, Kai Marvel, Lacy, Jynxzi, xQc off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 56 awaiting approval, fact 0. Credits used on 26 Dec: 10.
