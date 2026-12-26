@@ -3660,3 +3660,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 26 Dec 14:50 (vi9)
 - 8 new clips listed, none usable: TvgNobrega (Portuguese), Loserfruit (Fortnite), ohnePixel (Counter-Strike), Lacy Just Chatting, CaseOh, xQc off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 56 awaiting approval, fact 0. Credits used on 26 Dec: 10.
+
+## 26 Dec 15:50 (vj1)
+- 15 new clips listed. DizzyKitten (GTA VI) "Can't Trust Giorgio" is a story betrayal cutscene (Lucia arrested, Giorgio says "someone has to pay"); dark with swear subtitles, saved to longform for a narrated story Short. TvgNobrega (Portuguese), LRU_ROSE (Russian), Jynxzi alcohol clip off-GTA, Kai, ohnePixel, Peanut, xQc off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 56 awaiting approval, fact 0. Credits used on 26 Dec: 10.
