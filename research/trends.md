@@ -334,3 +334,11 @@ Takeaways for us:
 - "Best Aiming Settings GTA 6" (36k in 14 h, 2.9% engagement): tips/settings Shorts still work.
 - "Coolest Ending In GTA 6" edit (465k): endings stay hot; we don't repost edits, but an "ending explained" narration fits rule 5.
 - Takeaway: the narrated ending/secrets Short is still the gap in our output (0 fact videos so far). It needs the owner's go-ahead on the narrated batch.
+
+## 26 Dec 12:50 UTC (vidiq_trending_videos, Shorts, "GTA 6", English, sorted by recent VPH, 5 credits)
+- Edits and memes dominate the top: "GTA 6 Aura...🥶" (Zod Edits, 6.8M views in about a day, 19.5k subs, 15 s), "GTA 6 MEMES" (99k in 10 h). These are edit pages; we don't repost edits, but short punchy 15 s "aura" moments are the format.
+- Myth/fact busting is strong for tiny channels: "Busting GTA 6 Myths" (Leonida Files, 848k on 351 subs, 58 s), the strongest small-channel fact-video signal so far, and it fits our "did you know" format.
+- GTA 5 vs GTA 6 details comparisons keep posting well (Vililo 80k, Heist Heroes 50k, Stunt Master "GTA 6 needs to learn from GTA 5" 1.47M).
+- Lore/ending: Vice Lore "You Finished GTA 6 Wrong" still climbing (632k, 7.4k subs).
+- Gameplay moments: "Instant Revenge in GTA 6" (30k in 12 h, 4.5k subs), "Ranking BEST GTA 6 Moments" (25k).
+- Takeaway: a narrated "GTA 6 myths busted" or "GTA 5 vs 6 detail" Short is the best fit for the waiting narrated batch.

@@ -3647,3 +3647,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 26 Dec 11:50 (vi6)
 - 11 new clips listed. Loserfruit is back on GTA VI, but today's clip is the stream outro (map menu, then "thanks for the stream"), so skipped; watch for Loserfruit GTA clips next rounds. TvgNobrega (Portuguese), GameNem (Arabic), ohnePixel Counter-Strike, Kai, Peanut, xQc off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 56 awaiting approval, fact 0. Credits used on 26 Dec: 5.
+
+## 26 Dec 12:50 (vi7)
+- Trends check (5 credits) saved to research/trends.md: edits/memes lead; myth-busting (848k on 351 subs) and GTA 5 vs 6 detail comparisons are the strongest formats for small channels.
+- 12 new clips listed, none usable: SHEVRONIN (Russian), CaseOh Backrooms, Jason under 12 s, Kai, Loserfruit, Peanut, xQc off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 56 awaiting approval, fact 0. Credits used on 26 Dec: 10.
