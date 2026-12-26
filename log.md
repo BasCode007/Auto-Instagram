@@ -3684,3 +3684,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 26 Dec 20:50 (vj6)
 - 23 new clips listed. Speed GTA VI x3 checked: bank walk-in with a body-focused remark about the avatar (skipped, download deleted), dark walking cutscene about "Pilot Pete" (no payoff), car showroom browsing (no payoff). CaseOh on ROBLOX, Jason Just Chatting, Peanut Tarkov, Kai, Jynxzi, Lacy, Ludwig, Ronaldo, xQc off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 56 awaiting approval, fact 0. Credits used on 26 Dec: 10.
+
+## 26 Dec 21:50 (vj7)
+- 22 new clips listed. NEW PREVIEW 57: clips/speed-full-pardon.json (IShowSpeed GTA VI story cutscene: the lawyer says a senator and a shipping magnate are offering Jason & Lucia a full pardon -> "Oh my God"). Stack layout, 20.5 s, segments 3.0-8.95 + 15.5-30.0 (cuts the "bullshit" and "f***ing lowlifes" subtitles), burn_captions false, SPOILER caption. Sent to owner.
+- Skipped: Speed Fortnite, Peanut Tarkov (1.7K-view clip), Jynxzi IRL, CaseOh, Kai, Lacy, ohnePixel, Ronaldo, xQc off-GTA.
+- Counts: narrated 1, reactions 15 posted + 57 awaiting approval, fact 0. Credits used on 26 Dec: 10.
