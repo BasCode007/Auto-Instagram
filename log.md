@@ -3693,3 +3693,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 26 Dec 22:50 (vj8)
 - 27 new clips listed. Speed GTA VI x3: the game's opening (diner -> "PROLOGUE" in prison) saved to longform for a narrated story Short; dark police foot chase in the rain (no payoff); cruise-ship crouch-walk (no payoff). kiara GTA VI is a black screen with VTuber only. Speed Fortnite, Lacy Just Chatting, Staryuuki (Spanish), CaseOh, Jynxzi, Kai, Ronaldo, Peanut off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 57 awaiting approval, fact 0. Credits used on 26 Dec: 10.
+
+## 26 Dec 23:50 (vj9)
+- 26 new clips listed. NEW PREVIEW 58: clips/mandy-shopping-cart-ride.json (TeaWithMandy GTA VI: Jason pushes Lucia in a shopping cart, it flips and she tumbles onto the road; "Oh, I'm sorry, honey"). Stack layout, 26.7 s, burn_captions false, clean. Hook changed from "SHE PUT..." to "LUCIA GOT PUT IN A SHOPPING CART..." (neutral pronouns for streamers). Sent to owner.
+- Skipped: Speed GTA VI street confrontation (slurs in the in-game dialogue, download deleted), Speed Fortnite, xQc Just Chatting, ohnePixel (sexual-themes label), CaseOh, Jynxzi, Kai, Lacy, Ronaldo, Peanut off-GTA.
+- Counts: narrated 1, reactions 15 posted + 58 awaiting approval, fact 0. Credits used on 26 Dec: 10.
