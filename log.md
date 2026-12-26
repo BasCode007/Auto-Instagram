@@ -3602,3 +3602,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - vidiq_balance: 2,055 credits (1,925 renewable of 2,000 + 130 add-on), renews 18 Jan 2027.
 - 18 new clips listed. Speed GTA VI "fyy" is a story cutscene with swear subtitles and body-focused angles; saved to longform as story footage. Aryssa614 under 12 s. Jason "crazy" Just Chatting; the rest CaseOh, Jason, Jynxzi, Kai, Lacy, Ronaldo, Peanut off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 55 awaiting approval, fact 0. Credits used on 26 Dec: 5.
+
+## 26 Dec 01:50 (vh5)
+- 17 new clips listed, none usable: ohnePixel now on Counter-Strike, Peanut on Goose Goose Duck, Speed "follow Speed" is IRL (NA), Aryssa614 skipped (body-focused clips earlier). Rest Jason, Kai x9, Lacy, Ronaldo off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 55 awaiting approval, fact 0. Credits used on 26 Dec: 5.
