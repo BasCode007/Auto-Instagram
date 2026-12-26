@@ -3638,3 +3638,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 26 Dec 09:50 (vi4)
 - 8 new clips listed. ohnePixel's one GTA VI clip is a story hostage standoff (swears, weapon-menu pauses, no reaction), saved to longform as story footage; ohnePixel's other clips are Counter-Strike. Kai, Lacy, Ronaldo off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 55 awaiting approval, fact 0. Credits used on 26 Dec: 5.
+
+## 26 Dec 10:50 (vi5)
+- 13 new clips listed. NEW PREVIEW 56: clips/darkviper-tiger-spawn.json (DarkViperAU, GTA VI category: a pet tiger spawns on top of the player in a penthouse, mauls them, WASTED, "Rude."). 12.9 s, burned-in stream captions so burn_captions false, no swears, no harm to the animal. Sent to the owner.
+- Skipped: CeMka (Russian), omaxbro (Portuguese), ohnePixel Counter-Strike, Jason, Kai, Peanut off-GTA.
+- Counts: narrated 1, reactions 15 posted + 56 awaiting approval, fact 0. Credits used on 26 Dec: 5.
