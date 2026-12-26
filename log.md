@@ -3596,3 +3596,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 27 new clips listed. NEW PREVIEW 55: clips/vinesauce-parachute-wasted.json (Vinesauce, GTA VI category: "I don't think I've ever parachuted in this game. How do you do it?", jumps off a downtown rooftop and gets WASTED). 18.2 s, weapon menu cut, no swears. Sent to the owner.
 - Skipped: chrismelberger heist vault (swear, no payoff), Speed walking and stealing a car (no payoff), Aryssa614 "jiggle physics" (body-focused), attachingboy (French). Rest CaseOh, Jason, Jynxzi, Kai, Lacy, Ronaldo x9, xQc off-GTA.
 - Counts: narrated 1, reactions 15 posted + 55 awaiting approval, fact 0.
+
+## 26 Dec 00:50 (vh4)
+- Daily engagement (vidiq_user_videos, 5 credits): last 25 YouTube Shorts, newest 8 Dec 22:50 (no newer uploads scheduled). Views are still tiny: best "Why Do The COP CARS Look Like This" 20, "She Got SUSPENDED From GTA 6 Uber" 7, "No Restarts... Missed the Turn" 6; most 0-3, no likes or comments. Note: the 5-7 Dec uploads have empty tag lists.
+- vidiq_balance: 2,055 credits (1,925 renewable of 2,000 + 130 add-on), renews 18 Jan 2027.
+- 18 new clips listed. Speed GTA VI "fyy" is a story cutscene with swear subtitles and body-focused angles; saved to longform as story footage. Aryssa614 under 12 s. Jason "crazy" Just Chatting; the rest CaseOh, Jason, Jynxzi, Kai, Lacy, Ronaldo, Peanut off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 55 awaiting approval, fact 0. Credits used on 26 Dec: 5.
