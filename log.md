@@ -3708,3 +3708,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 23 new clips listed. NEW PREVIEW 59: clips/speed-crane-collapse.json (IShowSpeed GTA VI late-game set piece: Lucia runs along a skyscraper crane, the helicopter explodes into it and the crane comes down with her on it; "Lucy! Lucy!... Oh my days, baby"). Stack layout, 34.5 s, segments 10.0-12.8 + 13.8-45.5 (cuts the "Oh, shit!" subtitle), burn_captions false, SPOILER caption. Sent to owner. Companion clip HardNaiveOwl (rooftop / helicopter / garage) saved to longform.
 - Skipped: ohnePixel clip filed under GTA VI is actually a word game with a self-harm joke and a swear; Speed IRL, Lacy Just Chatting, CaseOh (8 s), Jynxzi chess, Kai, Ronaldo, Peanut off-GTA.
 - Counts: narrated 1, reactions 15 posted + 59 awaiting approval, fact 0. Credits used on 27 Dec: 5.
+
+## 27 Dec 02:50 (vk3)
+- 17 new clips listed, none usable: Jason Just Chatting/IRL, CaseOh (Games + Demos), Peanut Tarkov, Jynxzi Christmas, Ronaldo, xQc off-GTA. Nothing new in the GTA VI category. No new previews.
+- Counts: narrated 1, reactions 15 posted + 59 awaiting approval, fact 0. Credits used on 27 Dec: 5.
