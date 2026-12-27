@@ -3766,3 +3766,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 27 Dec 15:50 (vl7)
 - 10 new clips listed. Checked English_Ben "blade time" (speedrunner parachutes into own helicopter's rotor -> wasted): silent, tiny facecam, no reaction to build a reaction Short on; saved to longform as fail footage. TvgNobrega (Portuguese), SHEVRONIN (Russian), Jason, Jynxzi chess, Ronaldo off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 60 awaiting approval, fact 0. Credits used on 27 Dec: 10.
+
+## 27 Dec 16:50 (vl8)
+- 13 new clips listed. Checked 3 tagged GTA VI: Speed ReliableBigTomato (dark warehouse heist, blood pools on the floor, drug reference, no reaction) and IcyCautiousReindeer (dark night-vision shootout, in-game swear subtitles, silent) - skipped; ohnePixel word game mis-tagged as GTA VI (swears). parkenharbor (Netherlands vlog), AlinaRinRin (Russian), Speed IRL Spider-Man, Jason, Kai, Lacy Just Chatting, Ronaldo, xQc off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 60 awaiting approval, fact 0. Credits used on 27 Dec: 10.
