@@ -3728,3 +3728,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 27 Dec 06:50 (vk7)
 - 12 new clips listed. Checked Speed CuriousGloriousCarrot (GTA VI heist: loading crates of cash into a truck in a warehouse; dark, only "let's go", in-game swear subtitle) - no payoff, saved to longform as heist B-roll. Skipped: LuckyChamu (innuendo title), Speed IRL, CaseOh/Jason/Lacy Just Chatting, Ronaldo off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 59 awaiting approval, fact 0. Credits used on 27 Dec: 5.
+
+## 27 Dec 07:50 (vk8)
+- 18 new clips listed. Checked Speed DeadImpartialLapwing (GTA VI stealth through an RV park): slow sneaking, swears throughout, dead alligator in a trailer (animal harm) - skipped. Skipped: LRU_ROSE (Russian), DanielaAzuaje (Spanish), Jason/Kai Just Chatting, Jynxzi, Ludwig, Ronaldo, Peanut (5 s) off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 59 awaiting approval, fact 0. Credits used on 27 Dec: 5.
