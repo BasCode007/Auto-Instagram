@@ -3698,3 +3698,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 26 new clips listed. NEW PREVIEW 58: clips/mandy-shopping-cart-ride.json (TeaWithMandy GTA VI: Jason pushes Lucia in a shopping cart, it flips and she tumbles onto the road; "Oh, I'm sorry, honey"). Stack layout, 26.7 s, burn_captions false, clean. Hook changed from "SHE PUT..." to "LUCIA GOT PUT IN A SHOPPING CART..." (neutral pronouns for streamers). Sent to owner.
 - Skipped: Speed GTA VI street confrontation (slurs in the in-game dialogue, download deleted), Speed Fortnite, xQc Just Chatting, ohnePixel (sexual-themes label), CaseOh, Jynxzi, Kai, Lacy, Ronaldo, Peanut off-GTA.
 - Counts: narrated 1, reactions 15 posted + 58 awaiting approval, fact 0. Credits used on 26 Dec: 10.
+
+## 27 Dec 00:50 (vk1)
+- Daily engagement (vidiq_user_videos, 5 credits): no change. Last upload still 8 Dec 22:50. Views to date: Uber 7, Missed the Turn 6, Cyclist 3, Selfie 3, others 0-2. The 5-7 Dec uploads still have empty tags. Balance: 2,045 credits (1,915 renewable + 130 add-on), renews 18 Jan 2027.
+- 25 new clips listed, none usable: Berticuss GTA VI is a static weapon menu with an innuendo gun skin (skipped, download deleted); Speed IRL/announcement, LRU_ROSE (Russian), Lacy/Ronaldo Just Chatting, CaseOh, Jynxzi (11 s), Kai, Peanut, xQc off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 58 awaiting approval, fact 0. Credits used on 27 Dec: 5.
