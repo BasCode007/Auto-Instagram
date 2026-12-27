@@ -3724,3 +3724,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 27 Dec 05:50 (vk6)
 - 27 new clips listed, none usable: Speed IRL ("kold" batch, shoe news), CaseOh (Games + Demos / Just Chatting), Jason, Kai, Lacy, xQc all Just Chatting or other games, Ronaldo Minecraft. Nothing new in the GTA VI category. No new previews.
 - Counts: narrated 1, reactions 15 posted + 59 awaiting approval, fact 0. Credits used on 27 Dec: 5.
+
+## 27 Dec 06:50 (vk7)
+- 12 new clips listed. Checked Speed CuriousGloriousCarrot (GTA VI heist: loading crates of cash into a truck in a warehouse; dark, only "let's go", in-game swear subtitle) - no payoff, saved to longform as heist B-roll. Skipped: LuckyChamu (innuendo title), Speed IRL, CaseOh/Jason/Lacy Just Chatting, Ronaldo off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 59 awaiting approval, fact 0. Credits used on 27 Dec: 5.
