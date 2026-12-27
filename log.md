@@ -3758,3 +3758,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 27 Dec 13:50 (vl5)
 - 11 new clips listed. Checked 2 GTA VI: Speed "kill cops" (dark night-vision sniper mission, in-game swear subtitle, no reaction) and nyanners "K9 Units" (half the clip is a static map, swear, body-focused VTuber avatar) - both skipped. Chloeyummyyy 10 s, CaseOh/Jason/Kai clips 5-7 s, Jynxzi chess, xQc off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 60 awaiting approval, fact 0. Credits used on 27 Dec: 10.
+
+## 27 Dec 14:50 (vl6)
+- 4 new clips listed. Checked Elina "baby dodo" (GTA VI Dodo Rising side quest: dodo egg hatches and bites an NPC's finger) - body-focused framing of revealing outfits, crude remark and swear; skipped, egg shots noted in longform. Jason, Kai Christmas IRL. No new previews.
+- Counts: narrated 1, reactions 15 posted + 60 awaiting approval, fact 0. Credits used on 27 Dec: 10.
