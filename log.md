@@ -3789,5 +3789,5 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Counts: narrated 1, reactions 15 posted + 61 awaiting approval, fact 0. Credits used on 27 Dec: 10.
 
 ## 27 Dec 21:50 (vm4)
-- 24 new clips listed. Checked DarkViperAU "is that boat floating?" (GTA VI): the clip is Lucia jogging through a marina in a revealing outfit seen from behind, with an in-game swear and no boat test inside the clip - skipped and deleted (body-focused framing). Speed "heli" (storm-mission helicopter fight): silent streamer, swear subtitles - longform B-roll. Peanut clips are Arc Raiders/Minecraft/IRL (and one titled with a slur), CaseOh, Jason, Jynxzi, Kai, Lacy, Ronaldo off-GTA. No new previews.
+- 24 new clips listed. Checked DarkViperAU "is that boat floating?" (GTA VI): the clip is Lucia jogging through a marina in a revealing outfit seen from behind, with an in-game swear and no boat test inside the clip - skipped and deleted (body-focused framing). Speed "heli" (storm-mission helicopter fight): silent streamer, swear subtitles - longform B-roll. Peanut clips skipped by title (Minecraft, IRL, one titled with a slur; categories not checked), CaseOh, Jason, Jynxzi, Kai, Lacy, Ronaldo off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 61 awaiting approval, fact 0. Credits used on 27 Dec: 10.
