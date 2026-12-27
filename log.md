@@ -3770,3 +3770,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 27 Dec 16:50 (vl8)
 - 13 new clips listed. Checked 3 tagged GTA VI: Speed ReliableBigTomato (dark warehouse heist, blood pools on the floor, drug reference, no reaction) and IcyCautiousReindeer (dark night-vision shootout, in-game swear subtitles, silent) - skipped; ohnePixel word game mis-tagged as GTA VI (swears). parkenharbor (Netherlands vlog), AlinaRinRin (Russian), Speed IRL Spider-Man, Jason, Kai, Lacy Just Chatting, Ronaldo, xQc off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 60 awaiting approval, fact 0. Credits used on 27 Dec: 10.
+
+## 27 Dec 17:50 (vl9)
+- 18 new clips listed. NEW PREVIEW 61: clips/speed-surrender-or-swim.json (IShowSpeed GTA VI ending: Jason and Lucia boxed in by police and a helicopter, on-screen choice "Swim for it / Surrender"; Speed: "Let's swim for it... we can't surrender"). Stack layout, 34.9 s, segment 19.0-53.9 (cut before an off-topic remark), burn_captions false, no swears, SPOILER caption, #GTA6Ending. The clip's "worst ending" title is not repeated (unverified). Sent to owner.
+- Skipped: nightblossomnico jet dogfight (no facecam, little reaction), Speed "they're everywhere" (not checked, 30 s, low views), LRU_ROSE (Russian), Staryuuki (Spanish), xAlisa, Elina bot clip, ohnePixel Counter-Strike, CaseOh, Jason, Jynxzi, Kai, Ronaldo off-GTA.
+- Counts: narrated 1, reactions 15 posted + 61 awaiting approval, fact 0. Credits used on 27 Dec: 10.
