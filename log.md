@@ -3732,3 +3732,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 27 Dec 07:50 (vk8)
 - 18 new clips listed. Checked Speed DeadImpartialLapwing (GTA VI stealth through an RV park): slow sneaking, swears throughout, dead alligator in a trailer (animal harm) - skipped. Skipped: LRU_ROSE (Russian), DanielaAzuaje (Spanish), Jason/Kai Just Chatting, Jynxzi, Ludwig, Ronaldo, Peanut (5 s) off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 59 awaiting approval, fact 0. Credits used on 27 Dec: 5.
+
+## 27 Dec 08:50 (vk9)
+- 13 new clips listed. NEW PREVIEW 60: clips/speed-npc-lookalike.json (IShowSpeed GTA VI: chat says a convenience-store clerk NPC looks like Speed; "Y'all saying this person look like me? Stop playing with me, bro"). Stack layout, 15.4 s, segment 5.6-21.0 (cuts the opening shot of Lucia in a backless top), burn_captions false, no swears, no spoiler. Sent to owner.
+- Skipped: Speed IRL hide-and-seek / sneaker reveal, Jason, Kai (gifts / fan letter), Jynxzi, Ronaldo, xQc off-GTA.
+- Counts: narrated 1, reactions 15 posted + 60 awaiting approval, fact 0. Credits used on 27 Dec: 5.
