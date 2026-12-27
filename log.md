@@ -3712,3 +3712,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 27 Dec 02:50 (vk3)
 - 17 new clips listed, none usable: Jason Just Chatting/IRL, CaseOh (Games + Demos), Peanut Tarkov, Jynxzi Christmas, Ronaldo, xQc off-GTA. Nothing new in the GTA VI category. No new previews.
 - Counts: narrated 1, reactions 15 posted + 59 awaiting approval, fact 0. Credits used on 27 Dec: 5.
+
+## 27 Dec 03:50 (vk4)
+- 24 new clips listed. Checked 4 GTA VI clips: CaseOh falls off a dock into the water but most of it is a pause menu (no payoff); Speed x2 underwater scuba infiltration and cage breach (very dark, little reaction; noted in longform as heist B-roll); Speed console home screen / blurry menu. juansguarnizo (Spanish), CaseOh Backrooms/other games, Jason Christmas IRL, Jynxzi, Ronaldo, Peanut, xQc off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 59 awaiting approval, fact 0. Credits used on 27 Dec: 5.
