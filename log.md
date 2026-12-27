@@ -3754,3 +3754,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Trends check done (5 credits): myth busting (Leonida Files 2.83M) and GTA 5 vs 6 physics comparisons still lead; mechanic explainers work for tiny channels. research/trends.md updated.
 - 12 new clips listed. Checked SnapsCube "liftoff" (GTA VI physics glitch: upturned car launches into the air) - too dark and small for a phone, VTuber avatar, burned-in swear; skipped. DarkViperAU 5 s too short. ohnePixel Fortnite; Jason, Jynxzi, Kai, Ronaldo, xQc off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 60 awaiting approval, fact 0. Credits used on 27 Dec: 10.
+
+## 27 Dec 13:50 (vl5)
+- 11 new clips listed. Checked 2 GTA VI: Speed "kill cops" (dark night-vision sniper mission, in-game swear subtitle, no reaction) and nyanners "K9 Units" (half the clip is a static map, swear, body-focused VTuber avatar) - both skipped. Chloeyummyyy 10 s, CaseOh/Jason/Kai clips 5-7 s, Jynxzi chess, xQc off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 60 awaiting approval, fact 0. Credits used on 27 Dec: 10.
