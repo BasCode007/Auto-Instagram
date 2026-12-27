@@ -3720,3 +3720,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 27 Dec 04:50 (vk5)
 - 12 new clips listed, none usable: Kai, Jason and Ronaldo were all in Just Chatting; DanielaAzuaje (Spanish GTA VI); CaseOh 6 s; Jynxzi and xQc off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 59 awaiting approval, fact 0. Credits used on 27 Dec: 5.
+
+## 27 Dec 05:50 (vk6)
+- 27 new clips listed, none usable: Speed IRL ("kold" batch, shoe news), CaseOh (Games + Demos / Just Chatting), Jason, Kai, Lacy, xQc all Just Chatting or other games, Ronaldo Minecraft. Nothing new in the GTA VI category. No new previews.
+- Counts: narrated 1, reactions 15 posted + 59 awaiting approval, fact 0. Credits used on 27 Dec: 5.
