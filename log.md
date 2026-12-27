@@ -3795,3 +3795,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 27 Dec 22:50 (vm5)
 - 16 new clips listed, none from the GTA VI category or IShowSpeed; all others skipped by title (CaseOh, Jason, Jynxzi, Kai, Lacy, ohnePixel, Ronaldo, Peanut, xQc "twitch drama" - off-GTA/off-game talk; categories not checked). No new previews.
 - Counts: narrated 1, reactions 15 posted + 61 awaiting approval, fact 0. Credits used on 27 Dec: 10.
+
+## 27 Dec 23:50 (vm6)
+- 26 new clips listed. Checked (GTA VI): Apollolol "Reckless ambulancing" (body-focused rear framing of a tight dress; deleted), PrimatePaige "AH HELL NAHH" (spoken swear, dark interior, revealing outfit; deleted), Speed "kaboom" (storm-mission helicopter/boat chase, streamer silent, swear subtitles; B-roll, same mission as earlier). Xiuder_ Italian; Speed "jxl" GTA VI but same uploader's storm-mission series, not opened; xQc Just Chatting; Lacy Just Chatting; others off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 61 awaiting approval, fact 0. Credits used on 27 Dec: 10 (engagement 5 + trends 5).
