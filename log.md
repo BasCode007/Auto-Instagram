@@ -3703,3 +3703,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Daily engagement (vidiq_user_videos, 5 credits): no change. Last upload still 8 Dec 22:50. Views to date: Uber 7, Missed the Turn 6, Cyclist 3, Selfie 3, others 0-2. The 5-7 Dec uploads still have empty tags. Balance: 2,045 credits (1,915 renewable + 130 add-on), renews 18 Jan 2027.
 - 25 new clips listed, none usable: Berticuss GTA VI is a static weapon menu with an innuendo gun skin (skipped, download deleted); Speed IRL/announcement, LRU_ROSE (Russian), Lacy/Ronaldo Just Chatting, CaseOh, Jynxzi (11 s), Kai, Peanut, xQc off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 58 awaiting approval, fact 0. Credits used on 27 Dec: 5.
+
+## 27 Dec 01:50 (vk2)
+- 23 new clips listed. NEW PREVIEW 59: clips/speed-crane-collapse.json (IShowSpeed GTA VI late-game set piece: Lucia runs along a skyscraper crane, the helicopter explodes into it and the crane comes down with her on it; "Lucy! Lucy!... Oh my days, baby"). Stack layout, 34.5 s, segments 10.0-12.8 + 13.8-45.5 (cuts the "Oh, shit!" subtitle), burn_captions false, SPOILER caption. Sent to owner. Companion clip HardNaiveOwl (rooftop / helicopter / garage) saved to longform.
+- Skipped: ohnePixel clip filed under GTA VI is actually a word game with a self-harm joke and a swear; Speed IRL, Lacy Just Chatting, CaseOh (8 s), Jynxzi chess, Kai, Ronaldo, Peanut off-GTA.
+- Counts: narrated 1, reactions 15 posted + 59 awaiting approval, fact 0. Credits used on 27 Dec: 5.
