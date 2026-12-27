@@ -342,3 +342,10 @@ Takeaways for us:
 - Lore/ending: Vice Lore "You Finished GTA 6 Wrong" still climbing (632k, 7.4k subs).
 - Gameplay moments: "Instant Revenge in GTA 6" (30k in 12 h, 4.5k subs), "Ranking BEST GTA 6 Moments" (25k).
 - Takeaway: a narrated "GTA 6 myths busted" or "GTA 5 vs 6 detail" Short is the best fit for the waiting narrated batch.
+
+## 27 Dec 12:50 UTC (vidiq_trending_videos, Shorts, "GTA 6", English, recentVph, since 20 Dec, 5 credits)
+- Myth busting keeps growing: "Busting GTA 6 Myths" (Leonida Files, 351 subs) is now 2.83M views (848k yesterday), 58 s. This is the clearest signal for our "did you know"/myths narrated format.
+- "GTA 6 vs GTA 5" comparisons are steady: Stunt Master 554k (16 s), Game Forensics "Physics Comparison: GTA 6 vs GTA 5" 49k in 15 h (25 s), GAGA Gaming "Ambulance Evolution GTA 3 to 6" 65k.
+- Memes and edits: "GTA 6 MEMES" (Quanito) 1.3M in 32 h (16 s); "Roblox or GTA 6?" 3.15M.
+- Discovery and mechanics: "Hunting in GTA 6.." (133 subs, 123k, 4.2% engagement, 52 s) - but hunting = in-game animal harm, which we cut. "GTA 6 Focus Mode Explained" (367 subs, 40k) - mechanic explainers work for tiny channels.
+- Takeaway (unchanged): the narrated batch should lead with a "GTA 6 myths busted" or "GTA 5 vs 6 physics" Short; a "mechanic explained" Short is a cheap second option.

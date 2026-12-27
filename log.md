@@ -3749,3 +3749,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 27 Dec 11:50 (vl3)
 - 15 new clips listed, none usable: CaseOh and ohnePixel on Minecraft, Ludwig at The Game Awards, Xiuder (Italian, crocodile clip), Speed IRL, Jason, Jynxzi chess, Kai gifts, Loserfruit, Ronaldo off-GTA. No new previews.
 - Counts: narrated 1, reactions 15 posted + 60 awaiting approval, fact 0. Credits used on 27 Dec: 5.
+
+## 27 Dec 12:50 (vl4)
+- Trends check done (5 credits): myth busting (Leonida Files 2.83M) and GTA 5 vs 6 physics comparisons still lead; mechanic explainers work for tiny channels. research/trends.md updated.
+- 12 new clips listed. Checked SnapsCube "liftoff" (GTA VI physics glitch: upturned car launches into the air) - too dark and small for a phone, VTuber avatar, burned-in swear; skipped. DarkViperAU 5 s too short. ohnePixel Fortnite; Jason, Jynxzi, Kai, Ronaldo, xQc off-GTA. No new previews.
+- Counts: narrated 1, reactions 15 posted + 60 awaiting approval, fact 0. Credits used on 27 Dec: 10.
