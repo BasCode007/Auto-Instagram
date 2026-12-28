@@ -3893,3 +3893,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 13 new clips listed. Preview 64 built and sent: clips/nolz-plane-shot-down.json (NolzWanted, GTA VI category, "Why You Should NEVER Text and FLY!"): dusk plane flight with 5 stars, shot and set on fire, bails out with a parachute and still crashes - wasted. Segment 5.0-26.8, render 21.8 s, facecam [0.0,0.353,0.232,0.275], burn_captions true, no swears. Hook "SHOT DOWN MID-AIR IN GTA 6... THE PARACHUTE DID NOT SAVE HIM". Tags #GTA6Plane #GTA6Crash #GTA6Funny #NolzWanted.
 - Speed x2 checked: Zelda: Ocarina of Time. Jason, Kai, Lacy (sponsored R6 tourney / Just Chatting), Ronaldo, Peanut (Tarkov) off-GTA by title. 
 - Counts: narrated 1, reactions 15 posted + 64 awaiting approval, fact 0. Credits used on 28 Dec: 10.
+
+## 28 Dec 20:50 (vo9)
+- 13 new clips listed. Checked two GTA VI clips, both skipped and deleted:
+  - Ludwig "Happens when one tries to do fraud" (Ludwig is on GTA VI): sponsor overlay ("CATCH ME AT" event banner) across the frame, rear shots of a revealing outfit, swears ("Fuck it").
+  - andersonjph "He's out cold": 13 s, no facecam, dark, pause menu, mission failed.
+- Speed "let me hope on top" is Fortnite; Jason, Jynxzi, Lacy, Ronaldo, Peanut, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 64 awaiting approval, fact 0. Credits used on 28 Dec: 10.
