@@ -3804,3 +3804,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Daily checks: vidiq_user_videos (5 credits) - newest public Shorts (5-8 Dec) still at 0-7 views each; no uploads since 8 Dec because the 61 previews await approval. vidiq_balance (free): 2,035 credits (1,905 renewable + 130 add-on), renews 18 Jan 2027.
 - 18 new clips listed. Checked QuarterJade (GTA VI category, but the clip is a full-screen facecam, no gameplay) and LuckyChamu (pause menu, off-game talk about vaping, swears) - both skipped. Just_Japahef Italian; Kai "playing too much GTA" is Just Chatting; others off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 61 awaiting approval, fact 0. Credits used on 28 Dec: 5.
+
+## 28 Dec 01:50 (vm8)
+- 30 new clips listed, none from the GTA VI category or IShowSpeed. Spot-checked categories: Peanut x2 Escape from Tarkov, Lacy Just Chatting + Rainbow Six Siege, xQc Just Chatting; Jynxzi chess, others off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 61 awaiting approval, fact 0. Credits used on 28 Dec: 5.
