@@ -3863,3 +3863,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 28 Dec 14:50 (vo3)
 - 14 new clips listed, none from the GTA VI category. Checked Speed "gta" (GTA VI): dark night run through a waterfront after a car scene, then Speed drops into the water and the mission fails; mostly in-game dialogue, little reaction from Speed, objective text mentions a drug location - skipped and deleted. Other Speed clip Just Chatting; CaseOh x2 Games + Demos; Jason, Kai, Ronaldo, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 10.
+
+## 28 Dec 15:50 (vo4)
+- 22 new clips listed. Checked four GTA VI clips, all skipped and deleted:
+  - Lemonbun "I wonder what's in the trunk": a tiger jumps out of a van and kills the player (good reaction, "Bad kitty!"), but at 16.5-20 s the player locks a reticle on the tiger and an NPC aims a pistol at it (in-game animal harm, cut); the first 6 s have burned-in swear captions. What is left (6-16 s) is under the 12 s minimum.
+  - Elina "jason timestamp": driving while talking about Jason in sexual terms; body-focused facecam framing.
+  - Speed "gta": story cutscene (fake identities for "the Walkers"), Speed only says to save the game.
+  - KaneOG "tolmaidis": one line of off-game talk.
+- CaseOh x6 Games + Demos (one checked, same clipper and session); Jason, Kai, Ronaldo, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 10.
