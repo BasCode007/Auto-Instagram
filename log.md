@@ -3850,3 +3850,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 28 Dec 11:50 (vn9)
 - 16 new clips listed, none from the GTA VI category. Speed "Speed kills jamal" is IRL and "first pair of shoes" Just Chatting; Ronaldo "Ron Scares Marlon" Just Chatting; Jason, Jynxzi, Kai, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 5.
+
+## 28 Dec 12:50 (vo1)
+- 13 new clips listed, none from the GTA VI category. Checked Speed "hj" (GTA VI): mission transition with white-out and black frames, then walking to a hangar; little reaction - skipped and deleted. Other Speed clip and Ronaldo "HOW DID AI KNOW THE LOCATION?!" Just Chatting; Jason, Kai, Lacy, xQc off-GTA by title. No new previews.
+- Trends (5 credits): research/trends.md updated. "Busting GTA 6 Myths" at 4.34M; memes and GTA 5 vs 6 comparisons keep growing.
+- Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 10.

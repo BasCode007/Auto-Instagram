@@ -349,3 +349,10 @@ Takeaways for us:
 - Memes and edits: "GTA 6 MEMES" (Quanito) 1.3M in 32 h (16 s); "Roblox or GTA 6?" 3.15M.
 - Discovery and mechanics: "Hunting in GTA 6.." (133 subs, 123k, 4.2% engagement, 52 s) - but hunting = in-game animal harm, which we cut. "GTA 6 Focus Mode Explained" (367 subs, 40k) - mechanic explainers work for tiny channels.
 - Takeaway (unchanged): the narrated batch should lead with a "GTA 6 myths busted" or "GTA 5 vs 6 physics" Short; a "mechanic explained" Short is a cheap second option.
+
+## 28 Dec 12:50 UTC (vidiq_trending_videos, Shorts, "GTA 6", English, recentVph, since 21 Dec, 5 credits)
+- Myth busting is still the top signal: "Busting GTA 6 Myths" (Leonida Files, 351 subs) is now 4.34M views (2.83M yesterday), 58 s.
+- Memes and edits: "GTA 6 Aura" (Gyro Edits) 1.14M in under a day (18 s); "GTA 6 MEMES" (Quanito) 2.14M (1.3M yesterday); "Roblox or GTA 6?" 3.81M. Aura/cinematic edits are other pages' style; we don't repost edits.
+- Comparisons: "GTA 6 vs GTA 5" (Stunt Master) 673k (554k yesterday); new "GTA 5 is in GTA 6???" (TDAWG Plays) 117k in 18 h, 40 s.
+- Comedy: "GTA 6 Grandma" (Ben Esherick) 180k in 13 h, 4.9% engagement.
+- Takeaway (unchanged): lead the narrated batch with a "GTA 6 myths busted" Short, then a "GTA 5 vs 6" comparison.
