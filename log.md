@@ -3813,3 +3813,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 17 new clips listed. NEW PREVIEW 62: clips/berticuss-bike-pole.json (Berticuss GTA VI: motorcycle hits a pole at a rail crossing, rider ragdolls, gets up and rides off - crash physics). Stack layout, facecam measured [0,0.315,0.172,0.375] (normal head-and-shoulders), segments 0-11.0 + 12.6-18.0 = 16.4 s ('god damn it' cut out; 'shit' at 3.9 s muted - verified -inf RMS 3.8-4.6 s and kept off captions). Hook emoji removed (rendered as a box). Sent to owner.
 - Speed "fly n fire": same silent storm-mission series (night firefight, swear subtitles) - skipped. Others off-GTA/Just Chatting by title. Note: make_clip's MUTE_RE does not cover "damn"/"god damn"; cut such lines by segment gaps when needed.
 - Counts: narrated 1, reactions 15 posted + 62 awaiting approval, fact 0. Credits used on 28 Dec: 5.
+
+## 28 Dec 03:50 (vn1)
+- 20 new clips listed. NEW PREVIEW 63: clips/berticuss-pet-cow.json (Berticuss GTA VI: walks up to cattle at a farm pond to pet one, the cow charges and knocks the player flat, player flees over a fence - "Don't hurt me"). Stack layout, 22.0 s (8.0-30.0), facecam [0,0.311,0.172,0.378], no swears. Checked at 2 fps that the player never strikes the animal (animal attacking player = allowed). Sent to owner.
+- Apollolol "did you crash" 7 s (under 12 s minimum). Others off-GTA/Just Chatting by title. No other previews.
+- Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 5.
