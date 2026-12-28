@@ -3876,3 +3876,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 28 Dec 16:50 (vo5)
 - 8 new clips listed, none from the GTA VI category. ohnePixel is live on GTA 6 ("[DROPS] GTA 6 FULL PLAYTHROUGH"); checked both new clips: routine early-game driving with no speech at all (transcript empty) - skipped and deleted. Speed "balloon", Jason, Jynxzi, Kai off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 10.
+
+## 28 Dec 17:50 (vo6)
+- 19 new clips listed. Kai is back on GTA VI in a money-race event (multi-cam competition overlay; Dutch-titled clips by ezra76). Checked three, all skipped and deleted:
+  - "Kai gaat dood met ruim $500K": heist shootout ending in blood pools and a close-up of the dead character's face (gore close-up), heavy swearing.
+  - "De laatste seconden, Speed wint": carrying a robbery bag out of a vape/smoke shop, little reaction.
+  - "Terug naar $0": mostly a static phone menu.
+- krysttl "he had it coming" (GTA VI): dark night drive, runs someone over, almost silent - skipped and deleted. yayahuz Portuguese, HortyUnderscore French, Chloeyummyyy "introduction" not opened. Peanut "Great kill" is Escape from Tarkov. Jason, Jynxzi, Ronaldo, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 10.
