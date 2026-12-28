@@ -3830,3 +3830,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 28 Dec 06:50 (vn4)
 - 19 new clips listed, none from the GTA VI category or IShowSpeed. Checked categories: Kai x3 Just Chatting/IRL, CaseOh Games + Demos; ohnePixel word game, Jason, Jynxzi, Peanut, Ronaldo, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 5.
+
+## 28 Dec 07:50 (vn5)
+- 15 new clips listed. Speed "them call speed Ronaldo" is IRL; CaseOh "CASE IN THE GAME" is Games + Demos; yayahuz (GTA VI) Portuguese; Jason, Kai, Lacy, Peanut off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 5.
