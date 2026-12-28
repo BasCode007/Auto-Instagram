@@ -3908,3 +3908,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 28 Dec 22:50 (vp2)
 - 30 new clips listed. Speed "Speed finds his lookalike" (GTA VI): same convenience-store clerk moment already built twice (clips/ishowspeed-npc-looks-like-him.json, clips/speed-npc-lookalike.json) - repeat, skipped and deleted. fuslie "killing a lizard" (GTA VI) skipped by title (in-game animal harm); KandiCabri French. Ludwig is on a Krillion tournament (one clip checked: Just Chatting). Jynxzi, Kai, Lacy, Ronaldo, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 64 awaiting approval, fact 0. Credits used on 28 Dec: 10.
+
+## 28 Dec 23:50 (vp3)
+- 31 new clips listed. Checked four GTA VI category clips, all skipped and deleted:
+  - catsen "Ouch": nude-looking character, wasted after a rooftop fall; swear at 32 s.
+  - NolzWanted "Entering The Multiverse": modded muscle character punching NPCs (incl. women) while comparing them to real celebrities; "want to smoke".
+  - BluKitsune9 "Sneaky Trip": dark night crouch walk, VTuber avatar, nothing happens.
+  - srt1209 "money glitch": silent, no facecam, exploit tutorial.
+- Skipped by title: Nixokimi (Spanish, "shot his own head off"), hanner "small meat" (innuendo), nyanners "fetish with a dog". Ludwig still on Krillion; Jynxzi, Kai, Lacy, Ronaldo, Peanut, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 64 awaiting approval, fact 0. Credits used on 28 Dec: 10.
