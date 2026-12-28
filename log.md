@@ -3818,3 +3818,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 20 new clips listed. NEW PREVIEW 63: clips/berticuss-pet-cow.json (Berticuss GTA VI: walks up to cattle at a farm pond to pet one, the cow charges and knocks the player flat, player flees over a fence - "Don't hurt me"). Stack layout, 22.0 s (8.0-30.0), facecam [0,0.311,0.172,0.378], no swears. Checked at 2 fps that the player never strikes the animal (animal attacking player = allowed). Sent to owner.
 - Apollolol "did you crash" 7 s (under 12 s minimum). Others off-GTA/Just Chatting by title. No other previews.
 - Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 5.
+
+## 28 Dec 04:50 (vn2)
+- 14 new clips listed. CaseOh is live (Are You Smarter Than a 5th Grader?, Games + Demos, Just Chatting - no GTA; the "gta6 cup" clip is Games + Demos). BruceDropEmOff "HUH" (GTA VI): pause menu for 20 of 30 s plus explicit sexual remarks - skipped and deleted. Lacy Just Chatting; others off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 5.
