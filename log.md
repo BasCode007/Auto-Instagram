@@ -3855,3 +3855,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 13 new clips listed, none from the GTA VI category. Checked Speed "hj" (GTA VI): mission transition with white-out and black frames, then walking to a hangar; little reaction - skipped and deleted. Other Speed clip and Ronaldo "HOW DID AI KNOW THE LOCATION?!" Just Chatting; Jason, Kai, Lacy, xQc off-GTA by title. No new previews.
 - Trends (5 credits): research/trends.md updated. "Busting GTA 6 Myths" at 4.34M; memes and GTA 5 vs 6 comparisons keep growing.
 - Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 10.
+
+## 28 Dec 13:50 (vo2)
+- 15 new clips listed. Checked two GTA VI category clips: parkenharbor "jason splat" (night motorbike crash off an overpass, wasted) - the streamer talks about gift shopping and books throughout (off-game talk) - skipped; NolzWanted "Hiding from The Cop Successfully" - 48 s of a near-static view behind a restaurant counter, cop barely visible - skipped. Both deleted. Speed clips (categories not checked, untitled), CaseOh, Jynxzi, Kai, Lacy, Ronaldo, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 10.
