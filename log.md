@@ -3900,3 +3900,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - andersonjph "He's out cold": 13 s, no facecam, dark, pause menu, mission failed.
 - Speed "let me hope on top" is Fortnite; Jason, Jynxzi, Lacy, Ronaldo, Peanut, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 64 awaiting approval, fact 0. Credits used on 28 Dec: 10.
+
+## 28 Dec 21:50 (vp1)
+- 11 new clips listed. Only GTA VI category clip is salomelons "Dress check salome!" - outfit-focused by title, not opened (body-focused framing rule). Speed x2: Fortnite and no category (usually IRL). Jason, Jynxzi, Lacy (Just Chatting), xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 64 awaiting approval, fact 0. Credits used on 28 Dec: 10.
