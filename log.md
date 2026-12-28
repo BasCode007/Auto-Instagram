@@ -3888,3 +3888,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 28 Dec 18:50 (vo7)
 - 13 new clips listed. Only GTA VI category clip is HortyUnderscore (French) - skipped. Jason, Kai, Lacy (Just Chatting), xQc off-GTA by title; categories not checked. No new previews.
 - Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 10.
+
+## 28 Dec 19:50 (vo8)
+- 13 new clips listed. Preview 64 built and sent: clips/nolz-plane-shot-down.json (NolzWanted, GTA VI category, "Why You Should NEVER Text and FLY!"): dusk plane flight with 5 stars, shot and set on fire, bails out with a parachute and still crashes - wasted. Segment 5.0-26.8, render 21.8 s, facecam [0.0,0.353,0.232,0.275], burn_captions true, no swears. Hook "SHOT DOWN MID-AIR IN GTA 6... THE PARACHUTE DID NOT SAVE HIM". Tags #GTA6Plane #GTA6Crash #GTA6Funny #NolzWanted.
+- Speed x2 checked: Zelda: Ocarina of Time. Jason, Kai, Lacy (sponsored R6 tourney / Just Chatting), Ronaldo, Peanut (Tarkov) off-GTA by title. 
+- Counts: narrated 1, reactions 15 posted + 64 awaiting approval, fact 0. Credits used on 28 Dec: 10.
