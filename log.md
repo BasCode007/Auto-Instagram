@@ -3904,3 +3904,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 28 Dec 21:50 (vp1)
 - 11 new clips listed. Only GTA VI category clip is salomelons "Dress check salome!" - outfit-focused by title, not opened (body-focused framing rule). Speed x2: Fortnite and no category (usually IRL). Jason, Jynxzi, Lacy (Just Chatting), xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 64 awaiting approval, fact 0. Credits used on 28 Dec: 10.
+
+## 28 Dec 22:50 (vp2)
+- 30 new clips listed. Speed "Speed finds his lookalike" (GTA VI): same convenience-store clerk moment already built twice (clips/ishowspeed-npc-looks-like-him.json, clips/speed-npc-lookalike.json) - repeat, skipped and deleted. fuslie "killing a lizard" (GTA VI) skipped by title (in-game animal harm); KandiCabri French. Ludwig is on a Krillion tournament (one clip checked: Just Chatting). Jynxzi, Kai, Lacy, Ronaldo, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 64 awaiting approval, fact 0. Credits used on 28 Dec: 10.
