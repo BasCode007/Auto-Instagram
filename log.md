@@ -3884,3 +3884,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - "Terug naar $0": mostly a static phone menu.
 - krysttl "he had it coming" (GTA VI): dark night drive, runs someone over, almost silent - skipped and deleted. yayahuz Portuguese, HortyUnderscore French, Chloeyummyyy "introduction" not opened. Peanut "Great kill" is Escape from Tarkov. Jason, Jynxzi, Ronaldo, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 10.
+
+## 28 Dec 18:50 (vo7)
+- 13 new clips listed. Only GTA VI category clip is HortyUnderscore (French) - skipped. Jason, Kai, Lacy (Just Chatting), xQc off-GTA by title; categories not checked. No new previews.
+- Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 10.
