@@ -3872,3 +3872,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - KaneOG "tolmaidis": one line of off-game talk.
 - CaseOh x6 Games + Demos (one checked, same clipper and session); Jason, Kai, Ronaldo, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 10.
+
+## 28 Dec 16:50 (vo5)
+- 8 new clips listed, none from the GTA VI category. ohnePixel is live on GTA 6 ("[DROPS] GTA 6 FULL PLAYTHROUGH"); checked both new clips: routine early-game driving with no speech at all (transcript empty) - skipped and deleted. Speed "balloon", Jason, Jynxzi, Kai off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 10.
