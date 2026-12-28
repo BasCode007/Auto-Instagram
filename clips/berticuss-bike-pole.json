@@ -1,0 +1,119 @@
+{
+ "id": "berticuss-bike-pole",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/506946946__FaithfulSuperPangolinPunchTrees-jyU1TLPfQckjgihr.mp4",
+ "source_url": "https://www.twitch.tv/berticuss/clip/FaithfulSuperPangolinPunchTrees-jyU1TLPfQckjgihr",
+ "source_range": null,
+ "creator": "Berticuss",
+ "hook": "GTA 6 BIKE PHYSICS: ONE POLE AND IT WAS OVER...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 11.0,
+   "x": 0.55,
+   "zoom": 1.12,
+   "y": 0.0
+  },
+  {
+   "start": 12.6,
+   "end": 18.0,
+   "x": 0.55,
+   "zoom": 1.12,
+   "y": 0.0
+  }
+ ],
+ "words": [
+  [
+   "shit",
+   3.86,
+   4.62
+  ],
+  [
+   "crying",
+   4.62,
+   5.8
+  ],
+  [
+   "out",
+   9.48,
+   9.68
+  ],
+  [
+   "loud",
+   9.68,
+   9.98
+  ],
+  [
+   "god",
+   11.12,
+   11.56
+  ],
+  [
+   "damn",
+   11.56,
+   12.06
+  ],
+  [
+   "it",
+   12.06,
+   12.5
+  ],
+  [
+   "it's",
+   15.36,
+   15.8
+  ],
+  [
+   "a",
+   15.8,
+   15.88
+  ],
+  [
+   "day",
+   15.88,
+   16.22
+  ],
+  [
+   "i",
+   17.2,
+   17.64
+  ],
+  [
+   "thought",
+   17.64,
+   17.94
+  ],
+  [
+   "it",
+   17.94,
+   18.18
+  ]
+ ],
+ "burn_captions": true,
+ "facecam": [
+  0.0,
+  0.315,
+  0.172,
+  0.375
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "notes": "Streamer: Berticuss (twitch.tv/berticuss), GTA VI, 27-28 Dec. Player on a motorcycle hits a pole at a rail crossing (~6 s), rider ragdolls onto the road, gets back up and rides off. Streamer reacts ('crying out loud'). Swears at 3.9 s ('shit') muted via words; 'god damn it' at 11.1-12.5 s cut out (gap 11.0-12.6). Facecam is a normal head-and-shoulders shot (measured 0-330 x 340-745 px). Burned captions on (clip has none).",
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "cover_at": 7.0,
+ "captions": {
+  "instagram": "One pole. That's all it took 😭🏍️\nGTA 6 bike physics hit different\n\nWould you have made that turn? 👇\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Crash #GTA6Funny #Berticuss",
+  "tiktok": "",
+  "youtube_title": "GTA 6 Bike Physics: One Pole Ended It 😭🏍️ #GTA6",
+  "youtube_shorts": "One pole and the ride was over 😭\nWould you have made that turn? 👇\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Crash #GTA6Funny #Berticuss #Shorts"
+ }
+}

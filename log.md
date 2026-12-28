@@ -3808,3 +3808,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 28 Dec 01:50 (vm8)
 - 30 new clips listed, none from the GTA VI category or IShowSpeed. Spot-checked categories: Peanut x2 Escape from Tarkov, Lacy Just Chatting + Rainbow Six Siege, xQc Just Chatting; Jynxzi chess, others off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 61 awaiting approval, fact 0. Credits used on 28 Dec: 5.
+
+## 28 Dec 02:50 (vm9)
+- 17 new clips listed. NEW PREVIEW 62: clips/berticuss-bike-pole.json (Berticuss GTA VI: motorcycle hits a pole at a rail crossing, rider ragdolls, gets up and rides off - crash physics). Stack layout, facecam measured [0,0.315,0.172,0.375] (normal head-and-shoulders), segments 0-11.0 + 12.6-18.0 = 16.4 s ('god damn it' cut out; 'shit' at 3.9 s muted - verified -inf RMS 3.8-4.6 s and kept off captions). Hook emoji removed (rendered as a box). Sent to owner.
+- Speed "fly n fire": same silent storm-mission series (night firefight, swear subtitles) - skipped. Others off-GTA/Just Chatting by title. Note: make_clip's MUTE_RE does not cover "damn"/"god damn"; cut such lines by segment gaps when needed.
+- Counts: narrated 1, reactions 15 posted + 62 awaiting approval, fact 0. Credits used on 28 Dec: 5.
