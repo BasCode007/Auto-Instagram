@@ -3822,3 +3822,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 28 Dec 04:50 (vn2)
 - 14 new clips listed. CaseOh is live (Are You Smarter Than a 5th Grader?, Games + Demos, Just Chatting - no GTA; the "gta6 cup" clip is Games + Demos). BruceDropEmOff "HUH" (GTA VI): pause menu for 20 of 30 s plus explicit sexual remarks - skipped and deleted. Lacy Just Chatting; others off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 5.
+
+## 28 Dec 05:50 (vn3)
+- 20 new clips listed. Checked fuslie (GTA VI category): game screen is black for the whole clip, only facecam and off-game bathroom talk - skipped and deleted. little_aoi_desu Japanese; salmmus 6 s; xQc x4 Just Chatting; CaseOh Backrooms-style horror ("Ben"), Peanut, Jason, Ronaldo off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 63 awaiting approval, fact 0. Credits used on 28 Dec: 5.
