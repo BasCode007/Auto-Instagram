@@ -3799,3 +3799,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 27 Dec 23:50 (vm6)
 - 26 new clips listed. Checked (GTA VI): Apollolol "Reckless ambulancing" (body-focused rear framing of a tight dress; deleted), PrimatePaige "AH HELL NAHH" (spoken swear, dark interior, revealing outfit; deleted), Speed "kaboom" (storm-mission helicopter/boat chase, streamer silent, swear subtitles; B-roll, same mission as earlier). Xiuder_ Italian; Speed "jxl" GTA VI but same uploader's storm-mission series, not opened; xQc Just Chatting; Lacy Just Chatting; others off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 61 awaiting approval, fact 0. Credits used on 27 Dec: 10 (engagement 5 + trends 5).
+
+## 28 Dec 00:50 (vm7)
+- Daily checks: vidiq_user_videos (5 credits) - newest public Shorts (5-8 Dec) still at 0-7 views each; no uploads since 8 Dec because the 61 previews await approval. vidiq_balance (free): 2,035 credits (1,905 renewable + 130 add-on), renews 18 Jan 2027.
+- 18 new clips listed. Checked QuarterJade (GTA VI category, but the clip is a full-screen facecam, no gameplay) and LuckyChamu (pause menu, off-game talk about vaping, swears) - both skipped. Just_Japahef Italian; Kai "playing too much GTA" is Just Chatting; others off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 61 awaiting approval, fact 0. Credits used on 28 Dec: 5.
