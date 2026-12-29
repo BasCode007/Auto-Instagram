@@ -4006,3 +4006,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 29 Dec 18:50 (vr4)
 - 6 new clips listed; none from the GTA VI category. Checked: Kai "kai got scared" = Just Chatting, Speed "speed spiderman" = IRL. JasonTheWeen (IRL trip), Lacy (body remark title), xQc "FL STUDIO" off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 10.
+
+## 29 Dec 19:50 (vr5)
+- 11 new clips listed. GTA VI checked:
+  - Speed "speed crying after watching the ending of gta6": dark night ending scene (rooftop, crowd, car), no speech and no visible crying - title misleading, skipped.
+  - Speed "start": no speech, skipped.
+  - ohnePixel "the car did not survive": same moment as the 1 Dec preview ohnepixel-wrecked-supercar (Euroform garage, refuses $6K repair) re-clipped - repeat, skipped.
+- Kai "gg", Ronaldo "ron is loosing it" = Just Chatting. Izzygreenxo not checked; Jynxzi (crude title / short), ohnePixel CS match off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 10.
