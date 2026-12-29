@@ -3948,3 +3948,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 28 new clips listed. Preview 66 built and sent: clips/nolz-orca-release.json (NolzWanted, GTA VI story cutscene): orca released at the beach, flings someone into the air, then leaps. Segments 29.0-36.6 + 37.1-51.1 (render 21.6 s); 'damn' cut; ends before the in-game subtitle "Oh, shit." (51.25 s); streamer's own burned captions kept, burn_captions false; caption starts "SPOILER ⚠️".
 - Skipped: yaritaiji (Japanese, title about pain as discipline), Speed (Halloween Spider-Man stream), CaseOh 11 s / "end"; Ronaldo, Lacy, Kai, Jynxzi, Ludwig, xQc off-GTA by title; Peanut on Tarkov.
 - Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 5.
+
+## 29 Dec 06:50 (vq1)
+- 18 new clips listed. GTA VI checked: NoraExplorer "Who let her cook" = clothing-shop menu with a shirtless character trying on accessories (static menu, body-focused), skipped and deleted. Crayator 5 s. Others off-GTA by title (Ronaldo, Jynxzi, Kai, Lacy, Ludwig, JasonTheWeen); Peanut swear title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 5.
