@@ -3982,3 +3982,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 11 new clips listed; nothing usable. GTA VI category: Peter "lubricant" 6 s (too short, innuendo title). Speed "ayoo", Kai, JasonTheWeen, CaseOh, Ronaldo, Peanut (swear title, 9 s), xQc off-GTA by title. No new previews.
 - Trends (vidiq_trending_videos, 5 credits): research/trends.md "29 Dec 12:50 UTC". Lookalike/discovery (5.8M), myth-busting (5.0M), GTA 5 vs 6 details (3.8M), physics (209k) lead.
 - Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 10.
+
+## 29 Dec 13:50 (vq8)
+- 8 new clips listed; nothing new in the GTA VI category. Checked: Speed "w speed" = Fortnite, Kai "w kai" = Just Chatting, xQc "wtf XQC is doing" = Just Chatting. JasonTheWeen (boxing, twerk, twins) and Speed "motivation" off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 10.
