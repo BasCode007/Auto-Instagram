@@ -3956,3 +3956,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 29 Dec 07:50 (vq2)
 - 10 new clips listed; nothing new in the GTA VI category. Checked: Speed "games" = Fortnite, JasonTheWeen "Jason got set setup" = Just Chatting. CaseOh, Kai, Lacy (Santa IRL), xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 5.
+
+## 29 Dec 08:50 (vq3)
+- 16 new clips listed. GTA VI checked: TeaWithMandy "All I wanted was those glasses" (glasses clipped into a shop wall) - dark interior, the glitch barely readable, swear with burned-in starred caption at 21 s; skipped and deleted. Speed "speed playing gta 6" is 10 s (under 12 s). AlinaRinRin Russian. CaseOh, JasonTheWeen, Kai, Ronaldo, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 5.
