@@ -3943,3 +3943,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 24 new clips listed. Preview 65 built and sent: clips/nolz-grenade-backfire.json (NolzWanted, GTA VI): grenades in a bridge control room, third one gets the player wasted. Segments 0-10.35 + 12.4-29.0 (render 27.0 s), 'damn' at 10.4 cut, stack layout, burned captions.
 - Skipped: BluKitsune9 "Jason Took the Express Way" (VTuber avatar, ends on 16 s of pause menu); Lacy "drives off" and Ronaldo "STOP THE CAR" = Just Chatting; Lacy clip with an antisemitic-looking title; Speed "showing his body" (body-focused by title). GoOffKings 10 s, TeaWithMandy 16 s not checked. Peanut on Tarkov.
 - Counts: narrated 1, reactions 15 posted + 65 awaiting approval, fact 0. Credits used on 29 Dec: 5.
+
+## 29 Dec 05:50 (vp9)
+- 28 new clips listed. Preview 66 built and sent: clips/nolz-orca-release.json (NolzWanted, GTA VI story cutscene): orca released at the beach, flings someone into the air, then leaps. Segments 29.0-36.6 + 37.1-51.1 (render 21.6 s); 'damn' cut; ends before the in-game subtitle "Oh, shit." (51.25 s); streamer's own burned captions kept, burn_captions false; caption starts "SPOILER ⚠️".
+- Skipped: yaritaiji (Japanese, title about pain as discipline), Speed (Halloween Spider-Man stream), CaseOh 11 s / "end"; Ronaldo, Lacy, Kai, Jynxzi, Ludwig, xQc off-GTA by title; Peanut on Tarkov.
+- Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 5.
