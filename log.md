@@ -3998,3 +3998,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 29 Dec 16:50 (vr2)
 - 17 new clips listed; none from the GTA VI category. Checked: Speed "ggggg" = EA Sports FC 27; Kai x2, xQc ".", Ronaldo "YouGoodMud" = Just Chatting. CaseOh, JasonTheWeen (snow trip, IRL), Jynxzi "high elo play" off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 10.
+
+## 29 Dec 17:50 (vr3)
+- 13 new clips listed. GTA VI checked: Speed "hh" = story phone-call cutscene (nightclub / Mega Mundo), in-game dialogue swears repeatedly, no reaction - skipped and deleted. Speed "gggg" = EA Sports FC 27, Speed "W Teddy" category NA, Kai "kk" = IRL, xQc "new game" = Just Chatting. Elina "snowflake" not checked (channel skipped before). JasonTheWeen (snow trip), ohnePixel "hltv", Ronaldo ("ayo", "jerkin") off-GTA/unsuitable by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 10.
