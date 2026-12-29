@@ -3931,3 +3931,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 29 Dec 02:50 (vp6)
 - 24 new clips listed. GTA VI category checked: LuckyChamu "Gustavo, I don't like that you're moving outside" (player stands still in a vault room while an NPC partner fights off-screen for ~35 s; static, small facecam) and novi (silent) - both skipped and deleted. Nixstah 9 s (too short). Peanut on Tarkov, others off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 64 awaiting approval, fact 0. Credits used on 29 Dec: 5.
+
+## 29 Dec 03:50 (vp7)
+- 29 new clips listed. GTA VI checked, both skipped and deleted:
+  - Speed "GTA6 with i show speed": bank-robbery shootout, but Speed only says "Where's our car?" three times (little reaction), bodies on the floor.
+  - Loya "Surprise MF!": cop takedown, then 10 s on the pause menu; swears with burned-in starred captions.
+- Kai "jewelry store" = Just Chatting. salomelons dress/dance clips skipped by title; PrimatePaige 14 s with no clear GTA hook. Peanut on Tarkov, others off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 64 awaiting approval, fact 0. Credits used on 29 Dec: 5.
