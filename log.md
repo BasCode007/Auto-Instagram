@@ -3960,3 +3960,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 29 Dec 08:50 (vq3)
 - 16 new clips listed. GTA VI checked: TeaWithMandy "All I wanted was those glasses" (glasses clipped into a shop wall) - dark interior, the glitch barely readable, swear with burned-in starred caption at 21 s; skipped and deleted. Speed "speed playing gta 6" is 10 s (under 12 s). AlinaRinRin Russian. CaseOh, JasonTheWeen, Kai, Ronaldo, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 5.
+
+## 29 Dec 09:50 (vq4)
+- 8 new clips listed. GTA VI checked: Vinesauce "the perfect escape" = scooter hits a bus and is launched onto a rooftop (great physics moment, but almost silent, so not a reaction) - logged in research/longform.md for the narrated/glitch batch, file kept. Marzzzzy "A lot of raccoons": dark night ride then 8 s of map - skipped and deleted. Speed "pick up" = Zelda: Ocarina of Time. CaseOh, JasonTheWeen, Lacy, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 5.
