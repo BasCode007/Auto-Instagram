@@ -356,3 +356,12 @@ Takeaways for us:
 - Comparisons: "GTA 6 vs GTA 5" (Stunt Master) 673k (554k yesterday); new "GTA 5 is in GTA 6???" (TDAWG Plays) 117k in 18 h, 40 s.
 - Comedy: "GTA 6 Grandma" (Ben Esherick) 180k in 13 h, 4.9% engagement.
 - Takeaway (unchanged): lead the narrated batch with a "GTA 6 myths busted" Short, then a "GTA 5 vs 6" comparison.
+
+## 29 Dec 12:50 UTC (vidiq_trending_videos, Shorts, "GTA 6", English, recentVph, since 22 Dec, 5 credits)
+- "I found GTA 7 protagonist in GTA 6" (DragonsDream, 104 s): 5.82M views, 336k likes - lookalike/discovery hook still the top format.
+- "Busting GTA 6 Myths" (Leonida Files, 351 subs): 5.00M (was 4.34M yesterday) - myth-busting keeps climbing from a tiny channel.
+- "GTA 6 Aura" (Gyro Edits, 18 s): 2.05M (1.14M yesterday), 15.7k comments.
+- "OBSESSIVE DETAILS COMPARISON - GTA 6 VS GTA 5" (Vililo, 15 s): 3.81M - GTA 5 vs 6 detail comparison is huge in 15 s.
+- "Roblox or GTA 6?" 4.26M; "GTA 6 MEMES" (Quanito) 2.53M.
+- New: "GTA 6 'Scrapped Features'" (Ben Esherick, 1.48M subs) 36k in 7 h, 9.2% engagement; "GTA 6 secret ending!!" (small channel, 63 s) 125k; "GTA 6 Physics" (RPM Gaming, 16 s) 209k.
+- Takeaway for our narrated batch: (1) a 15-20 s "GTA 6 vs GTA 5 details" Short, (2) a "GTA 6 physics" Short (the Vinesauce scooter launch logged 29 Dec 09:50 fits), (3) myth-busting and endings still pull. Every claim must be shown in real GTA 6 footage.

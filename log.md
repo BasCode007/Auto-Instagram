@@ -3977,3 +3977,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 29 Dec 11:50 (vq6)
 - 11 new clips listed. GTA VI checked: Speed "ishiwspeed play gta6" = seaplane-escape cutscene with a wounded, bloodied passenger; in-game subtitles "Oh, shit" and "stay the f*** out of the way" burned in (16-20 s) plus Speed's own swears - skipped and deleted. ohnePixel "1" = Counter-Strike, xQc "Graphics 2" = Just Chatting. Elina "tenzin" not checked (earlier Elina clip skipped for body-focused talk). CaseOh, Kai, Lacy, Ludwig off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 5.
+
+## 29 Dec 12:50 (vq7)
+- 11 new clips listed; nothing usable. GTA VI category: Peter "lubricant" 6 s (too short, innuendo title). Speed "ayoo", Kai, JasonTheWeen, CaseOh, Ronaldo, Peanut (swear title, 9 s), xQc off-GTA by title. No new previews.
+- Trends (vidiq_trending_videos, 5 credits): research/trends.md "29 Dec 12:50 UTC". Lookalike/discovery (5.8M), myth-busting (5.0M), GTA 5 vs 6 details (3.8M), physics (209k) lead.
+- Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 10.
