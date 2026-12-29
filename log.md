@@ -4023,3 +4023,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - Chris Melberger "Why'd it give me this car?": vehicle-menu complaint, mostly swears.
 - Speed "w speed", Kai "is that your car", xQc "fksdkdf" = Just Chatting. Jynxzi (chess), Kai shop riddles, Speed "Anouncment"/"new shoe", other xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 10.
+
+## 29 Dec 21:50 (vr7)
+- 18 new clips listed. GTA VI checked, all skipped and deleted:
+  - Speed "hi" (x2): story cutscenes (Kevin intro / cruise-ship briefing), in-game swears, no reaction.
+  - CashNastyGaming "Unc won the race": no speech at all.
+- Speed "sports brand", Kai "disrep", Ronaldo x2 = Just Chatting. Jynxzi (crude title, chess), Ludwig "scam line", xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 10.
