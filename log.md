@@ -3924,6 +3924,6 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Balance: 2,025 credits (1,895 renewable + 130 add-on), renews 18 Jan 2027.
 - Counts: narrated 1, reactions 15 posted + 64 awaiting approval, fact 0. Credits used on 29 Dec: 5.
 
-## 29 Dec 01:50 (vp6)
+## 29 Dec 01:50 (vp5)
 - 28 new clips listed. GTA VI category: only 5opka (Russian, crude title) and salomelons "dress check #2" (body-focused by title), both skipped. Checked: Speed "game" = Fortnite, Speed "Spider-Man from Iraq" = IRL, JasonTheWeen "jason a monkey" = Just Chatting. Peanut on Tarkov, Ludwig on Krillion; others off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 64 awaiting approval, fact 0. Credits used on 29 Dec: 5.
