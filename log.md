@@ -4014,3 +4014,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - ohnePixel "the car did not survive": same moment as the 1 Dec preview ohnepixel-wrecked-supercar (Euroform garage, refuses $6K repair) re-clipped - repeat, skipped.
 - Kai "gg", Ronaldo "ron is loosing it" = Just Chatting. Izzygreenxo not checked; Jynxzi (crude title / short), ohnePixel CS match off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 10.
+
+## 29 Dec 20:50 (vr6)
+- 21 new clips listed. GTA VI checked, all skipped and deleted:
+  - Speed "ishowspeed3": no speech.
+  - Speed "ishowsheed1" and "ishowsheed2": heist mission dialogue only, no reaction.
+  - Speed "hey": 60 s story-briefing conversation (freight ship, orcas, Giorgio) with repeated in-game swears.
+  - Chris Melberger "Why'd it give me this car?": vehicle-menu complaint, mostly swears.
+- Speed "w speed", Kai "is that your car", xQc "fksdkdf" = Just Chatting. Jynxzi (chess), Kai shop riddles, Speed "Anouncment"/"new shoe", other xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 10.
