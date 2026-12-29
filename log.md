@@ -3917,3 +3917,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - srt1209 "money glitch": silent, no facecam, exploit tutorial.
 - Skipped by title: Nixokimi (Spanish, "shot his own head off"), hanner "small meat" (innuendo), nyanners "fetish with a dog". Ludwig still on Krillion; Jynxzi, Kai, Lacy, Ronaldo, Peanut, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 64 awaiting approval, fact 0. Credits used on 28 Dec: 10.
+
+## 29 Dec 00:50 (vp4)
+- 30 new clips listed; none from the GTA VI category this time. Peanut's two GTA-sounding clips ("Got your back, Hutch", "what the dingle") checked: Escape from Tarkov. Ludwig still on Krillion; Jynxzi, Kai, Lacy, Ronaldo, xQc off-GTA by title. No new previews.
+- Daily engagement check (vidiq_user_videos, 5 credits): latest public Shorts are still the 7-8 Dec batch (last upload 8 Dec 22:50); views 0-7 each. Nothing new posted since, as the 64 previews await approval.
+- Balance: 2,025 credits (1,895 renewable + 130 add-on), renews 18 Jan 2027.
+- Counts: narrated 1, reactions 15 posted + 64 awaiting approval, fact 0. Credits used on 29 Dec: 5.
