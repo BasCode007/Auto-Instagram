@@ -3964,3 +3964,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 29 Dec 09:50 (vq4)
 - 8 new clips listed. GTA VI checked: Vinesauce "the perfect escape" = scooter hits a bus and is launched onto a rooftop (great physics moment, but almost silent, so not a reaction) - logged in research/longform.md for the narrated/glitch batch, file kept. Marzzzzy "A lot of raccoons": dark night ride then 8 s of map - skipped and deleted. Speed "pick up" = Zelda: Ocarina of Time. CaseOh, JasonTheWeen, Lacy, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 5.
+
+## 29 Dec 10:50 (vq5)
+- 10 new clips listed; four GTA VI clips checked, all skipped and deleted:
+  - TeaWithMandy "Lucia launcher": rocket launcher off a roof, blows a hole, falls through and is wasted (good fail), but the aiming shots frame Lucia from behind in a tight mini dress (body-focused framing).
+  - NolzWanted "Granny": "world's fastest grandma" chasing them, but the footage is just the road from a moving car; the grandma is never clearly visible.
+  - Kruzadar "crashing into a character swap": bike crash then 10 s pause menu; in-game subtitle swear at 26 s.
+  - NolzWanted "Jason Singing": dark night drive behind a truck, nothing visual.
+- fakegeoff "dM story" not checked; JasonTheWeen, Kai, Peanut, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 5.
