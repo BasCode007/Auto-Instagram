@@ -4034,3 +4034,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 29 Dec 22:50 (vr8)
 - 12 new clips listed. GTA VI category: Vegetta777 "JAJAJAJ" (Spanish, skipped). Checked: Speed "jahsidhi" = IRL; xQc "ex", "C2", "train", "b" = Just Chatting. Speed "lk" 7 s, Jynxzi, Ludwig, other xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 10. Next round (23:50) is still 29 Dec; engagement check + balance at 00:50 on 30 Dec.
+
+## 29 Dec 23:50 (vr9)
+- 16 new clips listed. GTA VI checked:
+  - Speed "hi" (DifficultMildNightingale): late-story junkyard cutscene (Jason and Lucia); Speed, 48 h into the stream, reacts "I've been up 48 hours playing this game for nothing... this can't be the ending". Built **preview 67: speed-cant-be-the-ending** (8.5-40.9 s, 32.4 s; opening swear 0-2 s and later swear 51 s cut; in-game subtitles in range clean; Speed captions burned in so burn_captions false; facecam [0.002,0.428,0.2,0.22] checked on a grid frame; cover at 4 s shows Speed + Jason). SPOILER caption. Sent.
+  - Speed "hi" (ChillySoftSwallow): mostly silent mission, skipped.
+  - ohnePixel "gta6 gets crazy": Twitch label "Sexual Themes", skipped unchecked.
+- Kai x2 = IRL/Just Chatting, xQc "i" = Just Chatting. Ludwig ("ass slap"), Jynxzi (crude title), other xQc off-GTA by title.
+- Counts: narrated 1, reactions 15 posted + 67 awaiting approval, fact 0. Credits used on 29 Dec: 10.
