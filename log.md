@@ -3938,3 +3938,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - Loya "Surprise MF!": cop takedown, then 10 s on the pause menu; swears with burned-in starred captions.
 - Kai "jewelry store" = Just Chatting. salomelons dress/dance clips skipped by title; PrimatePaige 14 s with no clear GTA hook. Peanut on Tarkov, others off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 64 awaiting approval, fact 0. Credits used on 29 Dec: 5.
+
+## 29 Dec 04:50 (vp8)
+- 24 new clips listed. Preview 65 built and sent: clips/nolz-grenade-backfire.json (NolzWanted, GTA VI): grenades in a bridge control room, third one gets the player wasted. Segments 0-10.35 + 12.4-29.0 (render 27.0 s), 'damn' at 10.4 cut, stack layout, burned captions.
+- Skipped: BluKitsune9 "Jason Took the Express Way" (VTuber avatar, ends on 16 s of pause menu); Lacy "drives off" and Ronaldo "STOP THE CAR" = Just Chatting; Lacy clip with an antisemitic-looking title; Speed "showing his body" (body-focused by title). GoOffKings 10 s, TeaWithMandy 16 s not checked. Peanut on Tarkov.
+- Counts: narrated 1, reactions 15 posted + 65 awaiting approval, fact 0. Credits used on 29 Dec: 5.
