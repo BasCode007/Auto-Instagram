@@ -3973,3 +3973,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - NolzWanted "Jason Singing": dark night drive behind a truck, nothing visual.
 - fakegeoff "dM story" not checked; JasonTheWeen, Kai, Peanut, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 5.
+
+## 29 Dec 11:50 (vq6)
+- 11 new clips listed. GTA VI checked: Speed "ishiwspeed play gta6" = seaplane-escape cutscene with a wounded, bloodied passenger; in-game subtitles "Oh, shit" and "stay the f*** out of the way" burned in (16-20 s) plus Speed's own swears - skipped and deleted. ohnePixel "1" = Counter-Strike, xQc "Graphics 2" = Just Chatting. Elina "tenzin" not checked (earlier Elina clip skipped for body-focused talk). CaseOh, Kai, Lacy, Ludwig off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 66 awaiting approval, fact 0. Credits used on 29 Dec: 5.
