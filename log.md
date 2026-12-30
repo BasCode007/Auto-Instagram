@@ -4117,3 +4117,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Trends check (vidiq_trending_videos, 5 credits) done; research/trends.md updated: GTA 6 vs 5 comparison, physics, myth-busting and "mechanic explained" Shorts keep growing.
 - 4 new clips listed; nothing new in the GTA VI category. Checked: Speed "expectations" = Just Chatting, CaseOh "wrong door" = Zangyou: Overtime. Jynxzi, other CaseOh off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 71 awaiting approval, fact 0. Credits used on 30 Dec: 10.
+
+## 30 Dec 13:50 (vt5)
+- 7 new clips listed. GTA VI category: catsen (title jokes about someone's orientation - punching-down risk), nyanners (VTuber avatar, "What was I saying?" chatter) - skipped by title. ohnePixel "bugatti p1/p2" 9-12 s (too short; p2 has the Twitch "Sexual Themes" label), "makaze 3k" 12 s CS by title. Jynxzi, Kai off-GTA by title; categories not checked. No new previews.
+- Counts: narrated 1, reactions 15 posted + 71 awaiting approval, fact 0. Credits used on 30 Dec: 10.
