@@ -4057,3 +4057,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 30 Dec 01:50 (vs2)
 - 18 new clips listed. GTA VI category: LuckyChamu "it's so crazy to me" (12 s auto-clip, too short for a reaction), Fibii (German) - skipped. Checked: Lacy "COME ON JOE" = Slots (gambling, skip), Lacy "lol" = Fortnite, xQc "x"/"GOTY in the making" = Just Chatting, Speed "fyy" category NA. Jynxzi (Krillion/chess), Kai, Ludwig, other Lacy/xQc (incl. a real-world politics clip) off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 68 awaiting approval, fact 0. Credits used on 30 Dec: 5.
+
+## 30 Dec 02:50 (vs3)
+- 24 new clips listed. GTA VI checked, both skipped and deleted:
+  - julien "Watch clip to save streak": silent apart from one off-game line.
+  - khaiek "dreluu": contains a slur.
+- Peanut "Demon Slayer Nut" = Escape from Tarkov, Lacy "Lacy's reaction" = Fortnite, CaseOh = PAWN SHIFT, Speed "spider speed" = IRL. JasonTheWeen (snow trip), Jynxzi (chess), Ludwig, other Lacy (incl. a body-insult title), Peanut, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 68 awaiting approval, fact 0. Credits used on 30 Dec: 5.
