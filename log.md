@@ -4138,3 +4138,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 30 Dec 17:50 (vt9)
 - 14 new clips listed. GTA VI category: chrismelberger "slippery pt2" (channel's clips have been mostly swearing; not used). Checked: ohnePixel "s" x2 = Counter-Strike, Kai "KAI GOT MAD SCARED" and xQc "bang bang part 1" = Just Chatting, Speed "fyy" category NA. JasonTheWeen, Jynxzi, other Kai, Ludwig, Ronaldo off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 71 awaiting approval, fact 0. Credits used on 30 Dec: 10.
+
+## 30 Dec 18:50 (vu1)
+- 12 new clips listed. GTA VI category: LRU_ROSE (Russian), Squeezie (French) - skipped.
+- ohnePixel "s"/"d" x4 (uploader 409390348) are labelled Grand Theft Auto VI but transcripts show a survey/quiz game ("name an animal that can fly", "name a Greek dish"), not GTA gameplay, with swears and a crude line - skipped. ohnePixel "fgh"/"fhhgg..." = Counter-Strike. CaseOh (12 s), JasonTheWeen, Ronaldo off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 71 awaiting approval, fact 0. Credits used on 30 Dec: 10.
