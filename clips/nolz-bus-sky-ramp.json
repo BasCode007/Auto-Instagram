@@ -1,0 +1,402 @@
+{
+ "id": "nolz-bus-sky-ramp",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/1524266395__CloudyRoundScorpionMoreCowbell-XaneLroHCBC0Vpig.mp4",
+ "source_url": "https://www.twitch.tv/nolzwanted/clip/CloudyRoundScorpionMoreCowbell-XaneLroHCBC0Vpig",
+ "source_range": null,
+ "creator": "nolzwanted",
+ "hook": "CAN A BUS CLEAR THIS SKY RAMP IN GTA 6?",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 29.0,
+   "x": 0.5,
+   "zoom": 1.12,
+   "y": 0
+  }
+ ],
+ "words": [
+  [
+   " to",
+   0.0,
+   0.32
+  ],
+  [
+   " the",
+   0.32,
+   0.48
+  ],
+  [
+   " edge",
+   0.48,
+   0.78
+  ],
+  [
+   " yeah",
+   0.78,
+   2.14
+  ],
+  [
+   " you",
+   2.14,
+   2.2
+  ],
+  [
+   " got",
+   2.2,
+   2.38
+  ],
+  [
+   " to",
+   2.38,
+   2.5
+  ],
+  [
+   " go",
+   2.5,
+   2.62
+  ],
+  [
+   " my",
+   2.62,
+   2.78
+  ],
+  [
+   " way",
+   2.78,
+   3.0
+  ],
+  [
+   " there",
+   3.0,
+   3.2
+  ],
+  [
+   " pal",
+   3.2,
+   3.5
+  ],
+  [
+   " yeah",
+   3.5,
+   4.74
+  ],
+  [
+   " you",
+   4.74,
+   4.84
+  ],
+  [
+   " go",
+   4.84,
+   4.94
+  ],
+  [
+   " down",
+   4.94,
+   5.1
+  ],
+  [
+   " there",
+   5.1,
+   5.48
+  ],
+  [
+   " okay",
+   5.48,
+   7.1
+  ],
+  [
+   " I",
+   7.1,
+   7.48
+  ],
+  [
+   " wonder",
+   7.48,
+   7.62
+  ],
+  [
+   " can",
+   7.62,
+   8.18
+  ],
+  [
+   " the",
+   8.18,
+   8.28
+  ],
+  [
+   " can",
+   8.28,
+   8.48
+  ],
+  [
+   " the",
+   8.48,
+   8.62
+  ],
+  [
+   " buzz",
+   8.62,
+   9.0
+  ],
+  [
+   " make",
+   9.0,
+   10.06
+  ],
+  [
+   " it",
+   10.06,
+   10.18
+  ],
+  [
+   " to",
+   10.18,
+   10.3
+  ],
+  [
+   " the",
+   10.3,
+   10.42
+  ],
+  [
+   " other",
+   10.42,
+   10.58
+  ],
+  [
+   " side",
+   10.58,
+   11.08
+  ],
+  [
+   " this",
+   11.08,
+   12.36
+  ],
+  [
+   " is",
+   12.36,
+   12.48
+  ],
+  [
+   " what",
+   12.48,
+   12.58
+  ],
+  [
+   " we're",
+   12.58,
+   12.72
+  ],
+  [
+   " gonna",
+   12.72,
+   12.86
+  ],
+  [
+   " find",
+   12.86,
+   13.26
+  ],
+  [
+   " out",
+   13.26,
+   13.54
+  ],
+  [
+   " go",
+   13.54,
+   14.64
+  ],
+  [
+   " to",
+   14.64,
+   14.84
+  ],
+  [
+   " the",
+   14.84,
+   15.0
+  ],
+  [
+   " left",
+   15.0,
+   15.46
+  ],
+  [
+   " go",
+   15.46,
+   16.86
+  ],
+  [
+   " to",
+   16.86,
+   17.1
+  ],
+  [
+   " the",
+   17.1,
+   17.2
+  ],
+  [
+   " right",
+   17.2,
+   17.52
+  ],
+  [
+   " perfect",
+   17.52,
+   19.06
+  ],
+  [
+   " oh",
+   19.06,
+   19.7
+  ],
+  [
+   " that's",
+   19.7,
+   20.2
+  ],
+  [
+   " it",
+   20.2,
+   20.34
+  ],
+  [
+   " that's",
+   20.34,
+   20.92
+  ],
+  [
+   " it",
+   20.92,
+   21.04
+  ],
+  [
+   " let's",
+   21.04,
+   21.28
+  ],
+  [
+   " go",
+   21.28,
+   21.72
+  ],
+  [
+   " oh",
+   21.72,
+   22.48
+  ],
+  [
+   " shit",
+   22.48,
+   22.72
+  ],
+  [
+   " oh",
+   22.72,
+   23.92
+  ],
+  [
+   " oh",
+   23.92,
+   24.22
+  ],
+  [
+   " shit",
+   24.22,
+   24.6
+  ],
+  [
+   " are",
+   24.6,
+   25.66
+  ],
+  [
+   " we",
+   25.66,
+   25.8
+  ],
+  [
+   " good",
+   25.8,
+   25.96
+  ],
+  [
+   " though",
+   25.96,
+   26.22
+  ],
+  [
+   " we",
+   26.22,
+   27.18
+  ],
+  [
+   " good",
+   27.18,
+   27.42
+  ],
+  [
+   " oh",
+   27.42,
+   28.06
+  ],
+  [
+   " no",
+   28.06,
+   28.3
+  ],
+  [
+   " no",
+   28.3,
+   28.7
+  ],
+  [
+   " we",
+   28.7,
+   28.88
+  ],
+  [
+   " not",
+   28.88,
+   29.44
+  ],
+  [
+   " good",
+   29.44,
+   29.7
+  ]
+ ],
+ "burn_captions": false,
+ "facecam": [
+  0.0,
+  0.353,
+  0.232,
+  0.275
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "notes": "NolzWanted (clipped by nolzwanted). Drives a bus along a sky-high ramp track to see if it can make the gap; launches, tumbles into the water, driver thrown out, WASTED. Two \"damn\" (22.5, 24.2 s) tagged as mute words in the spec words list (captions not burned, so only the audio mute applies). No streamer captions in the fall section.",
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "cover_at": 25.8,
+ "captions": {
+  "instagram": "Can the bus make it to the other side? 🚌💨 GTA 6 physics had other plans 😭 Would you have tried it?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Funny #GTA6Fails #NolzWanted",
+  "tiktok": "",
+  "youtube_title": "Can a Bus Clear This Sky Ramp in GTA 6? 🚌😭 #GTA6",
+  "youtube_shorts": "Can the bus make it to the other side? 🚌💨 GTA 6 physics had other plans 😭 Would you have tried it?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Funny #GTA6Fails #NolzWanted #Shorts"
+ }
+}

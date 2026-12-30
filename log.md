@@ -4068,3 +4068,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 30 Dec 03:50 (vs4)
 - 22 new clips listed. GTA VI category: Loya "Killing Mandy (Attempting)" downloaded - silent for 55 s, one line at the end, no reaction; skipped and deleted. Others in the category: Japanese, French, VTuber, GassyMexican (10 s), igobyGRAVEN (body-joke title) - skipped. Peanut "John Tk and Teleporting?" = Escape from Tarkov, xQc "summit" = Just Chatting, Speed "speed" 14 s category NA. JasonTheWeen, Kai, Ludwig (Minecraft), other Peanut/xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 68 awaiting approval, fact 0. Credits used on 30 Dec: 5.
+
+## 30 Dec 04:50 (vs5)
+- 27 new clips listed. GTA VI category:
+  - NolzWanted "bus vs ramp": bus on a sky-high ramp track, launches, tumbles into the water, WASTED. Built **preview 69: nolz-bus-sky-ramp** (0-29 s; two "damn" at 22.5/24.2 s muted by tagging them in the spec words list, make_clip reported 2 mutes; no streamer captions in the fall section, checked with a crop tile; cover at 25.8 s = bus flipping with driver thrown). Sent.
+  - NolzWanted "im professional": talks about a ramp he forgot to place, no payoff - skipped.
+- CaseOh "old ford caught on fire" = Games + Demos, Peanut = Escape from Tarkov, xQc "damn" = Just Chatting. Kai, Lacy (gambling, crude titles), Ludwig (chess), Ronaldo, JasonTheWeen, Jynxzi off-GTA by title.
+- Counts: narrated 1, reactions 15 posted + 69 awaiting approval, fact 0. Credits used on 30 Dec: 5.
