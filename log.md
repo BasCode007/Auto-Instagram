@@ -4161,3 +4161,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 30 Dec 22:50 (vu5)
 - 14 new clips listed; nothing new in the GTA VI category. Checked: ohnePixel "Save" = Counter-Strike, Lacy "SON"/"hyy." = Just Chatting, Peanut "free for all" = Escape from Tarkov. CaseOh, Jynxzi (chess), Kai, Ludwig, Ronaldo off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 71 awaiting approval, fact 0. Credits used on 30 Dec: 10.
+
+## 30 Dec 23:50 (vu6)
+- 30 new clips listed. GTA VI category:
+  - LRU_ROSE "трюк" - Russian, skipped.
+  - andersonjph "It's a crazy maneuver." (21 s): mini-golf trick shot, "why are there multiple holes"; no facecam on screen (creator not visible) and an unmuted swear at 16.9 s - skipped. Idea noted: GTA 6 has a playable mini-golf course (discovery Short material if we get clean footage).
+  - Vinesauce "Deserved" (23 s): a bull charges and kills the player at a gas station, WASTED at 7 s, then black screen/respawn - usable action only ~10 s (<12 s minimum) - skipped.
+- Checked: Lacy "lacy gets attacked" and "OhSHIT" = Just Chatting. JasonTheWeen (NYE IRL), Jynxzi (chess), Kai, Ludwig (chess), Ronaldo, xQc off-GTA by title. Lacy "wins money on Rainbet" = gambling, banned. No new previews.
+- Counts: narrated 1, reactions 15 posted + 71 awaiting approval, fact 0. Credits used on 30 Dec: 10.
