@@ -4088,3 +4088,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 20 new clips listed. GTA VI category: Vinesauce "KARMA" (11 s, under the 12 s minimum), chrismelberger "chrismelmoo" (channel's clips have been mostly swearing; not used) - skipped.
 - Speed "ishowspeed reaction" = Grand Theft Auto VI, but from reupload channel 1623192524: 47 s of Speed lecturing ("once you get distracted...") while standing still on a ship stairway, burned-in swear captions, no event - skipped. Lacy "a"/"wwwwwww" x3 and Speed "speed" = Just Chatting, Speed "aww" category NA. CaseOh, JasonTheWeen, Jynxzi, Ludwig off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 69 awaiting approval, fact 0. Credits used on 30 Dec: 5.
+
+## 30 Dec 08:50 (vs9)
+- 26 new clips listed. GTA VI category:
+  - NolzWanted "go up": float helicopter (HUD: Sea Sparrow) on the airport terminal road won't lift off, swerves through traffic, crashes into cars, WASTED. Built **preview 70: nolz-seaplane-wont-fly** (0-30 s; one "damn" at 4.9 s muted, make_clip reported 1 mute; hook first said "seaplane", corrected to "helicopter" after checking the HUD frame and re-rendered; cover at 24.5 s). Sent.
+  - Vinesauce "Strike!" 9 s - too short.
+- Speed GTA VI clips, all reupload channels: "Ko" (1611540009, mostly silent shooting), "Steve" (1620120228, Speed complaining about stream quality, off-game talk), "Ok" (1611540009, "50 hours" mission ending with explosives/fireworks: very dark green night footage, in-game subtitles with swears at 10-11 s and 18-20 s) - skipped. Other Speed clips Just Chatting or NA. ohnePixel = Counter-Strike, Lacy "a" = Just Chatting. CaseOh, JasonTheWeen, Kai (French title), Ronaldo, xQc off-GTA by title.
+- Counts: narrated 1, reactions 15 posted + 70 awaiting approval, fact 0. Credits used on 30 Dec: 5.
