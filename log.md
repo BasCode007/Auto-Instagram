@@ -4108,3 +4108,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - "ohne on a motorbike in GTA 6": near-silent riding - skipped. "ohne on finishing GTA 6": 57 s talking review of side missions/exploring, no gameplay event and unverified claims - skipped.
 - Speed GTA VI: "hfx" (reupload 1613498246) = Lucia crane escape; repeats preview speed-crane-collapse (26 Dec) - skipped. "ishowspeed gaming" (1621876093) no speech - skipped. Speed "IShowSpeed" category NA. xQc "WTF is this?" = Just Chatting. Kai, Jynxzi, Ludwig, other ohnePixel (CS2 major) off-GTA by title.
 - Counts: narrated 1, reactions 15 posted + 71 awaiting approval, fact 0. Credits used on 30 Dec: 5.
+
+## 30 Dec 11:50 (vt3)
+- 10 new clips listed. GTA VI category: Squeezie (French), FOXRABBIT (Japanese) - skipped. Checked: ohnePixel "ohne drain" = Counter-Strike, Peanut "National news" = Escape from Tarkov, xQc "XQC Guns" = Just Chatting. Jynxzi, Kai (10 s), other xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 71 awaiting approval, fact 0. Credits used on 30 Dec: 5.
