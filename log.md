@@ -4083,3 +4083,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 30 Dec 06:50 (vs7)
 - 19 new clips listed. GTA VI category: dojacattington "Chat-Reaktion" (German), LuckyChamu 12 s auto-clip - skipped. Checked: Kai "speed crashes on kai cenat" = Minecraft, xQc "this running animation" and Lacy "WHEREIS HE" = Just Chatting, Speed "tg"/"1r"/"2x" category NA (not used). CaseOh, JasonTheWeen, Jynxzi (chess), other Lacy, Ludwig, Ronaldo, Peanut off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 69 awaiting approval, fact 0. Credits used on 30 Dec: 5.
+
+## 30 Dec 07:50 (vs8)
+- 20 new clips listed. GTA VI category: Vinesauce "KARMA" (11 s, under the 12 s minimum), chrismelberger "chrismelmoo" (channel's clips have been mostly swearing; not used) - skipped.
+- Speed "ishowspeed reaction" = Grand Theft Auto VI, but from reupload channel 1623192524: 47 s of Speed lecturing ("once you get distracted...") while standing still on a ship stairway, burned-in swear captions, no event - skipped. Lacy "a"/"wwwwwww" x3 and Speed "speed" = Just Chatting, Speed "aww" category NA. CaseOh, JasonTheWeen, Jynxzi, Ludwig off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 69 awaiting approval, fact 0. Credits used on 30 Dec: 5.
