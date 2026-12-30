@@ -4075,3 +4075,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - NolzWanted "im professional": talks about a ramp he forgot to place, no payoff - skipped.
 - CaseOh "old ford caught on fire" = Games + Demos, Peanut = Escape from Tarkov, xQc "damn" = Just Chatting. Kai, Lacy (gambling, crude titles), Ludwig (chess), Ronaldo, JasonTheWeen, Jynxzi off-GTA by title.
 - Counts: narrated 1, reactions 15 posted + 69 awaiting approval, fact 0. Credits used on 30 Dec: 5.
+
+## 30 Dec 05:50 (vs6)
+- 30 new clips listed. GTA VI category: only dojacattington "doja deep in thought" (9 s, too short). Checked: Peanut x3 = Escape from Tarkov (rest of Peanut's batch Tarkov/Goat Sim by title), Ronaldo "A genius??" and JasonTheWeen "ofn" = Just Chatting. Kai, Lacy (insult/gossip titles), Jynxzi (chess), other Ronaldo, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 69 awaiting approval, fact 0. Credits used on 30 Dec: 5.
