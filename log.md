@@ -4095,3 +4095,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - Vinesauce "Strike!" 9 s - too short.
 - Speed GTA VI clips, all reupload channels: "Ko" (1611540009, mostly silent shooting), "Steve" (1620120228, Speed complaining about stream quality, off-game talk), "Ok" (1611540009, "50 hours" mission ending with explosives/fireworks: very dark green night footage, in-game subtitles with swears at 10-11 s and 18-20 s) - skipped. Other Speed clips Just Chatting or NA. ohnePixel = Counter-Strike, Lacy "a" = Just Chatting. CaseOh, JasonTheWeen, Kai (French title), Ronaldo, xQc off-GTA by title.
 - Counts: narrated 1, reactions 15 posted + 70 awaiting approval, fact 0. Credits used on 30 Dec: 5.
+
+## 30 Dec 09:50 (vt1)
+- 15 new clips listed; nothing new in the GTA VI category.
+- Speed GTA VI clips (all reupload channels) downloaded and transcribed: "ishowspeed" (1621876093, mission chopper dialogue with in-game swears at 23 and 27 s, no reaction), "speed playing gta IV" (1009054435, repeat of the "ill quality / 1080p" off-game complaint), "speed" (1620120228, opens "...to kick the dog", in-game animal-harm risk, then explains losing a target) - all skipped. Other Speed clips NA/IRL. CaseOh, Jynxzi, xQc (chess) off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 70 awaiting approval, fact 0. Credits used on 30 Dec: 5.
