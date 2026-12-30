@@ -4100,3 +4100,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 15 new clips listed; nothing new in the GTA VI category.
 - Speed GTA VI clips (all reupload channels) downloaded and transcribed: "ishowspeed" (1621876093, mission chopper dialogue with in-game swears at 23 and 27 s, no reaction), "speed playing gta IV" (1009054435, repeat of the "ill quality / 1080p" off-game complaint), "speed" (1620120228, opens "...to kick the dog", in-game animal-harm risk, then explains losing a target) - all skipped. Other Speed clips NA/IRL. CaseOh, Jynxzi, xQc (chess) off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 70 awaiting approval, fact 0. Credits used on 30 Dec: 5.
+
+## 30 Dec 10:50 (vt2)
+- 19 new clips listed. GTA VI category: Sackzi and Yavanah__ (French) - skipped.
+- ohnePixel (main id 67737384) GTA VI clips:
+  - "ohne tries to escape the cops": runs to Lucia's motorbike with 2 stars, brags "I've played these games before", slams into a car, run over by a truck (desaturated, no gore close-up), WASTED, facepalm. Built **preview 71: ohnepixel-motorbike-getaway** (0-27 s; "fucking" at 17.1 s muted, make_clip reported 1 mute; facecam re-measured on a grid frame at 12 s = [0.13,0.66,0.22,0.34]; cover 20.5 s = impact). Sent.
+  - "ohne on a motorbike in GTA 6": near-silent riding - skipped. "ohne on finishing GTA 6": 57 s talking review of side missions/exploring, no gameplay event and unverified claims - skipped.
+- Speed GTA VI: "hfx" (reupload 1613498246) = Lucia crane escape; repeats preview speed-crane-collapse (26 Dec) - skipped. "ishowspeed gaming" (1621876093) no speech - skipped. Speed "IShowSpeed" category NA. xQc "WTF is this?" = Just Chatting. Kai, Jynxzi, Ludwig, other ohnePixel (CS2 major) off-GTA by title.
+- Counts: narrated 1, reactions 15 posted + 71 awaiting approval, fact 0. Credits used on 30 Dec: 5.
