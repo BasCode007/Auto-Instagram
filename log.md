@@ -4042,3 +4042,14 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - ohnePixel "gta6 gets crazy": Twitch label "Sexual Themes", skipped unchecked.
 - Kai x2 = IRL/Just Chatting, xQc "i" = Just Chatting. Ludwig ("ass slap"), Jynxzi (crude title), other xQc off-GTA by title.
 - Counts: narrated 1, reactions 15 posted + 67 awaiting approval, fact 0. Credits used on 29 Dec: 10.
+
+## 30 Dec 00:50 (vs1)
+- Engagement (vidiq_user_videos, public, 5 credits): newest public Shorts are still the 6-8 Dec batch; views 0-7 each (top: "She Got SUSPENDED From GTA 6 Uber" 7, "No Restarts... Missed the Turn" 6). Nothing newer is public.
+- Balance (free): 2,015 credits (1,885 renewable + 130 add-on), renews 18 Jan 2027.
+- 23 new clips listed. GTA VI category checked:
+  - NolzWanted "unlucky": foggy mountaintop, "hopefully I have a parachute" - jumps, WASTED. Built **preview 68: nolz-no-parachute** (8.5-28.8 s, 20.3 s; Nolz facecam [0.0,0.353,0.232,0.275]; streamer captions burned in; no swears; cover at 16 s = WASTED screen). Sent.
+  - Vinesauce "Hulk SHOVE": near-silent, kept for a narrated Short (research/longform.md).
+  - DarkViperAU "matto did not like that": the orca-release story scene already used in preview 66 - repeat, skipped.
+  - Squeezie (French), Elina (channel skipped before) not used.
+- Kai x3, Lacy, xQc "ronaldo" = Just Chatting; other Kai, Ludwig, Jynxzi, Ronaldo, xQc off-GTA by title.
+- Counts: narrated 1, reactions 15 posted + 68 awaiting approval, fact 0. Credits used on 30 Dec: 5.

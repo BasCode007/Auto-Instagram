@@ -101,3 +101,6 @@ Only **Funniest Moments #1** now. The others are saved for later; on 25 Nov (rem
 
 ## 29 Dec 09:50 - physics moment for a narrated/glitch Short
 - Vinesauce clip https://www.twitch.tv/vinesauce/clip/BelovedNiceWaterStoneLightning-JCCW04C7MLwd6obB (local: media/raw/twitch-clips/1395751970__BelovedNiceWaterStoneLightning-JCCW04C7MLwd6obB.mp4, 30 s, rainy day): after a crash (0-2 s) the player runs across the road, grabs an e-scooter (10-13 s), rides into the side of a red Leonida City Tours bus (14-17 s) and is launched high over the city (18-21 s), landing upright on a rooftop (21-29 s). Nearly silent (one word), so not a reaction; good for a narrated "GTA 6 physics" Short (full layout, small avatar facecam bottom-left at about x 0-0.1, y 0.6-0.75 needs cropping out).
+
+## 30 Dec 00:50 - narrated candidate
+- Vinesauce "Hulk SHOVE" (IcyGentleSeahorseOhMyDog-PXv6TNOCrW6XXYSG, 30 s, near-silent, only "Jason Shove" at 9 s): local file media/raw/twitch-clips/47014685__IcyGentleSeahorseOhMyDog-PXv6TNOCrW6XXYSG.mp4 kept for a narrated fight/physics Short; frames not yet checked.

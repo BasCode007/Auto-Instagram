@@ -1,0 +1,352 @@
+{
+ "id": "nolz-no-parachute",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/1524266395__BigMuddyDurianCorgiDerp-lK_nTZOQflcyAF1J.mp4",
+ "source_url": "https://www.twitch.tv/nolzwanted/clip/BigMuddyDurianCorgiDerp-lK_nTZOQflcyAF1J",
+ "source_range": null,
+ "creator": "nolzwanted",
+ "hook": "HE JUMPED OFF THE MOUNTAIN... HOPING FOR A PARACHUTE",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 8.5,
+   "end": 28.8,
+   "x": 0.5,
+   "zoom": 1.12,
+   "y": 0
+  }
+ ],
+ "words": [
+  [
+   " Okay,",
+   0.0,
+   0.22
+  ],
+  [
+   " there",
+   0.3,
+   0.38
+  ],
+  [
+   " we",
+   0.38,
+   0.46
+  ],
+  [
+   " go.",
+   0.46,
+   0.72
+  ],
+  [
+   " It's",
+   2.38,
+   2.78
+  ],
+  [
+   " cleared",
+   2.78,
+   3.08
+  ],
+  [
+   " up",
+   3.08,
+   3.32
+  ],
+  [
+   " a",
+   3.32,
+   3.46
+  ],
+  [
+   " little",
+   3.46,
+   3.6
+  ],
+  [
+   " bit.",
+   3.6,
+   3.78
+  ],
+  [
+   " I",
+   3.92,
+   3.92
+  ],
+  [
+   " can",
+   3.92,
+   4.0
+  ],
+  [
+   " actually",
+   4.0,
+   4.26
+  ],
+  [
+   " see.",
+   4.26,
+   4.54
+  ],
+  [
+   " Is",
+   5.84,
+   6.16
+  ],
+  [
+   " that",
+   6.16,
+   6.3
+  ],
+  [
+   " a,",
+   6.3,
+   6.52
+  ],
+  [
+   " there's",
+   6.72,
+   6.84
+  ],
+  [
+   " nothing",
+   6.84,
+   7.08
+  ],
+  [
+   " here.",
+   7.08,
+   7.46
+  ],
+  [
+   " Wait,",
+   8.96,
+   9.16
+  ],
+  [
+   " isn't",
+   9.22,
+   9.34
+  ],
+  [
+   " there",
+   9.34,
+   9.46
+  ],
+  [
+   " a",
+   9.46,
+   9.58
+  ],
+  [
+   " parachute",
+   9.58,
+   9.88
+  ],
+  [
+   " thing",
+   9.88,
+   10.2
+  ],
+  [
+   " up",
+   10.2,
+   10.4
+  ],
+  [
+   " here?",
+   10.4,
+   10.62
+  ],
+  [
+   " May",
+   11.52,
+   11.68
+  ],
+  [
+   " I",
+   11.68,
+   11.76
+  ],
+  [
+   " just",
+   11.76,
+   11.98
+  ],
+  [
+   " jump",
+   11.98,
+   12.2
+  ],
+  [
+   " out",
+   12.2,
+   12.34
+  ],
+  [
+   " of",
+   12.34,
+   12.42
+  ],
+  [
+   " the",
+   12.42,
+   12.52
+  ],
+  [
+   " parachute",
+   12.52,
+   12.84
+  ],
+  [
+   " thing?",
+   12.84,
+   13.2
+  ],
+  [
+   " Oh,",
+   15.02,
+   15.42
+  ],
+  [
+   " yeah,",
+   15.52,
+   15.6
+  ],
+  [
+   " right",
+   15.66,
+   15.82
+  ],
+  [
+   " here,",
+   15.82,
+   16.02
+  ],
+  [
+   " right?",
+   16.08,
+   16.26
+  ],
+  [
+   " Yeah,",
+   16.8,
+   16.94
+  ],
+  [
+   " let",
+   17.0,
+   17.06
+  ],
+  [
+   " me",
+   17.06,
+   17.16
+  ],
+  [
+   " jump",
+   17.16,
+   17.34
+  ],
+  [
+   " out",
+   17.34,
+   17.48
+  ],
+  [
+   " here.",
+   17.48,
+   17.68
+  ],
+  [
+   " Hopefully",
+   18.2,
+   18.5
+  ],
+  [
+   " I",
+   18.5,
+   18.72
+  ],
+  [
+   " have",
+   18.72,
+   18.78
+  ],
+  [
+   " a",
+   18.78,
+   18.84
+  ],
+  [
+   " parachute.",
+   18.84,
+   19.16
+  ],
+  [
+   " Probably",
+   26.22,
+   26.62
+  ],
+  [
+   " should",
+   26.62,
+   26.76
+  ],
+  [
+   " check",
+   26.76,
+   27.02
+  ],
+  [
+   " that",
+   27.02,
+   27.2
+  ],
+  [
+   " before.",
+   27.2,
+   27.54
+  ],
+  [
+   " Yeah,",
+   28.72,
+   29.12
+  ],
+  [
+   " that,",
+   29.2,
+   29.34
+  ],
+  [
+   " that.",
+   29.4,
+   29.6
+  ]
+ ],
+ "burn_captions": false,
+ "facecam": [
+  0.0,
+  0.353,
+  0.232,
+  0.275
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "notes": "NolzWanted (clipped by nolzwanted). Foggy mountaintop: \"isn't there a parachute thing up here? ... hopefully I have a parachute\" - jumps, no parachute, WASTED; \"probably should check that before\". Streamer captions burned in. No swears.",
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "cover_at": 16.0,
+ "captions": {
+  "instagram": "\"Hopefully I have a parachute\" 😭🪂 Always check BEFORE you jump in GTA 6... Have you done this too?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Fails #GTA6Wasted #NolzWanted",
+  "tiktok": "",
+  "youtube_title": "No Parachute Check in GTA 6... 😭🪂 #GTA6",
+  "youtube_shorts": "\"Hopefully I have a parachute\" 😭🪂 Always check BEFORE you jump in GTA 6... Have you done this too?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Fails #GTA6Wasted #NolzWanted #Shorts"
+ }
+}
