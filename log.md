@@ -4112,3 +4112,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 30 Dec 11:50 (vt3)
 - 10 new clips listed. GTA VI category: Squeezie (French), FOXRABBIT (Japanese) - skipped. Checked: ohnePixel "ohne drain" = Counter-Strike, Peanut "National news" = Escape from Tarkov, xQc "XQC Guns" = Just Chatting. Jynxzi, Kai (10 s), other xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 71 awaiting approval, fact 0. Credits used on 30 Dec: 5.
+
+## 30 Dec 12:50 (vt4)
+- Trends check (vidiq_trending_videos, 5 credits) done; research/trends.md updated: GTA 6 vs 5 comparison, physics, myth-busting and "mechanic explained" Shorts keep growing.
+- 4 new clips listed; nothing new in the GTA VI category. Checked: Speed "expectations" = Just Chatting, CaseOh "wrong door" = Zangyou: Overtime. Jynxzi, other CaseOh off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 71 awaiting approval, fact 0. Credits used on 30 Dec: 10.

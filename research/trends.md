@@ -365,3 +365,9 @@ Takeaways for us:
 - "Roblox or GTA 6?" 4.26M; "GTA 6 MEMES" (Quanito) 2.53M.
 - New: "GTA 6 'Scrapped Features'" (Ben Esherick, 1.48M subs) 36k in 7 h, 9.2% engagement; "GTA 6 secret ending!!" (small channel, 63 s) 125k; "GTA 6 Physics" (RPM Gaming, 16 s) 209k.
 - Takeaway for our narrated batch: (1) a 15-20 s "GTA 6 vs GTA 5 details" Short, (2) a "GTA 6 physics" Short (the Vinesauce scooter launch logged 29 Dec 09:50 fits), (3) myth-busting and endings still pull. Every claim must be shown in real GTA 6 footage.
+
+## 30 Dec 12:50 UTC (vidiq_trending_videos, Shorts, "GTA 6", English, recentVph, since 23 Dec, 5 credits)
+- "GTA 6 Aura" (Gyro Edits, 18 s): 3.97M (2.05M yesterday), 22k comments - still the fastest (60k vph).
+- "OBSESSIVE DETAILS COMPARISON - GTA 6 VS GTA 5" (Vililo, 15 s): 4.53M (3.81M). "Busting GTA 6 Myths" (Leonida Files, 351 subs, 58 s): 5.39M (5.00M). "Roblox or GTA 6?" 4.63M. "GTA 6 MEMES" 2.72M.
+- New: "GTA 6 VS GTA 5 VS GTA 4 - Protagonist Intelligence" (IGR, 18 s) 76k in 16 h; "GTA 6 Focus Mode Explained" (367 subs, 51 s) 245k; "GTA 6 Physics" (RPM Gaming) 353k + a second one 50k; "GTA 6 Actor Won't Play GTA 6" 18.5k in 11 h; "Scrapped Features" now 126k at 7.7% engagement.
+- Takeaway: comparison (GTA 6 vs 5) and physics Shorts keep growing; a mechanic explainer ("Focus Mode Explained") hit 245k from a 367-sub channel - a narrated "mechanic explained" Short is a good fact-video format if we have clean footage of the mechanic. Every claim must be shown in real GTA 6 footage.
