@@ -4249,3 +4249,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 11 new clips listed. GTA VI category: Sabaku_no_Sutoriimaa (Italian) - skipped. Alyska "As long as the roads are empty..." (0:34): another highway motorbike crash -> WASTED, near-repeat of preview 73 (same streamer, same night) - skipped. ItsSky "vault trick" (0:30): Fleeca vault with a bloodied character close-up at 5-7 s - skipped.
 - Speed "wsdrwer" (0:10, <12 s), Kai, ohnePixel, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 74 awaiting approval, fact 0. Credits used on 31 Dec: 10.
+
+## 31 Dec 13:50 (vw2)
+- 9 new clips listed. GTA VI category: Samwitch "I hope nothing terrible happens to..." (1:00) -> PREVIEW 75 clips/samwitch-nothing-terrible.json: night highway drive, says the line, seconds later a car flips across the highway in the crash cam. 10-24 s (14 s), burned captions on, no spoken swears, facecam [0.815,0.22,0.185,0.30], cover_at 9.0. First render's hook emoji showed as a box - removed. Sent.
+- Skipped: ChloeLock "Swinging" (sexual dialogue), Alcapoutee (French).
+- Jynxzi, Kai, Ludwig, ohnePixel, xQc off-GTA by title.
+- Counts: narrated 1, reactions 15 posted + 75 awaiting approval, fact 0. Credits used on 31 Dec: 10.
