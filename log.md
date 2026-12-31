@@ -4236,3 +4236,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - ohnePixel "greece" = Grand Theft Auto VI label but a trivia quiz game ("Name an inhabited Greek island"), swear - not GTA gameplay, skipped.
 - Checked: CaseOh = PAWN SHIFT, Kai "kai" = Marvel's Wolverine, xQc "Peak ragebait" = Just Chatting. JasonTheWeen, other Kai, other xQc (<0:18) off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 73 awaiting approval, fact 0. Credits used on 31 Dec: 5.
+
+## 31 Dec 11:50 (vv9)
+- 23 new clips listed. GTA VI category: Kwoli "wasted" (0:22) -> PREVIEW 74 clips/kwoli-seaplane-crash.json: seaplane flight over the islands, nose-dive into the sea, WASTED, "I was really really close". 0-16.5 s, burned-in captions so burn_captions false, no swears, facecam [0.74,0.40,0.26,0.30], cover_at 8.0 (first try with [0.75,0.42,0.25,0.58] cut the face off). Sent.
+- Skipped: nyanners "discarded" (0:47, by title), RealKatieB "oop sorry" (0:07, <12 s), AlinaRinRin (Russian).
+- Speed "game" (GTA VI, reupload 1323434565): cruise-ship stealth mission with a guard dog in the frame and "now I hear a dog" - animal-harm risk + repeat session, skipped.
+- Checked: Speed "sped"/"easy" = Just Chatting, Kai "Agent in the van" = Just Chatting, ohnePixel "fgh" = Counter-Strike. Jynxzi, other Kai, Lacy (0:07), stableronaldo, xQc off-GTA by title.
+- Counts: narrated 1, reactions 15 posted + 74 awaiting approval, fact 0. Credits used on 31 Dec: 5.
