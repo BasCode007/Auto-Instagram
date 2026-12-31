@@ -4279,3 +4279,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Skipped: Staryuuki (Spanish, 0:10), DarkViperAU "warping sexxy to the spot" (dark nightclub escort, weak, by look).
 - Speed "sold a truck for $15000" (GTA VI, reupload 1623192524): garage walk-in, then 6 s of map menu and walking - static/weak, skipped. Jynxzi, Ludwig, xQc off-GTA by title.
 - Counts: narrated 1, reactions 15 posted + 76 awaiting approval, fact 0. Credits used on 31 Dec: 10.
+
+## 31 Dec 19:50 (vw8)
+- 25 new clips listed. GTA VI category: julien "so bro is incinerated <3" (0:25) -> PREVIEW 77 clips/julien-rocket-bike-fuse.json: AudaCity stunt event, rocket-bike rider blasts off and explodes mid-air, "I didn't kill him, he told me to light the fuse". Segments 5-17 + 20.2-25.6 s (17.4 s, silent walk cut), burned captions on, no swears, facecam [0.0,0.22,0.224,0.25], cover_at 10.0 (explosion). Sent.
+- Skipped: LaurenFreeMusic "my driving is immaculate" (minor bump, swear, low-res cam), julien "it was going so well" (0:12), nyanners (ad-style title), salomelons (Spanish).
+- Speed "Feels BAD After Robbing Someone" (GTA VI, reupload 1623346878, 0:16): robbing an elderly NPC on a mobility scooter - punching-down risk, skipped. Checked: Speed "speed's new brand"/"inspirational" = Just Chatting, stableronaldo "RON MAKING A PORTAL" = Just Chatting. JasonTheWeen (IRL NYC), Jynxzi, Kai (IRL), other stableronaldo, xQc off-GTA by title.
+- Counts: narrated 1, reactions 15 posted + 77 awaiting approval, fact 0. Credits used on 31 Dec: 10.
