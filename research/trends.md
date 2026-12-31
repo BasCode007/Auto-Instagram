@@ -371,3 +371,11 @@ Takeaways for us:
 - "OBSESSIVE DETAILS COMPARISON - GTA 6 VS GTA 5" (Vililo, 15 s): 4.53M (3.81M). "Busting GTA 6 Myths" (Leonida Files, 351 subs, 58 s): 5.39M (5.00M). "Roblox or GTA 6?" 4.63M. "GTA 6 MEMES" 2.72M.
 - New: "GTA 6 VS GTA 5 VS GTA 4 - Protagonist Intelligence" (IGR, 18 s) 76k in 16 h; "GTA 6 Focus Mode Explained" (367 subs, 51 s) 245k; "GTA 6 Physics" (RPM Gaming) 353k + a second one 50k; "GTA 6 Actor Won't Play GTA 6" 18.5k in 11 h; "Scrapped Features" now 126k at 7.7% engagement.
 - Takeaway: comparison (GTA 6 vs 5) and physics Shorts keep growing; a mechanic explainer ("Focus Mode Explained") hit 245k from a 367-sub channel - a narrated "mechanic explained" Short is a good fact-video format if we have clean footage of the mechanic. Every claim must be shown in real GTA 6 footage.
+
+## 31 Dec 12:50 UTC (vidiq_trending_videos, Shorts, "GTA 6", English, recentVph, since 24 Dec, 5 credits)
+- NEW and fastest-climbing: "IShowSpeed in GTA 6" (MrPossible, 55k subs, 81 s): 203k views in 12 h (20k vph). Big-streamer-in-GTA-6 reaction Shorts are pulling right now - exactly our reaction format (we have Speed previews waiting).
+- NEW: "Ranking Best GTA 6 Moments" (Rima Dj 2.0, 60 s): 210k in ~27 h, 2.6% engagement - a best-moments compilation/ranking.
+- "Roblox or GTA 6?" 5.07M (4.63M); "GTA 6 Aura" (Gyro Edits) 4.48M (3.97M); "Focus Mode Explained" (367 subs) 379k (245k); "GTA 6 secret ending!!" 340k at 2.9% engagement; "GTA 6 Physics" (RPM Gaming) 450k + a new 20 s one 22k in 14 h.
+- Comparisons keep coming: "Suspension Test: GTA 6 VS GTA 5" (Game Forensics, 12 s) 44k in 16 h; "GTA 6 vs GTA 5 - Details Comparison" (11 s) 22k.
+- Money-glitch clickbait (62 s) 20k at 6.1% engagement - unverified claims, not for us.
+- Takeaway: (1) post the approved Speed/Kai reaction previews while "streamer in GTA 6" is hot; (2) a "Ranking the best GTA 6 moments" compilation from our approved reactions; (3) physics, endings and GTA 5 vs 6 comparisons remain steady. Every claim must be shown in real GTA 6 footage.

@@ -4243,3 +4243,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Speed "game" (GTA VI, reupload 1323434565): cruise-ship stealth mission with a guard dog in the frame and "now I hear a dog" - animal-harm risk + repeat session, skipped.
 - Checked: Speed "sped"/"easy" = Just Chatting, Kai "Agent in the van" = Just Chatting, ohnePixel "fgh" = Counter-Strike. Jynxzi, other Kai, Lacy (0:07), stableronaldo, xQc off-GTA by title.
 - Counts: narrated 1, reactions 15 posted + 74 awaiting approval, fact 0. Credits used on 31 Dec: 5.
+
+## 31 Dec 12:50 (vw1)
+- Trends (vidiq_trending_videos, 5 credits): research/trends.md "31 Dec 12:50 UTC". New: "IShowSpeed in GTA 6" 203k in 12 h (streamer reaction format), "Ranking Best GTA 6 Moments" 210k; physics, endings, GTA 5 vs 6 steady.
+- 11 new clips listed. GTA VI category: Sabaku_no_Sutoriimaa (Italian) - skipped. Alyska "As long as the roads are empty..." (0:34): another highway motorbike crash -> WASTED, near-repeat of preview 73 (same streamer, same night) - skipped. ItsSky "vault trick" (0:30): Fleeca vault with a bloodied character close-up at 5-7 s - skipped.
+- Speed "wsdrwer" (0:10, <12 s), Kai, ohnePixel, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 74 awaiting approval, fact 0. Credits used on 31 Dec: 10.
