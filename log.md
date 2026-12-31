@@ -4209,3 +4209,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - catsen "so.....no head?" (innuendo by title), Delux (Italian), urs_toko (Japanese) - skipped.
 - CaseOh, Speed, JasonTheWeen (NYC IRL), Lacy (0:10), Ludwig, Ronaldo, Peanut (Tarkov) off-GTA by title.
 - Counts: narrated 1, reactions 15 posted + 73 awaiting approval, fact 0. Credits used on 31 Dec: 5.
+
+## 31 Dec 07:50 (vv5)
+- 24 new clips listed. GTA VI category: Tminnzy "GO FIND YOUR OWN LUCIA" (0:30) - talking to chat, no event - skipped; the other two Tminnzy clips 0:08-0:09.
+- Speed: 6 clips by madbhlu1, all Grand Theft Auto VI label, new reupload id 1323434565 (cruise-ship mission footage). Transcribed + 2 contact sheets:
+  - "close" (CarefulShinyDaikon): 6 s of gameplay then pause menu while talking about the game "repositioning" him - static menu, skipped.
+  - "game" (ExuberantAmazonianFrog): cruise-deck fist fight, mostly in-game dialogue, burned-in caption "who the ****" - on-screen swear text, skipped.
+  - other "close"/"game" clips: in-game mission cutscene dialogue / near-silent ("comment" plea), a dog-guard stealth section and "take the dogs ... meat locker" line - skipped.
+- Checked: Speed "how it all started" = Just Chatting, CaseOh "😆" = Games + Demos. JasonTheWeen, Kai, Lacy, Ludwig, Peanut (Tarkov), other CaseOh off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 73 awaiting approval, fact 0. Credits used on 31 Dec: 5.
