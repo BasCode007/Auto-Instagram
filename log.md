@@ -4230,3 +4230,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Speed "don't do it" (Grand Theft Auto VI, reupload 1621837562): story cutscene of a bloodied hanging captive being shot at close range, then a marina escape; gore close-up + swear subtitles - banned, skipped.
 - Checked: Speed "hlife" = Just Chatting, CaseOh "RIGHT" = Are You Smarter Than a 5th Grader?. Kai, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 73 awaiting approval, fact 0. Credits used on 31 Dec: 5.
+
+## 31 Dec 10:50 (vv8)
+- 12 new clips listed. GTA VI category: Kwoli "ligma" (0:19, crude joke by title) - skipped.
+- ohnePixel "greece" = Grand Theft Auto VI label but a trivia quiz game ("Name an inhabited Greek island"), swear - not GTA gameplay, skipped.
+- Checked: CaseOh = PAWN SHIFT, Kai "kai" = Marvel's Wolverine, xQc "Peak ragebait" = Just Chatting. JasonTheWeen, other Kai, other xQc (<0:18) off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 73 awaiting approval, fact 0. Credits used on 31 Dec: 5.
