@@ -4273,3 +4273,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 31 Dec 17:50 (vw6)
 - 2 new clips listed; none in the GTA VI category. Kai "jxxu" (0:10, <12 s), xQc "what even is this 2/2" (part 2 of a clip already skipped as off-GTA by title). No new previews.
 - Counts: narrated 1, reactions 15 posted + 75 awaiting approval, fact 0. Credits used on 31 Dec: 10.
+
+## 31 Dec 18:50 (vw7)
+- 8 new clips listed. GTA VI category: Marzzzzy "epic fail lol" (0:30) -> PREVIEW 76 clips/marzzzzy-baton-test.json: asks if the baton only knocks people out, tests it on a rooftop worker, it goes wrong, laughing ("that did not go the way I wanted it to", "that was unexpected"). 0.5-28.5 s (28 s), burned-in captions so burn_captions false, no swears, facecam [0.80,0.25,0.20,0.23], cover_at 15.5. Sent.
+- Skipped: Staryuuki (Spanish, 0:10), DarkViperAU "warping sexxy to the spot" (dark nightclub escort, weak, by look).
+- Speed "sold a truck for $15000" (GTA VI, reupload 1623192524): garage walk-in, then 6 s of map menu and walking - static/weak, skipped. Jynxzi, Ludwig, xQc off-GTA by title.
+- Counts: narrated 1, reactions 15 posted + 76 awaiting approval, fact 0. Credits used on 31 Dec: 10.
