@@ -4186,3 +4186,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - BadGalShay "ahol" 0:05, Staryuuki x2 (Spanish, 0:06-0:07) - skipped.
 - Checked: Ronaldo "tuff"/"where she at" and Kai "omg" = Just Chatting. Speed "yeah" 0:11; Jynxzi/Ludwig (chess), Lacy, other Kai, Peanut (Tarkov by title) off-GTA. 
 - Counts: narrated 1, reactions 15 posted + 72 awaiting approval, fact 0. Credits used on 31 Dec: 5.
+
+## 31 Dec 03:50 (vv1)
+- 27 new clips listed. GTA VI category: RealKatieB "what eyes?" (0:18) = webcam-only off-game talk about their appearance, swears - skipped. urs_toko (Japanese) - skipped.
+- Checked: CaseOh "YEP BROS GOING TO JAIL" = Games + Demos, "elevator mayhem" = ROBLOX; Peanut "atom bomb" = Escape from Tarkov. Speed, JasonTheWeen, Kai, Ludwig, Ronaldo (0:05), other Peanut (Tarkov) off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 72 awaiting approval, fact 0. Credits used on 31 Dec: 5.
