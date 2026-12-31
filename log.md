@@ -4224,3 +4224,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Speed "close" (madbhlu1, reupload 1323434565): same cruise-mission footage as 07:50 (pause menu 7-41 s, then carrying a body to the helicopter) - repeat/static menu, skipped.
 - CaseOh, other Speed, Kai, Ludwig, Peanut (Tarkov) off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 73 awaiting approval, fact 0. Credits used on 31 Dec: 5.
+
+## 31 Dec 09:50 (vv7)
+- 12 new clips listed. GTA VI category: urs_toko (Japanese) - skipped.
+- Speed "don't do it" (Grand Theft Auto VI, reupload 1621837562): story cutscene of a bloodied hanging captive being shot at close range, then a marina escape; gore close-up + swear subtitles - banned, skipped.
+- Checked: Speed "hlife" = Just Chatting, CaseOh "RIGHT" = Are You Smarter Than a 5th Grader?. Kai, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 73 awaiting approval, fact 0. Credits used on 31 Dec: 5.
