@@ -4300,3 +4300,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Speed "speed crashing out on gta 6" (GTA VI, reupload 611932608): dark green underwater mission swim, nothing happens on screen in 30 s, swear - skipped.
 - Checked: Lacy "a" = Just Chatting. JasonTheWeen (IRL NYC), Jynxzi, Lacy others, stableronaldo, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 77 awaiting approval, fact 0. Credits used on 31 Dec: 10.
+
+## 31 Dec 23:50 (vx3)
+- 25 new clips listed. GTA VI category: Vinesauce "Return of the Cherry Picker" (0:53) -> PREVIEW 78 clips/vinesauce-cherry-picker-flip.json: bucket truck flips on a bridge, stands upright on its boom, rolls over cars; "Did someone just go flying?". Segment 0-33 s, swears (6.5/8.6/19.5 s) muted via words, burned captions on, facecam [0.017,0.556,0.157,0.2], cover_at 21.0. Sent. (No earlier cherry-picker clip in log/clips.)
+- kazz "gorl gamer" (GTA VI): burning car, walks into gun shop, then 6 s of weapon menu - weak, skipped. BobbyPoffGaming (sub bomb), LeighXP skipped by title.
+- Checked: TheBurntPeanut "instant karma" = Escape from Tarkov; Lacy "bro tried hard ig"/"lol" = Just Chatting. CaseOh, JasonTheWeen (IRL NYC), Jynxzi (chess), stableronaldo, xQc off-GTA by title.
+- Counts: narrated 1, reactions 15 posted + 78 awaiting approval, fact 0. Credits used on 31 Dec: 10.
