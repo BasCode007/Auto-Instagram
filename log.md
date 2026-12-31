@@ -4218,3 +4218,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - other "close"/"game" clips: in-game mission cutscene dialogue / near-silent ("comment" plea), a dog-guard stealth section and "take the dogs ... meat locker" line - skipped.
 - Checked: Speed "how it all started" = Just Chatting, CaseOh "😆" = Games + Demos. JasonTheWeen, Kai, Lacy, Ludwig, Peanut (Tarkov), other CaseOh off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 73 awaiting approval, fact 0. Credits used on 31 Dec: 5.
+
+## 31 Dec 08:50 (vv6)
+- 17 new clips listed. GTA VI category: kyootbot "free leather" (0:15) - player punching an alligator ("I'll kill you") = in-game animal harm, banned - skipped. Xiuder_ (Italian) - skipped.
+- Speed "close" (madbhlu1, reupload 1323434565): same cruise-mission footage as 07:50 (pause menu 7-41 s, then carrying a body to the helicopter) - repeat/static menu, skipped.
+- CaseOh, other Speed, Kai, Ludwig, Peanut (Tarkov) off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 73 awaiting approval, fact 0. Credits used on 31 Dec: 5.
