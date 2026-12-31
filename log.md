@@ -4191,3 +4191,7 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 27 new clips listed. GTA VI category: RealKatieB "what eyes?" (0:18) = webcam-only off-game talk about their appearance, swears - skipped. urs_toko (Japanese) - skipped.
 - Checked: CaseOh "YEP BROS GOING TO JAIL" = Games + Demos, "elevator mayhem" = ROBLOX; Peanut "atom bomb" = Escape from Tarkov. Speed, JasonTheWeen, Kai, Ludwig, Ronaldo (0:05), other Peanut (Tarkov) off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 72 awaiting approval, fact 0. Credits used on 31 Dec: 5.
+
+## 31 Dec 04:50 (vv2)
+- 19 new clips listed; nothing new in the GTA VI category. Checked: Speed "Держит район" = IRL, Kai "wtf" and Ronaldo "hallucinations" = Just Chatting. Speed dog clip (IRL by title), JasonTheWeen, Jynxzi/Ludwig (chess), other Kai, Lacy, Peanut (Tarkov), xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 72 awaiting approval, fact 0. Credits used on 31 Dec: 5.
