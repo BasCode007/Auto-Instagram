@@ -4179,3 +4179,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 31 Dec 01:50 (vu8)
 - 30 new clips listed; nothing new in the GTA VI category. Speed "gta" = Grand Theft Auto VI label (reupload id 1525996007) but only 0:10 (<12 s minimum) - skipped. Checked: Speed "speed" = IRL, Peanut "Who shot Cloaksy?" = Escape from Tarkov, Kai "damn" and Ronaldo "Help me" = Just Chatting. JasonTheWeen, Jynxzi/Ludwig (chess), other Kai/Lacy/Ronaldo, xQc off-GTA by title; Lacy "wtf is this guy doin" 0:07. No new previews.
 - Counts: narrated 1, reactions 15 posted + 71 awaiting approval, fact 0. Credits used on 31 Dec: 5.
+
+## 31 Dec 02:50 (vu9)
+- 30 new clips listed. GTA VI category:
+  - RealKatieB "so much easier!" (1:00, uploader 883936317): foot chase from the cops carrying a duffel bag ("if you just run away from the cops it's easier than trying to drive"), taser tackle, BUSTED. Built **preview 72: clips/katieb-run-from-cops.json** (source 13-47 s = 34 s, stack layout, facecam [0.0,0.328,0.247,0.247] measured at 20 s, burn_captions true, "shit" + "fucking" muted and hidden from captions, cover_at 23.5 = tackle). Sent to owner.
+  - BadGalShay "ahol" 0:05, Staryuuki x2 (Spanish, 0:06-0:07) - skipped.
+- Checked: Ronaldo "tuff"/"where she at" and Kai "omg" = Just Chatting. Speed "yeah" 0:11; Jynxzi/Ludwig (chess), Lacy, other Kai, Peanut (Tarkov by title) off-GTA. 
+- Counts: narrated 1, reactions 15 posted + 72 awaiting approval, fact 0. Credits used on 31 Dec: 5.
