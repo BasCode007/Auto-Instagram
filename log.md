@@ -4294,3 +4294,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 31 Dec 21:50 (vx1)
 - 10 new clips listed; none in the GTA VI category. JasonTheWeen (IRL NYC this week), Jynxzi, Kai (Wolverine press/IRL), xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 77 awaiting approval, fact 0. Credits used on 31 Dec: 10.
+
+## 31 Dec 22:50 (vx2)
+- 19 new clips listed. Speed "speed meets his gta 6 twin" (GTA VI, reupload 267108235): same convenience-store clerk lookalike moment as preview 45 (clips/ishowspeed-npc-looks-like-him.json) - repeat; built a spec before spotting it, deleted it and the render, not sent.
+- Speed "speed crashing out on gta 6" (GTA VI, reupload 611932608): dark green underwater mission swim, nothing happens on screen in 30 s, swear - skipped.
+- Checked: Lacy "a" = Just Chatting. JasonTheWeen (IRL NYC), Jynxzi, Lacy others, stableronaldo, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 77 awaiting approval, fact 0. Credits used on 31 Dec: 10.
