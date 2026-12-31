@@ -4264,3 +4264,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 31 Dec 15:50 (vw4)
 - 6 new clips listed; none in the GTA VI category. Checked: CaseOh "has not happened" = Games + Demos, Kai "tota" = Just Chatting. Speed (Ronaldo talk, 0:15), other CaseOh/Kai, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 75 awaiting approval, fact 0. Credits used on 31 Dec: 10.
+
+## 31 Dec 16:50 (vw5)
+- 6 new clips listed. GTA VI category: salomelons "Outfit check JESSICA RABBIT" and RealKatieB "boom sweater unlocked" - outfit-focused by title (revealing-outfit risk) - skipped.
+- Speed "dndn" (no category, reupload 1620120228): IRL chatting/donations, no gameplay - skipped. CaseOh, Jynxzi, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 75 awaiting approval, fact 0. Credits used on 31 Dec: 10.
