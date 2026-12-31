@@ -4200,3 +4200,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 16 new clips listed. GTA VI category: LuckyChamu "That's how we do it easy easy" (0:47 auto clip): 4 s of gameplay then a static pause menu for the rest, "smack a follow" plea, swears in burned-in captions - skipped. stressabuser (Russian, 0:07) - skipped.
 - Checked: CaseOh "the realization" = Games + Demos, Peanut "Chaos ensues" = Escape from Tarkov. Speed (dog IRL), Jynxzi, Kai, Lacy, Ludwig, Ronaldo, other CaseOh/Peanut off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 72 awaiting approval, fact 0. Credits used on 31 Dec: 5.
+
+## 31 Dec 06:50 (vv4)
+- 25 new clips listed. GTA VI category:
+  - Alyska "The perfect crash" (0:33, uploader 610730872): night highway motorbike ride during a mission phone call, clips a car, rider flies over it, WASTED. Built **preview 73: clips/alyska-bike-over-car.json** (0-19.5 s, stack layout, facecam [0.781,0.134,0.219,0.366] measured at 9 s, burn_captions true, no swears, cover_at 12.5 = rider on the car hood). Sent to owner.
+  - Maximilian_DOOD "GTA6 is back?!": reacting to another creator's video (TikTok-style overlay) + slur in transcript - skipped.
+  - Bebahan "Dewt it !!": transcript about having to kill someone, swear; unclear context, not used.
+  - catsen "so.....no head?" (innuendo by title), Delux (Italian), urs_toko (Japanese) - skipped.
+- CaseOh, Speed, JasonTheWeen (NYC IRL), Lacy (0:10), Ludwig, Ronaldo, Peanut (Tarkov) off-GTA by title.
+- Counts: narrated 1, reactions 15 posted + 73 awaiting approval, fact 0. Credits used on 31 Dec: 5.
