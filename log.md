@@ -4335,3 +4335,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - GassyMexican "bad advice": NPC offers bad advice, gets hit by a car, then 30 s of walking past the bloodied body - blood on the road and little payoff, skipped.
 - Other Speed clips IRL by title; CaseOh, JasonTheWeen, Kai, Lacy, Ludwig, stableronaldo, TheBurntPeanut (New Year's resolution) off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 1 Jan: 5.
+
+## 1 Jan 05:50 (vx9)
+- 20 new clips listed. GTA VI checked (2):
+  - NolzWanted "The Wheelchair Got Possed": pushes a wheelchair onto the same skyscraper roof, rolls off the edge, WASTED - same stunt/location as preview 79 and a disability-joke risk in the framing, skipped.
+  - DarkViperAU "Breaking GTA 6 - Speedrun Strat": beach walk with a swimsuit NPC, then a pause menu - skipped.
+- NolzWanted "First Person to Do This"/"Rockstars Trolling me" skipped (third/fourth clip from the same creator this session, same rooftop series by title). Speed "found" (old reupload), CaseOh, JasonTheWeen, Jynxzi (chess), Lacy, Ludwig, stableronaldo, TheBurntPeanut, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 1 Jan: 5.
