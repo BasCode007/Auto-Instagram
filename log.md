@@ -4372,3 +4372,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - "miision" (1621837562): scripted mission skydive onto a boat, only "let's go baby" and an in-game line with a swear - low reaction, skipped.
 - Speed "a2" unavailable; "$60 million"/"working copy" off-GTA by title. CaseOh, Jynxzi, Ludwig off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 1 Jan: 5.
+
+## 1 Jan 12:50 (vy9)
+- 8 new clips listed. Speed GTA VI clips (VOD 1612082247) checked:
+  - "npc theif": scripted bridge-jump story scene, mostly in-game dialogue with repeated swears, little reaction - skipped.
+  - "npc eaten up bear": very dark night scene, bear attacking NPCs (animal involvement, gore risk) - skipped.
+  - "L-driving": 14 s, half of it on the pause menu - skipped.
+- GTA VI category: English_Ben (7 s) skipped. CaseOh, Jynxzi (chess), Ludwig (predictions) off-GTA by title. No new previews.
+- Trends: vidiq_trending_videos done (5 credits), research/trends.md updated - "Ranking Best GTA 6 Moments" keeps growing (494k), secret ending/focus mode/physics steady.
+- Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 1 Jan: 10.
