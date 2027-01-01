@@ -4389,3 +4389,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - Jynxzi "Is anybody normal in this town" (20 s): cutscene with one joke line about nobody being sober; weak, with a substance reference - skipped.
 - No new previews.
 - Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 1 Jan: 10.
+
+## 1 Jan 14:50 (vz2)
+- 14 new clips listed. Checked: CaseOh "right in bros face"/"pizza toss"/"Guess What Happened" = Games + Demos; Kai "didn't read the warning" and JasonTheWeen "ayo" = Just Chatting; Speed "🌚" unavailable.
+- Jynxzi "boat trip" (GTA VI, 18 s): an uneventful boat ride, one line - skipped.
+- GTA VI category: catsen (chat shout-out) skipped. Speed Fortnite skin/shoe off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 1 Jan: 10.
