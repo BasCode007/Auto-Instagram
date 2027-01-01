@@ -4321,3 +4321,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 30 new clips listed. GTA VI category checked: Kruzadar "another clean getaway" (0:45): side-swipe, then clips a pedestrian outside a garage and a hydrant bursts - low payoff, 3 swears in 35 s, skipped. LuckyChamu "one button for everything" (0:28): 25 s of loading-screen art while talking - skipped. Hazlanz (innuendo title), NolzWanted (pool, small channel), salomelons (Spanish) skipped by title.
 - Speed "buy iphones"/"store2" IRL by title; JasonTheWeen (NYC IRL), Jynxzi (chess), Kai, Lacy, stableronaldo, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 78 awaiting approval, fact 0. Credits used on 1 Jan: 5.
+
+## 1 Jan 03:50 (vx7)
+- 25 new clips listed. GTA VI category: NolzWanted "kayak Vs Backflip" (0:30) -> PREVIEW 79 clips/nolzwanted-rooftop-kayak-backflip.json: kayak off a skyscraper roof, backflip attempt, lands on an island, WASTED; "I don't think backflip was a good idea". Segment 2-27 s (25 s), no swears, burned captions on (fixed "bag flip"/"battle" mis-hearings), facecam [0.02,0.40,0.19,0.20] (first box cut the face), cover_at 13.0. Sent.
+- dojacattington x2 (New Year/name titles), salomelons (Spanish) skipped by title.
+- Checked: Speed "journey"/"longtime" = Just Chatting. JasonTheWeen, Jynxzi, Kai, Lacy, Ludwig, stableronaldo, xQc off-GTA by title.
+- Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 1 Jan: 5.
