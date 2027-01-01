@@ -4346,3 +4346,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 1 Jan 06:50 (vy1)
 - 9 new clips listed. GTA VI category: oLadyofDeatho (18+ tagged stream title) and erobb221 (talk about another person) skipped by title. Speed (old reuploads, short), JasonTheWeen (NYE IRL), Ludwig (predictions/chess), xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 1 Jan: 5.
+
+## 1 Jan 07:50 (vy2)
+- 30 new clips listed. Checked: Kai "Jason Gets Caught" (GTA VI, reupload 567939295): dark red nightclub, 50 s of suggestive dancing, swears - skipped. TheBurntPeanut "Don't chu Run" = Escape from Tarkov, "DoubleKill FTW" = Goose Goose Duck (rest Tarkov/off-GTA by title).
+- GTA VI category: erobb221 (off-game talk), LuxieGames (New Year), salomelons (Spanish) skipped by title. CaseOh, Speed, JasonTheWeen, Lacy, Ludwig, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 1 Jan: 5.
