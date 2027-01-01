@@ -4364,3 +4364,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 ## 1 Jan 10:50 (vy6)
 - 8 new clips listed. GTA VI category: sashagrey only (adult-performer channel, skipped). JasonTheWeen, Jynxzi, Ludwig, ohnePixel, TheBurntPeanut off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 1 Jan: 5.
+
+## 1 Jan 11:50 (vy8)
+- 10 new clips listed; none in the GTA VI category. Speed GTA VI reuploads checked (3):
+  - "speed's reaction to this epic moment" (1531094278): dark night helicopter-chase mission montage, Speed silent - skipped.
+  - "gta" (1610748025): dark drug-drop mission (drug reference, would be TikTok-off), no payoff - skipped.
+  - "miision" (1621837562): scripted mission skydive onto a boat, only "let's go baby" and an in-game line with a swear - low reaction, skipped.
+- Speed "a2" unavailable; "$60 million"/"working copy" off-GTA by title. CaseOh, Jynxzi, Ludwig off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 1 Jan: 5.
