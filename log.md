@@ -4381,3 +4381,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - GTA VI category: English_Ben (7 s) skipped. CaseOh, Jynxzi (chess), Ludwig (predictions) off-GTA by title. No new previews.
 - Trends: vidiq_trending_videos done (5 credits), research/trends.md updated - "Ranking Best GTA 6 Moments" keeps growing (494k), secret ending/focus mode/physics steady.
 - Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 1 Jan: 10.
+
+## 1 Jan 13:50 (vz1)
+- 3 new clips listed, all GTA VI:
+  - CaseOh "boom": very dark stairwell bomb plant, then 26 s of pause menu - skipped.
+  - Speed "😱": suggestive club-room scene - skipped (content rules).
+  - Jynxzi "Is anybody normal in this town" (20 s): cutscene with one joke line about nobody being sober; weak, with a substance reference - skipped.
+- No new previews.
+- Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 1 Jan: 10.
