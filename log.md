@@ -4327,3 +4327,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - dojacattington x2 (New Year/name titles), salomelons (Spanish) skipped by title.
 - Checked: Speed "journey"/"longtime" = Just Chatting. JasonTheWeen, Jynxzi, Kai, Lacy, Ludwig, stableronaldo, xQc off-GTA by title.
 - Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 1 Jan: 5.
+
+## 1 Jan 04:50 (vx8)
+- 21 new clips listed. GTA VI checked (3):
+  - Speed "gta6" (reupload 1425351547): launch/ToS screen, black title cards, dark intro cutscene with a swear in the subtitles - skipped.
+  - NolzWanted "You Mean Professionally": helicopter off an airport ramp, crash hard to read at phone size, WASTED - weak, and same creator as preview 79, skipped.
+  - GassyMexican "bad advice": NPC offers bad advice, gets hit by a car, then 30 s of walking past the bloodied body - blood on the road and little payoff, skipped.
+- Other Speed clips IRL by title; CaseOh, JasonTheWeen, Kai, Lacy, Ludwig, stableronaldo, TheBurntPeanut (New Year's resolution) off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 1 Jan: 5.
