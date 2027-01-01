@@ -4306,3 +4306,9 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - kazz "gorl gamer" (GTA VI): burning car, walks into gun shop, then 6 s of weapon menu - weak, skipped. BobbyPoffGaming (sub bomb), LeighXP skipped by title.
 - Checked: TheBurntPeanut "instant karma" = Escape from Tarkov; Lacy "bro tried hard ig"/"lol" = Just Chatting. CaseOh, JasonTheWeen (IRL NYC), Jynxzi (chess), stableronaldo, xQc off-GTA by title.
 - Counts: narrated 1, reactions 15 posted + 78 awaiting approval, fact 0. Credits used on 31 Dec: 10.
+
+## 1 Jan 00:50 (vx4)
+- Daily engagement check (vidiq_user_videos, public, 5 credits): newest public Shorts are still the 6-8 Dec batch; views 0-7 each (top: "She Got SUSPENDED From GTA 6 Uber" 7, "No Restarts... Missed the Turn" 6, "Cyclist Wanted an APOLOGY" 3). Nothing newer is public.
+- vidiq_balance (free): 1,995 credits (1,865 renewable + 130 add-on), renews 18 Jan 2027.
+- 18 new clips listed. GTA VI category: Zombey (German), yayahuz (Portuguese) - skipped. TheBurntPeanut "didn't shoot cloakzy" (Tarkov by title), CaseOh, JasonTheWeen (IRL), Jynxzi (chess), Lacy, stableronaldo, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 78 awaiting approval, fact 0. Credits used on 1 Jan: 5.
