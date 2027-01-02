@@ -4440,3 +4440,13 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - "Worth a Watch": a story cutscene on a boat with explicit sexual and drug dialogue, no facecam - skipped.
 - CaseOh, Speed (Fortnite), Kai, Ludwig, TheBurntPeanut, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 1 Jan: 10.
+
+## 2 Jan 00:50 (wa3)
+- 30 new clips listed. GTA VI category checked:
+  - LuckyChamu "I'll show you how it's done" (56 s): the whole clip is on the pause menu with a blurred background, plus swears - skipped.
+  - fallenshadow "only 50": VTuber on the console home screen, ends on a rape joke - skipped (banned).
+  - nikos (French title), catsen skipped by title.
+- Jynxzi (chess), Kai (Just Chatting by title), Ludwig, Stable Ronaldo, TheBurntPeanut, xQc, Speed "speed" off-GTA by title. No new previews.
+- Daily engagement check (vidiq_user_videos, public, 5 credits): newest public Shorts are still the 6-8 Dec batch, 0-7 views each (unchanged since 1 Jan). Nothing newer is public.
+- vidiq_balance (free): 1,985 credits (1,855 renewable + 130 add-on), renews 18 Jan 2027.
+- Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 2 Jan: 5.
