@@ -1,0 +1,109 @@
+{
+  "id": "nolz-orca-release",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/1524266395__OptimisticSuavePastaUncleNox-Dta48FI4wshb_N8V.mp4",
+  "source_url": "https://www.twitch.tv/nolzwanted/clip/OptimisticSuavePastaUncleNox-Dta48FI4wshb_N8V",
+  "source_range": null,
+  "creator": "nolzwanted",
+  "hook": "THE ORCA JUMP IN GTA 6 CAUGHT EVERYONE OFF GUARD",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 29.0,
+      "end": 36.6,
+      "x": 0.5,
+      "zoom": 1.12,
+      "y": 0
+    },
+    {
+      "start": 37.1,
+      "end": 51.1,
+      "x": 0.5,
+      "zoom": 1.12,
+      "y": 0
+    }
+  ],
+  "words": [
+    [
+      " there",
+      29.32,
+      30.04
+    ],
+    [
+      " we",
+      30.04,
+      30.16
+    ],
+    [
+      " go",
+      30.16,
+      30.54
+    ],
+    [
+      " oh",
+      30.54,
+      31.72
+    ],
+    [
+      " damn",
+      36.68,
+      37.02
+    ],
+    [
+      " someone",
+      37.02,
+      37.34
+    ],
+    [
+      " flying",
+      37.34,
+      37.78
+    ],
+    [
+      " oh",
+      37.78,
+      39.08
+    ],
+    [
+      " oh",
+      41.13,
+      42.19
+    ],
+    [
+      " my",
+      46.26,
+      46.58
+    ],
+    [
+      " gosh",
+      46.58,
+      47.18
+    ]
+  ],
+  "burn_captions": false,
+  "facecam": [
+    0.0,
+    0.353,
+    0.232,
+    0.275
+  ],
+  "facecam_h": 640,
+  "gzoom": 1.08,
+  "notes": "Streamer: NolzWanted (twitch.tv/nolzwanted). GTA VI story cutscene 29 Dec: an orca is released from a truck at the beach at sunset, swims out and leaps high out of the water while the characters watch stunned. Clip has the streamer's own burned-in captions (burn_captions false). 'damn' at 36.7 cut with a segment gap; cut ends at 51.1 before the in-game subtitle 'Oh, shit.' (from 51.25 s) and the streamer's burned 'Oh shit' caption.",
+  "platforms": {
+    "instagram": true,
+    "tiktok": true,
+    "youtube": true
+  },
+  "cover_at": 19.0,
+  "captions": {
+    "instagram": "SPOILER \u26a0\ufe0f The orca jump in GTA 6 caught everyone off guard \ud83d\ude33\ud83d\udc0b Did you see this scene coming?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Story #GTA6Spoilers #GTA6Orca #NolzWanted",
+    "tiktok": "",
+    "youtube_title": "The Orca Jump in GTA 6 Caught Everyone Off Guard #Shorts",
+    "youtube_shorts": "SPOILER \u26a0\ufe0f The orca jump in GTA 6 caught everyone off guard \ud83d\ude33\ud83d\udc0b Did you see this scene coming?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Story #GTA6Spoilers #GTA6Orca #NolzWanted #Shorts"
+  }
+}

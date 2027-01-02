@@ -1,0 +1,184 @@
+{
+ "id": "caseoh-bike-backflip-fail",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/427010203__VastSavageWheelDendiFace-NWGbMms1Fp63AxS9.mp4",
+ "source_url": "https://www.twitch.tv/caseoh_/clip/VastSavageWheelDendiFace-NWGbMms1Fp63AxS9",
+ "source_range": null,
+ "creator": "caseoh_",
+ "hook": "HE COMMITTED TO THE BACKFLIP...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 0.6,
+   "end": 19.5,
+   "x": 0.5,
+   "zoom": 1.12,
+   "y": 0.0
+  },
+  {
+   "start": 39.8,
+   "end": 43.8,
+   "x": 0.5,
+   "zoom": 1.12,
+   "y": 0.0
+  }
+ ],
+ "words": [
+  [
+   "Thank",
+   0.68,
+   0.76
+  ],
+  [
+   "you.",
+   0.76,
+   0.92
+  ],
+  [
+   "Watch",
+   1.02,
+   1.12
+  ],
+  [
+   "this.",
+   1.12,
+   1.4
+  ],
+  [
+   "Do",
+   1.7,
+   2.16
+  ],
+  [
+   "I",
+   2.16,
+   2.32
+  ],
+  [
+   "commit",
+   2.32,
+   2.64
+  ],
+  [
+   "to",
+   2.64,
+   2.88
+  ],
+  [
+   "a",
+   2.88,
+   3.0
+  ],
+  [
+   "backflip?",
+   3.0,
+   3.62
+  ],
+  [
+   "I'ma",
+   4.9,
+   5.38
+  ],
+  [
+   "commit",
+   5.38,
+   5.56
+  ],
+  [
+   "to",
+   5.56,
+   5.76
+  ],
+  [
+   "a",
+   5.76,
+   5.84
+  ],
+  [
+   "backflip.",
+   5.84,
+   6.32
+  ],
+  [
+   "Jason,",
+   40.11,
+   40.59
+  ],
+  [
+   "how",
+   40.89,
+   41.05
+  ],
+  [
+   "did",
+   41.05,
+   41.21
+  ],
+  [
+   "you",
+   41.21,
+   41.35
+  ],
+  [
+   "not",
+   41.35,
+   41.59
+  ],
+  [
+   "get",
+   41.59,
+   41.87
+  ],
+  [
+   "more",
+   41.87,
+   42.13
+  ],
+  [
+   "air",
+   42.13,
+   42.49
+  ],
+  [
+   "than",
+   42.49,
+   42.77
+  ],
+  [
+   "that,",
+   42.77,
+   43.05
+  ],
+  [
+   "dude?",
+   43.09,
+   43.41
+  ]
+ ],
+ "burn_captions": true,
+ "facecam": [
+  0.0,
+  0.13,
+  0.21,
+  0.27
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "notes": "Streamer: CaseOh (twitch.tv/caseoh_). GTA VI clip 23 Dec: rides a bike up a huge curved ramp on the waterfront, 'Do I commit to a backflip? I'ma commit to a backflip', wipes out and is thrown off; 'Jason, how did you not get more air than that, dude?'. Burned-in stream captions cropped off with zoom 1.12; our own captions burned. No swears.",
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "cover_at": 13.0,
+ "captions": {
+  "instagram": "\"I'ma commit to a backflip\" 🚲💀\nWould you have committed? 👇\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Funny #GTA6Physics #CaseOh",
+  "tiktok": "",
+  "youtube_title": "He Committed to the GTA 6 Bike Backflip 💀 #GTA6",
+  "youtube_shorts": "\"I'ma commit to a backflip\" 🚲💀\nWould you have committed?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Funny #GTA6Physics #CaseOh #Shorts"
+ }
+}

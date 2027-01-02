@@ -1,0 +1,132 @@
+{
+ "id": "simonesaysss-atv-fence-crash",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/137238565__RudeExuberantWerewolfTBCheesePull-2BbQBygxNQNKcfqA.mp4",
+ "source_url": "https://www.twitch.tv/simonesaysss/clip/RudeExuberantWerewolfTBCheesePull-2BbQBygxNQNKcfqA",
+ "creator": "simonesaysss",
+ "hook": "THE ATV MET A FENCE...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 8.0,
+   "end": 30.0,
+   "x": 0.5
+  }
+ ],
+ "facecam": [
+  0.003,
+  0.12,
+  0.21,
+  0.23
+ ],
+ "burn_captions": false,
+ "words": [
+  [
+   " What",
+   11.3,
+   11.98
+  ],
+  [
+   " happens?",
+   11.98,
+   14.6
+  ],
+  [
+   " What",
+   14.8,
+   15.02
+  ],
+  [
+   " happens",
+   15.02,
+   15.46
+  ],
+  [
+   " after?",
+   15.46,
+   15.96
+  ],
+  [
+   " I'd",
+   17.1,
+   17.78
+  ],
+  [
+   " be",
+   17.78,
+   17.86
+  ],
+  [
+   " messing",
+   17.86,
+   18.12
+  ],
+  [
+   " these",
+   18.12,
+   18.4
+  ],
+  [
+   " side",
+   18.4,
+   18.58
+  ],
+  [
+   " missions",
+   18.58,
+   18.84
+  ],
+  [
+   " up,",
+   18.84,
+   19.22
+  ],
+  [
+   " man.",
+   19.22,
+   19.56
+  ],
+  [
+   " Hey,",
+   28.28,
+   28.8
+  ],
+  [
+   " how",
+   28.86,
+   29.12
+  ],
+  [
+   " y",
+   29.12,
+   29.26
+  ],
+  [
+   " 'all",
+   29.26,
+   29.36
+  ],
+  [
+   " doing?",
+   29.36,
+   29.64
+  ]
+ ],
+ "cover_at": 13,
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "notes": "Streamer: simonesaysss (twitch.tv/simonesaysss). GTA VI clip 21 Dec ('who put that fence there'): ATV hits a farm fence, rider ragdolls over a concrete trough and climbs out. Burned-in captions, no swears. Source 8-30 s.",
+ "captions": {
+  "instagram": "The ATV met a fence \ud83d\udc80 GTA 6 crash physics\nWho put that fence there? \ud83d\ude02\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Crash #GTA6Funny #simonesaysss",
+  "tiktok": "",
+  "youtube_title": "The ATV Met a Fence \ud83d\udc80 GTA 6 Crash Physics #GTA6",
+  "youtube_shorts": "The ATV met a fence. GTA 6 crash physics.\nWho put that fence there? \ud83d\ude02\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Crash #GTA6Funny #simonesaysss #Shorts"
+ }
+}

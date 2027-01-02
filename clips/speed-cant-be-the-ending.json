@@ -1,0 +1,627 @@
+{
+ "id": "speed-cant-be-the-ending",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/1622163470__DifficultMildNightingaleMau5-fzO4ZFi2-d74MUtx.mp4",
+ "source_url": "https://www.twitch.tv/ishowspeed/clip/DifficultMildNightingaleMau5-fzO4ZFi2-d74MUtx",
+ "source_range": null,
+ "creator": "IShowSpeed",
+ "hook": "SPEED AFTER 48 HOURS OF GTA 6... THIS CAN'T BE THE ENDING",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 8.5,
+   "end": 40.9,
+   "x": 0.5,
+   "zoom": 1.12,
+   "y": 0
+  }
+ ],
+ "words": [
+  [
+   " This",
+   0.0,
+   0.52
+  ],
+  [
+   " is",
+   0.52,
+   0.66
+  ],
+  [
+   " so",
+   0.66,
+   0.84
+  ],
+  [
+   " fucked",
+   0.84,
+   1.36
+  ],
+  [
+   " Everything",
+   2.66,
+   3.16
+  ],
+  [
+   " we've",
+   3.16,
+   3.52
+  ],
+  [
+   " done",
+   3.52,
+   3.76
+  ],
+  [
+   " it's",
+   3.76,
+   4.66
+  ],
+  [
+   " better",
+   5.94,
+   6.08
+  ],
+  [
+   " for",
+   6.08,
+   6.24
+  ],
+  [
+   " nothing.",
+   6.24,
+   6.44
+  ],
+  [
+   " What?",
+   6.96,
+   7.46
+  ],
+  [
+   " What?",
+   8.86,
+   9.36
+  ],
+  [
+   " So",
+   10.38,
+   10.7
+  ],
+  [
+   " you",
+   10.7,
+   10.82
+  ],
+  [
+   " say",
+   10.82,
+   10.92
+  ],
+  [
+   " nice",
+   10.92,
+   11.16
+  ],
+  [
+   " way.",
+   11.16,
+   11.42
+  ],
+  [
+   " I've",
+   11.44,
+   11.92
+  ],
+  [
+   " been",
+   11.92,
+   12.0
+  ],
+  [
+   " up",
+   12.0,
+   12.14
+  ],
+  [
+   " for",
+   12.14,
+   12.24
+  ],
+  [
+   " 48",
+   12.24,
+   12.64
+  ],
+  [
+   " hours",
+   12.64,
+   13.0
+  ],
+  [
+   " playing",
+   13.0,
+   13.32
+  ],
+  [
+   " this",
+   13.32,
+   13.5
+  ],
+  [
+   " game",
+   13.5,
+   13.7
+  ],
+  [
+   " for",
+   13.7,
+   13.9
+  ],
+  [
+   " nothing",
+   13.9,
+   14.16
+  ],
+  [
+   " What",
+   15.68,
+   16.18
+  ],
+  [
+   " is",
+   16.18,
+   16.3
+  ],
+  [
+   " he",
+   16.3,
+   16.44
+  ],
+  [
+   " saying?",
+   16.44,
+   16.68
+  ],
+  [
+   " Same",
+   17.72,
+   18.22
+  ],
+  [
+   " way",
+   18.22,
+   18.44
+  ],
+  [
+   " we",
+   18.44,
+   18.52
+  ],
+  [
+   " got",
+   18.52,
+   18.7
+  ],
+  [
+   " through",
+   18.7,
+   18.86
+  ],
+  [
+   " everything",
+   18.86,
+   19.06
+  ],
+  [
+   " else.",
+   19.06,
+   19.4
+  ],
+  [
+   " How's",
+   19.82,
+   20.32
+  ],
+  [
+   " that",
+   20.32,
+   20.5
+  ],
+  [
+   " you",
+   20.5,
+   21.24
+  ],
+  [
+   " and",
+   24.02,
+   24.12
+  ],
+  [
+   " me?",
+   24.12,
+   24.3
+  ],
+  [
+   " What",
+   24.98,
+   25.38
+  ],
+  [
+   " rolling",
+   25.38,
+   25.96
+  ],
+  [
+   " right?",
+   25.96,
+   26.9
+  ],
+  [
+   " Wait,",
+   27.48,
+   27.84
+  ],
+  [
+   " wait,",
+   27.88,
+   28.08
+  ],
+  [
+   " wait,",
+   28.08,
+   28.3
+  ],
+  [
+   " what?",
+   28.3,
+   29.12
+  ],
+  [
+   " Stuck",
+   29.72,
+   30.1
+  ],
+  [
+   " together",
+   30.1,
+   30.48
+  ],
+  [
+   " through",
+   30.48,
+   30.68
+  ],
+  [
+   " everything.",
+   30.68,
+   31.02
+  ],
+  [
+   " What",
+   31.16,
+   31.64
+  ],
+  [
+   " we're",
+   31.64,
+   31.96
+  ],
+  [
+   " gonna",
+   31.96,
+   32.04
+  ],
+  [
+   " stay",
+   32.04,
+   32.28
+  ],
+  [
+   " together",
+   32.28,
+   32.62
+  ],
+  [
+   " And",
+   33.56,
+   33.92
+  ],
+  [
+   " get",
+   33.92,
+   34.06
+  ],
+  [
+   " our",
+   34.06,
+   34.18
+  ],
+  [
+   " boy",
+   34.18,
+   34.36
+  ],
+  [
+   " back",
+   34.36,
+   34.66
+  ],
+  [
+   " Okay,",
+   35.94,
+   36.3
+  ],
+  [
+   " God",
+   36.3,
+   36.66
+  ],
+  [
+   " this",
+   36.66,
+   37.56
+  ],
+  [
+   " ain't",
+   37.56,
+   37.74
+  ],
+  [
+   " the",
+   37.74,
+   37.84
+  ],
+  [
+   " end",
+   37.84,
+   38.0
+  ],
+  [
+   " it",
+   38.0,
+   38.2
+  ],
+  [
+   " This",
+   39.38,
+   39.74
+  ],
+  [
+   " can't",
+   39.74,
+   39.94
+  ],
+  [
+   " be",
+   39.94,
+   40.0
+  ],
+  [
+   " the",
+   40.0,
+   40.1
+  ],
+  [
+   " ending.",
+   40.1,
+   40.26
+  ],
+  [
+   " Okay,",
+   40.48,
+   40.84
+  ],
+  [
+   " so",
+   44.58,
+   45.38
+  ],
+  [
+   " What's",
+   46.28,
+   46.64
+  ],
+  [
+   " all",
+   46.64,
+   46.66
+  ],
+  [
+   " do",
+   46.66,
+   46.76
+  ],
+  [
+   " we",
+   46.76,
+   46.84
+  ],
+  [
+   " do",
+   46.84,
+   46.96
+  ],
+  [
+   " now",
+   46.96,
+   47.18
+  ],
+  [
+   " that",
+   47.18,
+   47.98
+  ],
+  [
+   " I",
+   50.25,
+   50.39
+  ],
+  [
+   " don't",
+   50.39,
+   50.61
+  ],
+  [
+   " know?",
+   50.61,
+   50.77
+  ],
+  [
+   " This",
+   51.47,
+   51.81
+  ],
+  [
+   " shit's",
+   51.81,
+   52.07
+  ],
+  [
+   " not",
+   52.07,
+   52.19
+  ],
+  [
+   " looking",
+   52.19,
+   52.39
+  ],
+  [
+   " too",
+   52.39,
+   52.55
+  ],
+  [
+   " good",
+   52.55,
+   52.75
+  ],
+  [
+   " right",
+   52.75,
+   52.91
+  ],
+  [
+   " now",
+   52.91,
+   53.17
+  ],
+  [
+   " Well,",
+   53.69,
+   54.05
+  ],
+  [
+   " whatever",
+   54.07,
+   54.25
+  ],
+  [
+   " we",
+   54.25,
+   54.53
+  ],
+  [
+   " do",
+   54.53,
+   54.75
+  ],
+  [
+   " we",
+   54.75,
+   55.83
+  ],
+  [
+   " get",
+   55.83,
+   55.97
+  ],
+  [
+   " that",
+   55.97,
+   56.15
+  ],
+  [
+   " hard",
+   56.15,
+   56.33
+  ],
+  [
+   " drive",
+   56.33,
+   56.53
+  ],
+  [
+   " back",
+   56.53,
+   56.99
+  ],
+  [
+   " Or",
+   57.57,
+   57.93
+  ],
+  [
+   " we'll",
+   57.93,
+   58.11
+  ],
+  [
+   " say",
+   58.11,
+   58.27
+  ],
+  [
+   " he",
+   58.27,
+   58.43
+  ],
+  [
+   " didn't",
+   58.43,
+   58.57
+  ],
+  [
+   " give",
+   58.57,
+   58.71
+  ],
+  [
+   " him",
+   58.71,
+   58.85
+  ],
+  [
+   " anything",
+   58.85,
+   59.11
+  ]
+ ],
+ "burn_captions": false,
+ "facecam": [
+  0.002,
+  0.428,
+  0.2,
+  0.22
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "notes": "IShowSpeed (clip by obedgabrielrl9). Late-story junkyard cutscene with Jason and Lucia; Speed, 48 h into the stream, reacts \"I have been up 48 hours playing this game for nothing... this cannot be the ending\". Opening swear (0-2 s) and later swear (51 s) cut. Speed captions burned in. Spoiler story scene.",
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "cover_at": 4.0,
+ "captions": {
+  "instagram": "SPOILER ⚠️ 48 hours into GTA 6 and Speed hits this scene... \"This can't be the ending\" 😳 Did this moment get you too?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Story #GTA6Spoilers #GTA6Ending #IShowSpeed",
+  "tiktok": "",
+  "youtube_title": "Speed After 48 Hours of GTA 6: \"This Can't Be the Ending\" #GTA6",
+  "youtube_shorts": "SPOILER ⚠️ 48 hours into GTA 6 and Speed hits this scene... \"This can't be the ending\" 😳 Did this moment get you too?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Story #GTA6Spoilers #GTA6Ending #IShowSpeed #Shorts"
+ }
+}

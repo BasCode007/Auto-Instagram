@@ -1,0 +1,68 @@
+{
+ "id": "story-truck-tow-glitch",
+ "pillar": "narrated story",
+ "kind": "reel",
+ "source": "glitch1/src.mp4",
+ "source_url": null,
+ "source_range": null,
+ "creator": null,
+ "hook": "GTA 6 PHYSICS *GLITCH*",
+ "layout": "full",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.71,
+   "x": 0.5
+  },
+  {
+   "start": 3.71,
+   "end": 7.68,
+   "x": 0.5
+  },
+  {
+   "start": 7.68,
+   "end": 10.27,
+   "x": 0.5
+  },
+  {
+   "start": 10.27,
+   "end": 14.95,
+   "x": 0.5
+  }
+ ],
+ "words": [],
+ "burn_captions": false,
+ "caption_y": 1640,
+ "voiceover": {
+  "audio": "https://assets.vidiq.com/voiceovers/ca76f78c-d497-41e8-890c-459d833fda35/7b068a0a-c153-434f-92bb-2904bc175394.mp3",
+  "voice": "Liam (vidIQ)",
+  "game_volume": 0
+ },
+ "script": [
+  "This truck in GTA 6 was tied to a metal box.",
+  "Then the box swung, and the truck flipped right over the canal.",
+  "Now both of them are flying across the yard.",
+  "And it all ends up in somebody's pool. Glitch or real physics?"
+ ],
+ "facts": [
+  "Truck connected to a metal box by a line (frames 0-3 s)",
+  "Truck flips and hangs over canal (7-11 s)",
+  "Truck and box fly across lawn (13-16 s)",
+  "Truck lands in a pool (22-25 s)"
+ ],
+ "notes": "Narrated glitch Short (trend: glitch Shorts #1 on 29 Nov). Source frametamer666 Twitch clip qcBvExOBZr2hky_g, Russian audio dropped; voice only, no facecam (centre crop), no streamer name, no credit line.",
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "captions": {
+  "instagram": "This truck was tied to a metal box in GTA 6... and it ended up in a pool \ud83d\ude2d\n\nGlitch or real physics? \ud83d\udc47\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Glitch #GTA6Physics #GTA6Funny",
+  "tiktok": "GTA 6 physics glitch: truck ends up in a pool \ud83d\ude2d Glitch or real physics? #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Glitch #GTA6Physics #GTA6Funny",
+  "youtube_title": "Glitch GTA 6 Truck Physics \ud83d\ude2d #Shorts",
+  "youtube_shorts": "A truck tied to a metal box flips over a canal, flies across a yard and lands in a pool in GTA 6. Glitch or real physics?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Glitch #GTA6Physics #GTA6Funny #Shorts"
+ }
+}

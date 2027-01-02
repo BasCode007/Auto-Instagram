@@ -1,0 +1,102 @@
+{
+ "id": "pat-trivial-highway-crash",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/56770528__ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8.mp4",
+ "source_url": "https://www.twitch.tv/patstaresat/clip/ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8",
+ "source_range": null,
+ "creator": "patstaresat",
+ "hook": "\"THIS IS GONNA BE TRIVIAL\"...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 13.0,
+   "end": 41.5,
+   "x": 0.59,
+   "zoom": 1.3,
+   "y": 0.0
+  }
+ ],
+ "words": [
+  [
+   "We're",
+   16.76,
+   17.24
+  ],
+  [
+   "on",
+   22.07,
+   22.55
+  ],
+  [
+   "the",
+   22.55,
+   22.67
+  ],
+  [
+   "open",
+   22.67,
+   22.87
+  ],
+  [
+   "highway.",
+   22.87,
+   23.19
+  ],
+  [
+   "Oh,",
+   23.51,
+   23.71
+  ],
+  [
+   "this",
+   23.71,
+   23.95
+  ],
+  [
+   "is",
+   23.95,
+   24.09
+  ],
+  [
+   "gonna",
+   24.09,
+   24.25
+  ],
+  [
+   "be",
+   24.25,
+   24.53
+  ],
+  [
+   "trivial",
+   24.53,
+   25.61
+  ]
+ ],
+ "burn_captions": true,
+ "facecam": [
+  0.005,
+  0.68,
+  0.24,
+  0.31
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "notes": "Streamer: PatStaresAt (twitch.tv/patstaresat). GTA VI category top clip 25 Dec ('Crazy Talk claims another victim'): losing the cops at dusk, 'We're on the open highway. Oh, this is gonna be trivial', smashes into roadworks barriers seconds later and the car is wrecked. Starts at 13 s so the in-game subtitle swear (Yago, 10-12 s) stays out; zoom 1.3 y 0 crops the stream banner and caption bar. No swears in the cut.",
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "cover_at": 18.5,
+ "captions": {
+  "instagram": "\"This is gonna be trivial\" 🛣️💥\nFamous last words in GTA 6 👇\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Funny #GTA6Crash #PatStaresAt",
+  "tiktok": "",
+  "youtube_title": "\"This Is Gonna Be Trivial\" in GTA 6 💥😭 #GTA6",
+  "youtube_shorts": "\"This is gonna be trivial\" 🛣️💥\nFamous last words in GTA 6\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Funny #GTA6Crash #PatStaresAt #Shorts"
+ }
+}

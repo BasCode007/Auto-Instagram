@@ -1,0 +1,228 @@
+{
+ "id": "parkenharbor-titanic-boat",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/97303029__CarelessCrunchyShrewYee-UjvWV2DH-kjWVm_D.mp4",
+ "source_url": "https://www.twitch.tv/parkenharbor/clip/CarelessCrunchyShrewYee-UjvWV2DH-kjWVm_D",
+ "creator": "parkenharbor",
+ "hook": "IS THIS BOAT SUPPOSED TO DO THAT?",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 8.0,
+   "end": 25.0,
+   "x": 0.45
+  }
+ ],
+ "facecam": [
+  0.828,
+  0.17,
+  0.153,
+  0.3
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": false,
+ "words": [
+  [
+   " This",
+   10.4,
+   11.02
+  ],
+  [
+   " boat's",
+   11.02,
+   11.4
+  ],
+  [
+   " supposed",
+   11.4,
+   11.52
+  ],
+  [
+   " to",
+   11.52,
+   11.7
+  ],
+  [
+   " be",
+   11.7,
+   11.8
+  ],
+  [
+   " like",
+   11.8,
+   11.96
+  ],
+  [
+   " half",
+   11.96,
+   12.48
+  ],
+  [
+   " under",
+   12.48,
+   12.76
+  ],
+  [
+   " water,",
+   12.76,
+   13.18
+  ],
+  [
+   " is",
+   13.2,
+   13.48
+  ],
+  [
+   " this",
+   13.48,
+   13.54
+  ],
+  [
+   " normal?",
+   13.54,
+   13.88
+  ],
+  [
+   " Wait,",
+   16.5,
+   17.12
+  ],
+  [
+   " is",
+   17.44,
+   17.74
+  ],
+  [
+   " this",
+   17.74,
+   17.92
+  ],
+  [
+   " normal?",
+   17.92,
+   18.4
+  ],
+  [
+   " Oh",
+   24.74,
+   25.3
+  ],
+  [
+   " shit,",
+   25.3,
+   25.72
+  ],
+  [
+   " heads",
+   25.86,
+   26.04
+  ],
+  [
+   " up,",
+   26.04,
+   26.3
+  ],
+  [
+   " they're",
+   26.42,
+   26.5
+  ],
+  [
+   " turning",
+   26.5,
+   26.74
+  ],
+  [
+   " around",
+   26.74,
+   27.16
+  ],
+  [
+   " Stay",
+   28.58,
+   29.14
+  ],
+  [
+   " cool,",
+   29.14,
+   29.7
+  ],
+  [
+   " take",
+   29.86,
+   30.0
+  ],
+  [
+   " them",
+   30.0,
+   30.14
+  ],
+  [
+   " out",
+   30.14,
+   30.52
+  ],
+  [
+   " Oh",
+   33.82,
+   34.38
+  ],
+  [
+   " my",
+   34.38,
+   34.94
+  ],
+  [
+   " god,",
+   34.94,
+   35.34
+  ],
+  [
+   " he",
+   35.36,
+   35.4
+  ],
+  [
+   " just",
+   35.4,
+   35.64
+  ],
+  [
+   " drowned",
+   35.64,
+   36.2
+  ],
+  [
+   " Good,",
+   37.5,
+   38.06
+  ],
+  [
+   " keep",
+   38.24,
+   38.56
+  ],
+  [
+   " on",
+   38.56,
+   38.86
+  ]
+ ],
+ "cover_at": 14.0,
+ "captions": {
+  "instagram": "This GTA 6 boat went full Titanic mid-chase 😭🚤 \"Is this normal?!\" Would you have jumped ship? 👇\n🎥 @parkenharbor on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Funny #GTA6Boats #ParkenHarbor",
+  "tiktok": "This GTA 6 boat went full Titanic mid-chase 😭🚤 #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Funny #GTA6Boats",
+  "youtube_title": "This GTA 6 Boat Went Full Titanic 😭🚤 #Shorts",
+  "youtube_shorts": "Mid-chase and the boat starts sinking... \"Is this normal?\" 😭 Would you have jumped ship? Clip: parkenharbor on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Funny #GTA6Boats #Shorts"
+ },
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube"
+ ]
+}

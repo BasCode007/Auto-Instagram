@@ -1,0 +1,158 @@
+{
+ "id": "mikkaa-easy-heli-getaway",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/mikka_heli_blur.mp4",
+ "source_url": "https://www.twitch.tv/missmikkaa/clip/SpeedyEasyGrouseCclamChamp-FR4YG5sUnmYtG4Sh",
+ "creator": "missmikkaa",
+ "hook": "THE *EASIEST* GTA 6 GETAWAY...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 6.0,
+   "end": 32.0,
+   "x": 0.5
+  }
+ ],
+ "facecam": [
+  0.74,
+  0.46,
+  0.22,
+  0.3
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": true,
+ "words": [
+  [
+   " And",
+   1.72,
+   2.2
+  ],
+  [
+   " now",
+   2.2,
+   2.3
+  ],
+  [
+   " just",
+   2.3,
+   2.44
+  ],
+  [
+   " get",
+   2.44,
+   2.58
+  ],
+  [
+   " the",
+   2.58,
+   2.72
+  ],
+  [
+   " hang",
+   2.72,
+   2.82
+  ],
+  [
+   " out",
+   2.82,
+   3.18
+  ],
+  [
+   " see",
+   3.18,
+   3.5
+  ],
+  [
+   " I'll",
+   8.46,
+   8.94
+  ],
+  [
+   " get",
+   8.94,
+   9.06
+  ],
+  [
+   " out.",
+   9.06,
+   9.86
+  ],
+  [
+   " I'll",
+   9.98,
+   9.98
+  ],
+  [
+   " get",
+   9.98,
+   10.14
+  ],
+  [
+   " out",
+   10.14,
+   10.6
+  ],
+  [
+   " easy",
+   10.6,
+   12.14
+  ],
+  [
+   " easy.",
+   12.14,
+   12.5
+  ],
+  [
+   " I",
+   12.74,
+   12.76
+  ],
+  [
+   " say",
+   12.76,
+   13.02
+  ],
+  [
+   " Oh",
+   30.36,
+   31.76
+  ],
+  [
+   " What",
+   34.2,
+   35.6
+  ],
+  [
+   " was",
+   35.6,
+   37.0
+  ],
+  [
+   " that",
+   37.0,
+   37.22
+  ],
+  [
+   " shit",
+   37.22,
+   37.64
+  ]
+ ],
+ "cover_at": 23.5,
+ "captions": {
+  "instagram": "\"Easy, easy\"... famous last words in GTA 6 😭🚁 Stole the chopper, landed on the road, and a van had other plans. Would you have made it out? 👇\n🎥 @missmikkaa on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Heist #GTA6Funny #GTA6Physics #MissMikkaa",
+  "tiktok": "The easiest GTA 6 getaway ever 😭🚁 #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Heist #GTA6Funny",
+  "youtube_title": "The EASIEST GTA 6 Getaway 😭🚁 #Shorts",
+  "youtube_shorts": "\"Easy, easy\"... then the chopper landing went sideways 😭 Would you have made it out? Clip: MissMikkaa on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Heist #GTA6Funny #GTA6Physics #Shorts"
+ },
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube"
+ ]
+}

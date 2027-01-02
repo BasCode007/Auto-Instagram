@@ -1,0 +1,157 @@
+{
+  "id": "bobbypoff-empanada-wasted",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/86232380__AgileRealClintmullinsKAPOW-gJk7_RC7WsnWtlAq.mp4",
+  "source_url": "https://www.twitch.tv/bobbypoffgaming/clip/AgileRealClintmullinsKAPOW-gJk7_RC7WsnWtlAq",
+  "creator": "BobbyPoffGaming",
+  "hook": "SHE JUST ATE AN EMPANADA...",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 15.0,
+      "x": 0.52
+    }
+  ],
+  "facecam": [
+    0.013,
+    0.502,
+    0.186,
+    0.18
+  ],
+  "burn_captions": false,
+  "words": [
+    [
+      " I'm",
+      0.0,
+      0.32
+    ],
+    [
+      " gonna",
+      0.32,
+      0.42
+    ],
+    [
+      " try",
+      0.42,
+      0.64
+    ],
+    [
+      " and",
+      0.64,
+      0.8
+    ],
+    [
+      " max",
+      0.8,
+      1.16
+    ],
+    [
+      " out",
+      1.16,
+      1.4
+    ],
+    [
+      " this",
+      1.4,
+      1.62
+    ],
+    [
+      " van",
+      1.62,
+      1.96
+    ],
+    [
+      " with",
+      1.96,
+      2.26
+    ],
+    [
+      " marked",
+      2.26,
+      2.62
+    ],
+    [
+      " bills",
+      2.62,
+      3.02
+    ],
+    [
+      " as",
+      3.02,
+      3.36
+    ],
+    [
+      " soon",
+      3.36,
+      3.68
+    ],
+    [
+      " as",
+      3.68,
+      3.78
+    ],
+    [
+      " possible.",
+      3.78,
+      4.3
+    ],
+    [
+      " FUCK!",
+      4.68,
+      5.2
+    ],
+    [
+      " What?!",
+      11.06,
+      11.58
+    ],
+    [
+      " I",
+      11.58,
+      11.84
+    ],
+    [
+      " just",
+      11.84,
+      11.98
+    ],
+    [
+      " ate",
+      11.98,
+      12.14
+    ],
+    [
+      " a",
+      12.14,
+      12.28
+    ],
+    [
+      " fucking",
+      12.28,
+      12.56
+    ],
+    [
+      " empanada!",
+      12.56,
+      13.32
+    ]
+  ],
+  "cover_at": 8.0,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "notes": "BobbyPoffGaming Twitch clip \"I just ate an empanada!\" (18 Dec, GTA VI category). Lucia wheelies a motorbike through cones, clips a road worker and crashes at ~8s, WASTED at 11s. Payoff: \"What?! I just ate an empanada!\" at 11-13.3s. The clip has its own burned-in captions with swears starred, so burn_captions false; the two swears (4.7s, 12.3s) are muted. Cut 0-15.",
+  "captions": {
+    "instagram": "Lucia really said one last wheelie after lunch \ud83d\udc80 Who else would've crashed here?\n\n\ud83c\udfa5 @BobbyPoffGaming on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Funny #GTA6Lucia #BobbyPoffGaming",
+    "tiktok": "",
+    "youtube_title": "She Crashed Right After Eating an Empanada \ud83d\udc80 GTA 6 #Shorts",
+    "youtube_shorts": "Lucia really said one last wheelie after lunch. Who else would've crashed here? Clip: BobbyPoffGaming on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Funny #GTA6Lucia #BobbyPoffGaming #Shorts"
+  }
+}

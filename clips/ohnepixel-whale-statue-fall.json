@@ -1,0 +1,142 @@
+{
+  "id": "ohnepixel-whale-statue-fall",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/49048159__ThankfulOnerousPidgeonOSkomodo-17MJXipIf0nC6Eel.mp4",
+  "source_url": "https://www.twitch.tv/ohnepixel/clip/ThankfulOnerousPidgeonOSkomodo-17MJXipIf0nC6Eel",
+  "creator": "ohnePixel",
+  "hook": "HE CLIMBED THE GIANT WHALE...",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.0,
+      "x": 0.5
+    }
+  ],
+  "facecam": [
+    0.08,
+    0.68,
+    0.22,
+    0.32
+  ],
+  "burn_captions": true,
+  "words": [
+    [
+      " Oh",
+      9.34,
+      10.1
+    ],
+    [
+      " my",
+      10.1,
+      10.26
+    ],
+    [
+      " god",
+      10.26,
+      10.62
+    ],
+    [
+      " Oh",
+      12.66,
+      13.42
+    ],
+    [
+      " my",
+      13.42,
+      13.92
+    ],
+    [
+      " god",
+      13.92,
+      14.08
+    ],
+    [
+      " Bye",
+      17.02,
+      17.78
+    ],
+    [
+      "-bye",
+      17.78,
+      17.92
+    ],
+    [
+      " welcome",
+      17.92,
+      18.24
+    ],
+    [
+      " to",
+      18.24,
+      18.42
+    ],
+    [
+      " the",
+      18.42,
+      18.5
+    ],
+    [
+      " keys",
+      18.5,
+      18.82
+    ],
+    [
+      " bro",
+      18.82,
+      19.24
+    ],
+    [
+      " Oh",
+      20.3,
+      20.68
+    ],
+    [
+      " my",
+      20.68,
+      21.38
+    ],
+    [
+      " god",
+      21.38,
+      21.88
+    ],
+    [
+      " He",
+      23.64,
+      24.4
+    ],
+    [
+      " fucked",
+      24.4,
+      24.88
+    ],
+    [
+      " him",
+      24.88,
+      25.3
+    ],
+    [
+      " Hey,",
+      26.88,
+      27.64
+    ]
+  ],
+  "cover_at": 14.0,
+  "platforms": {
+    "instagram": true,
+    "tiktok": true,
+    "youtube": true
+  },
+  "notes": "ohnePixel (Twitch) GTA VI clip 20 Dec: NPC on the Artist Village whale statue in the Keys gets knocked off and crawls away. Swears muted via words.",
+  "captions": {
+    "instagram": "He climbed the giant whale statue... and it did NOT end well \ud83d\udc80 Would you help him? \ud83d\udc0b\n\n\ud83c\udfa5 @ohnePixel on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Physics #GTA6NPC #ohnePixel",
+    "tiktok": "",
+    "youtube_title": "He Climbed the Giant Whale in GTA 6 \ud83d\udc80 #Shorts",
+    "youtube_shorts": "ohnePixel finds an NPC on the Artist Village whale statue in GTA 6... and it goes wrong fast \ud83d\udc80\n\n\ud83c\udfa5 ohnePixel on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Physics #GTA6NPC #ohnePixel #Shorts"
+  }
+}

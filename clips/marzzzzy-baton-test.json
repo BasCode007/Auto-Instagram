@@ -1,0 +1,252 @@
+{
+  "id": "marzzzzy-baton-test",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/982325259__HungryProtectiveWitchDansGame-EH01C6CnoETXtn03.mp4",
+  "source_url": "https://www.twitch.tv/marzzzzy/clip/HungryProtectiveWitchDansGame-EH01C6CnoETXtn03",
+  "source_range": null,
+  "creator": "Marzzzzy",
+  "hook": "SHE THOUGHT THE BATON WOULD JUST KNOCK HIM OUT IN GTA 6...",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 28.5,
+      "x": 0.45,
+      "zoom": 1.12,
+      "y": 0
+    }
+  ],
+  "words": [
+    [
+      " Can",
+      0.94,
+      1.42
+    ],
+    [
+      " I",
+      1.42,
+      1.58
+    ],
+    [
+      " just",
+      1.58,
+      1.74
+    ],
+    [
+      " hit",
+      1.74,
+      1.9
+    ],
+    [
+      " people",
+      1.9,
+      2.14
+    ],
+    [
+      " with",
+      2.14,
+      2.28
+    ],
+    [
+      " a",
+      2.28,
+      2.34
+    ],
+    [
+      " baton",
+      2.34,
+      2.74
+    ],
+    [
+      " that",
+      2.74,
+      4.16
+    ],
+    [
+      " won't",
+      4.16,
+      4.34
+    ],
+    [
+      " kill",
+      4.34,
+      4.5
+    ],
+    [
+      " them,",
+      4.5,
+      4.68
+    ],
+    [
+      " right?",
+      4.72,
+      4.9
+    ],
+    [
+      " You'll",
+      5.26,
+      5.42
+    ],
+    [
+      " just",
+      5.42,
+      5.54
+    ],
+    [
+      " knock",
+      5.54,
+      5.74
+    ],
+    [
+      " them",
+      5.74,
+      5.84
+    ],
+    [
+      " out",
+      5.84,
+      6.06
+    ],
+    [
+      " fast",
+      7.02,
+      7.5
+    ],
+    [
+      " Yeah,",
+      7.5,
+      8.0
+    ],
+    [
+      " let's",
+      8.0,
+      9.74
+    ],
+    [
+      " test",
+      9.74,
+      9.96
+    ],
+    [
+      " it.",
+      9.96,
+      10.22
+    ],
+    [
+      " Oh,",
+      12.05,
+      12.53
+    ],
+    [
+      " I",
+      12.57,
+      12.61
+    ],
+    [
+      " meant",
+      12.61,
+      12.71
+    ],
+    [
+      " sorry",
+      12.71,
+      13.23
+    ],
+    [
+      " Okay,",
+      18.95,
+      19.43
+    ],
+    [
+      " that",
+      19.47,
+      19.63
+    ],
+    [
+      " did",
+      19.63,
+      19.87
+    ],
+    [
+      " not",
+      19.87,
+      20.15
+    ],
+    [
+      " go",
+      20.15,
+      20.39
+    ],
+    [
+      " the",
+      20.39,
+      20.53
+    ],
+    [
+      " way",
+      20.53,
+      20.85
+    ],
+    [
+      " I",
+      20.85,
+      21.57
+    ],
+    [
+      " wanted",
+      21.57,
+      22.27
+    ],
+    [
+      " it",
+      22.27,
+      22.57
+    ],
+    [
+      " to",
+      22.57,
+      22.85
+    ],
+    [
+      " That",
+      25.69,
+      26.17
+    ],
+    [
+      " was",
+      26.17,
+      26.65
+    ],
+    [
+      " unexpected",
+      26.65,
+      27.13
+    ]
+  ],
+  "burn_captions": false,
+  "facecam": [
+    0.8,
+    0.25,
+    0.2,
+    0.23
+  ],
+  "facecam_h": 640,
+  "gzoom": 1.08,
+  "notes": "Marzzzzy (GTA VI category, 31 Dec). Asks if the baton only knocks people out, tests it on a rooftop worker, it goes wrong (\"that did not go the way I wanted it to\", \"that was unexpected\"), laughing. Clip has burned-in captions -> burn_captions false. No swears. Weapon wheel flashes ~1 s at 2 s.",
+  "platforms": {
+    "instagram": true,
+    "tiktok": true,
+    "youtube": true
+  },
+  "cover_at": 15.5,
+  "captions": {
+    "instagram": "\"It'll just knock them out, right?\" \ud83d\udc80 GTA 6 had other plans\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Fails #GTA6Physics #Marzzzzy",
+    "tiktok": "",
+    "youtube_title": "She Thought the Baton Would Just Knock Him Out in GTA 6 \ud83d\udc80 #Shorts",
+    "youtube_shorts": "\"It'll just knock them out, right?\" \ud83d\udc80 GTA 6 had other plans\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Fails #GTA6Physics #Marzzzzy #Shorts"
+  }
+}

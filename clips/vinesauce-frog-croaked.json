@@ -1,0 +1,30 @@
+{
+ "id": "vinesauce-frog-croaked",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/47014685__InnocentMushyYogurtFailFish-vJq0R-dqkmIaH8vY_bright.mp4",
+ "source_url": "https://www.twitch.tv/vinesauce/clip/InnocentMushyYogurtFailFish-vJq0R-dqkmIaH8vY",
+ "creator": "Vinesauce",
+ "hook": "DYING AS A FROG IN GTA 6...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {"start": 0.0, "end": 27.3, "x": 0.5}
+ ],
+ "facecam": [0.016, 0.555, 0.158, 0.205],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": true,
+ "words": [],
+ "cover_at": 25.5,
+ "platforms": ["instagram", "youtube"],
+ "notes": "Vinesauce (Twitch), GTA VI category. Playing as a frog during a trip sequence ('find more flies to eat', 'they are real... we are real'); the frog gets eaten and the death screen says CROAKED instead of WASTED. Source pre-brightened (eq gamma 1.45) because the night footage was too dark for phones. Trip sequence = drug reference, so TikTok is off. No swears. Last 2.7 s (black) cut.",
+ "captions": {
+  "instagram": "Did you know GTA 6 has a special death screen if you die as a frog? 🐸 Not WASTED... CROAKED 💀 What other secret death screens have you found? 👇\n🎥 @vinesauce on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Secrets #GTA6Details #EasterEgg #Vinesauce",
+  "tiktok": "",
+  "youtube_title": "GTA 6 Has a Secret Death Screen for Frogs 🐸💀 #Shorts",
+  "youtube_shorts": "Did you know GTA 6 has a special death screen if you die as a frog? Not WASTED... CROAKED 🐸💀 What other secret death screens have you found? Clip: Vinesauce on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Secrets #GTA6Details #EasterEgg #Shorts"
+ }
+}

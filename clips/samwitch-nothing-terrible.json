@@ -1,0 +1,102 @@
+{
+  "id": "samwitch-nothing-terrible",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/82568464__TrappedSavoryVanillaPermaSmug-Cj6sjqY1QaqO4pn0.mp4",
+  "source_url": "https://www.twitch.tv/samwitch/clip/TrappedSavoryVanillaPermaSmug-Cj6sjqY1QaqO4pn0",
+  "source_range": null,
+  "creator": "Samwitch",
+  "hook": "SHE SAID \"I HOPE NOTHING TERRIBLE HAPPENS\" IN GTA 6...",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 10.0,
+      "end": 24.0,
+      "x": 0.45,
+      "zoom": 1.12,
+      "y": 0
+    }
+  ],
+  "words": [
+    [
+      " Thanks,",
+      13.79,
+      14.13
+    ],
+    [
+      " man.",
+      14.25,
+      14.35
+    ],
+    [
+      " You",
+      15.59,
+      15.77
+    ],
+    [
+      " too.",
+      15.77,
+      15.93
+    ],
+    [
+      " I",
+      17.03,
+      17.11
+    ],
+    [
+      " hope",
+      17.11,
+      17.23
+    ],
+    [
+      " nothing",
+      17.23,
+      17.37
+    ],
+    [
+      " terrible",
+      17.37,
+      17.71
+    ],
+    [
+      " happens",
+      17.71,
+      18.05
+    ],
+    [
+      " to",
+      18.05,
+      18.23
+    ],
+    [
+      "-",
+      18.23,
+      18.31
+    ]
+  ],
+  "burn_captions": true,
+  "facecam": [
+    0.815,
+    0.22,
+    0.185,
+    0.3
+  ],
+  "facecam_h": 640,
+  "gzoom": 1.08,
+  "notes": "Samwitch (GTA VI category, 31 Dec). Night highway drive; says \"I hope nothing terrible happens to-\" and seconds later a car flips across the highway in a crash-cam shot. Chat overlay (with a swear) sits right of the crop. No spoken swears in 10-24 s.",
+  "platforms": {
+    "instagram": true,
+    "tiktok": true,
+    "youtube": true
+  },
+  "cover_at": 9.0,
+  "captions": {
+    "instagram": "\"I hope nothing terrible happens...\" GTA 6 heard that \ud83d\udc80\ud83d\ude97\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Crash #GTA6Funny #GTA6Physics #Samwitch",
+    "tiktok": "",
+    "youtube_title": "\"I Hope Nothing Terrible Happens...\" GTA 6 Heard That \ud83d\udc80 #Shorts",
+    "youtube_shorts": "\"I hope nothing terrible happens...\" GTA 6 heard that \ud83d\udc80\ud83d\ude97\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Crash #GTA6Funny #GTA6Physics #Samwitch #Shorts"
+  }
+}

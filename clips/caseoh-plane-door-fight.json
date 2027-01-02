@@ -1,0 +1,122 @@
+{
+  "id": "caseoh-plane-door-fight",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/1531412019__ConfidentEnthusiasticReindeerKippa-9oEg9SEl_owOv0hV.mp4",
+  "source_url": "https://www.twitch.tv/caseoh_/clip/ConfidentEnthusiasticReindeerKippa-9oEg9SEl_owOv0hV",
+  "creator": "CaseOh",
+  "hook": "FIGHT AT 30,000 FEET...",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 20.0,
+      "end": 44.0,
+      "x": 0.55
+    }
+  ],
+  "facecam": [
+    0.0,
+    0.19,
+    0.2,
+    0.21
+  ],
+  "burn_captions": true,
+  "words": [
+    [
+      " Right,",
+      20.0,
+      20.92
+    ],
+    [
+      " will",
+      20.94,
+      21.04
+    ],
+    [
+      " I",
+      21.04,
+      21.18
+    ],
+    [
+      " need",
+      21.18,
+      21.36
+    ],
+    [
+      " you?",
+      21.36,
+      21.5
+    ],
+    [
+      " Blow",
+      22.02,
+      22.44
+    ],
+    [
+      " his",
+      22.44,
+      22.76
+    ],
+    [
+      " head",
+      22.76,
+      23.04
+    ],
+    [
+      " off,",
+      23.04,
+      23.34
+    ],
+    [
+      " Moosey!",
+      23.56,
+      24.16
+    ],
+    [
+      " Night,",
+      27.36,
+      27.98
+    ],
+    [
+      " night!",
+      36.42,
+      36.74
+    ],
+    [
+      " Oh,",
+      41.24,
+      41.86
+    ],
+    [
+      " that",
+      41.98,
+      42.02
+    ],
+    [
+      " ain't",
+      42.02,
+      42.18
+    ],
+    [
+      " good.",
+      42.18,
+      42.34
+    ]
+  ],
+  "cover_at": 17.0,
+  "platforms": {
+    "instagram": true,
+    "tiktok": true,
+    "youtube": true
+  },
+  "notes": "CaseOh (Twitch) GTA VI story mission 20 Dec: Lucia fights on the plane, an enemy goes out the open door and the engine blows. Clip starts at 20 s to skip a slur in the in-game dialogue at 0-9 s.",
+  "captions": {
+    "instagram": "SPOILER \u26a0\ufe0f Fight at 30,000 feet in GTA 6 \u2708\ufe0f\ud83d\udca5 CaseOh's reaction when the engine blew \ud83d\ude33 Did you survive this mission first try? \ud83d\udc47\n\n\ud83c\udfa5 @CaseOh on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Story #GTA6Spoilers #GTA6Lucia #CaseOh",
+    "tiktok": "",
+    "youtube_title": "Fight at 30,000 Feet in GTA 6 \ud83d\ude33 CaseOh #Shorts",
+    "youtube_shorts": "SPOILER \u26a0\ufe0f CaseOh plays the GTA 6 plane fight... and then the engine blows \ud83d\ude33\n\n\ud83c\udfa5 CaseOh on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Story #GTA6Spoilers #GTA6Lucia #CaseOh #Shorts"
+  }
+}

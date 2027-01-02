@@ -1,0 +1,31 @@
+{
+ "id": "bigpuffer-bridge-shootout",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/1090149919__SparklyDelightfulMouseBatChest-MCoNr1AR2l-6Yr74.mp4",
+ "source_url": "https://www.twitch.tv/bigpuffer/clip/SparklyDelightfulMouseBatChest-MCoNr1AR2l-6Yr74",
+ "creator": "bigpuffer",
+ "hook": "SPOILER: HIS REACTION TO THE BRIDGE SHOOTOUT...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {"start": 0.0, "end": 7.6, "x": 0.5},
+  {"start": 23.5, "end": 30.0, "x": 0.55}
+ ],
+ "facecam": [0.0, 0.123, 0.208, 0.282],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": false,
+ "words": [],
+ "cover_at": 2.5,
+ "platforms": ["instagram", "tiktok", "youtube"],
+ "notes": "Bigpuffer (Twitch), GTA VI category, story cutscene: police roadblock on a bridge, Jason and Lucia are gunned down. 7.6-23.5 s cut out (close-up of Lucia's head wound = gore close-up). Streamer reacts silently, hands on head. Game subtitles already burned in.",
+ "captions": {
+  "instagram": "SPOILER ⚠️ The bridge shootout cutscene left him speechless 😳 Hands on head the whole time. How did you react to this scene? 👇\n🎥 @bigpuffer on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Spoilers #GTA6Story #JasonAndLucia #Bigpuffer",
+  "tiktok": "SPOILER ⚠️ The bridge shootout left him speechless 😳 How did you react? #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Spoilers #GTA6Story #JasonAndLucia",
+  "youtube_title": "This GTA 6 Scene Left Him Speechless 😳 (SPOILERS) #Shorts",
+  "youtube_shorts": "SPOILER ⚠️ The bridge shootout cutscene left him speechless 😳 How did you react to this scene? Clip: Bigpuffer on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Spoilers #GTA6Story #JasonAndLucia #Shorts"
+ }
+}

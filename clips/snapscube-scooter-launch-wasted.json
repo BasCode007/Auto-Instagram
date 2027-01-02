@@ -1,0 +1,167 @@
+{
+ "id": "snapscube-scooter-launch-wasted",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/409762558__ImportantFastBurritoPMSTwin-ZkuxxRsXUE76IPs2.mp4",
+ "source_url": "https://www.twitch.tv/snapscube/clip/ImportantFastBurritoPMSTwin-ZkuxxRsXUE76IPs2",
+ "creator": "snapscube",
+ "hook": "JASON'S SCOOTER TRICK...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 2.0,
+   "end": 29.0,
+   "x": 0.45
+  }
+ ],
+ "facecam": [
+  0.0,
+  0.78,
+  0.14,
+  0.22
+ ],
+ "burn_captions": false,
+ "words": [
+  [
+   " oh",
+   11.46,
+   11.9
+  ],
+  [
+   " my",
+   11.9,
+   12.34
+  ],
+  [
+   " god",
+   12.34,
+   12.64
+  ],
+  [
+   " the",
+   12.64,
+   14.4
+  ],
+  [
+   " one",
+   14.4,
+   15.84
+  ],
+  [
+   " you",
+   15.84,
+   16.0
+  ],
+  [
+   " get",
+   16.0,
+   16.18
+  ],
+  [
+   " on",
+   16.18,
+   16.34
+  ],
+  [
+   " has",
+   16.34,
+   16.56
+  ],
+  [
+   " to",
+   16.56,
+   16.7
+  ],
+  [
+   " have",
+   16.7,
+   16.84
+  ],
+  [
+   " not",
+   16.84,
+   17.02
+  ],
+  [
+   " moved",
+   17.02,
+   17.4
+  ],
+  [
+   " oh",
+   17.4,
+   18.34
+  ],
+  [
+   " that",
+   18.34,
+   18.52
+  ],
+  [
+   " could",
+   18.52,
+   18.66
+  ],
+  [
+   " also",
+   18.66,
+   18.88
+  ],
+  [
+   " be",
+   18.88,
+   19.08
+  ],
+  [
+   " yeah",
+   19.08,
+   19.44
+  ],
+  [
+   " that",
+   19.44,
+   19.52
+  ],
+  [
+   " could",
+   19.52,
+   19.6
+  ],
+  [
+   " be",
+   19.6,
+   19.68
+  ],
+  [
+   " part",
+   19.68,
+   19.84
+  ],
+  [
+   " of",
+   19.84,
+   19.94
+  ],
+  [
+   " it",
+   19.94,
+   20.1
+  ]
+ ],
+ "cover_at": 21.0,
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "notes": "SnapsCube (Twitch, VTuber avatar) GTA VI clip 21 Dec: Jason messes with a row of e-scooters, one launches him into the sky, wasted. Clip has burned-in captions.",
+ "captions": {
+  "instagram": "Jason tried a scooter trick... the scooter had other plans 🛴💀 GTA 6\n\nWhat went wrong here? 👇\n\n🎥 @SnapsCube on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Physics #GTA6Fails #GTA6Jason #SnapsCube",
+  "tiktok": "",
+  "youtube_title": "Jason's Scooter Trick Went WRONG 🛴💀 GTA 6 #Shorts",
+  "youtube_shorts": "Jason tries a scooter trick in GTA 6 and gets launched into the sky 🛴💀\n\n🎥 SnapsCube on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Physics #GTA6Fails #GTA6Jason #SnapsCube #Shorts"
+ }
+}

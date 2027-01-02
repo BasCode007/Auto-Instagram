@@ -1,0 +1,147 @@
+{
+ "id": "vinesauce-first-parachute-wasted",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/178366301__RespectfulAffluentPotatoMVGame-7zv-VTInmXQiDFBx.mp4",
+ "source_url": "https://www.twitch.tv/vinesauce/clip/RespectfulAffluentPotatoMVGame-7zv-VTInmXQiDFBx",
+ "creator": "vinesauce",
+ "hook": "HE'S NEVER USED A PARACHUTE IN GTA 6...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 3.0,
+   "end": 10.8,
+   "x": 0.5
+  },
+  {
+   "start": 15.0,
+   "end": 26.0,
+   "x": 0.5
+  }
+ ],
+ "facecam": [
+  0.017,
+  0.555,
+  0.156,
+  0.2
+ ],
+ "burn_captions": true,
+ "words": [
+  [
+   "Okay,",
+   6.26,
+   6.72
+  ],
+  [
+   "so",
+   6.78,
+   7.62
+  ],
+  [
+   "how",
+   7.62,
+   7.82
+  ],
+  [
+   "do",
+   7.82,
+   7.92
+  ],
+  [
+   "you",
+   7.92,
+   8.04
+  ],
+  [
+   "actually",
+   8.04,
+   8.34
+  ],
+  [
+   "I",
+   8.34,
+   8.5
+  ],
+  [
+   "don't",
+   8.5,
+   8.78
+  ],
+  [
+   "think",
+   8.78,
+   8.78
+  ],
+  [
+   "I've",
+   8.78,
+   8.94
+  ],
+  [
+   "ever",
+   8.94,
+   9.1
+  ],
+  [
+   "parachuted",
+   9.1,
+   9.62
+  ],
+  [
+   "in",
+   9.62,
+   9.78
+  ],
+  [
+   "this",
+   9.78,
+   9.9
+  ],
+  [
+   "game.",
+   9.9,
+   10.06
+  ],
+  [
+   "How",
+   10.1,
+   10.24
+  ],
+  [
+   "do",
+   10.24,
+   10.3
+  ],
+  [
+   "you",
+   10.3,
+   10.36
+  ],
+  [
+   "do",
+   10.36,
+   10.52
+  ],
+  [
+   "it?",
+   10.52,
+   10.62
+  ]
+ ],
+ "cover_at": 5.5,
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "notes": "Streamer: Vinesauce. GTA VI category top clip (24h): grabs a parachute on a night rooftop, asks 'I don't think I've ever parachuted in this game. How do you do it?', jumps, WASTED. Inventory menu (10.8-15 s) cut. No swears. No burned-in stream captions.",
+ "captions": {
+  "instagram": "\"I don't think I've ever parachuted in this game...\" 🪂💀\nWhat's the first thing you'd do with a parachute in GTA 6? 👇\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Funny #GTA6Wasted #Vinesauce",
+  "tiktok": "",
+  "youtube_title": "His First GTA 6 Parachute Jump Went Wrong 🪂💀 #GTA6",
+  "youtube_shorts": "\"I don't think I've ever parachuted in this game...\"\nWhat's the first thing you'd do with a parachute in GTA 6? 🪂\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Funny #GTA6Wasted #Vinesauce #Shorts"
+ }
+}

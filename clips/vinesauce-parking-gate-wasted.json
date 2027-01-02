@@ -1,0 +1,102 @@
+{
+ "id": "vinesauce-parking-gate-wasted",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/42084540__CrunchyFilthyHedgehogBudBlast-RI6Jq0joZLzGbTkX.mp4",
+ "source_url": "https://www.twitch.tv/vinesauce/clip/CrunchyFilthyHedgehogBudBlast-RI6Jq0joZLzGbTkX",
+ "creator": "Vinesauce",
+ "hook": "THIS GATE HIT HARDER THAN A BUS...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 0.5,
+   "end": 15.8,
+   "x": 0.5
+  }
+ ],
+ "facecam": [
+  0.018,
+  0.556,
+  0.156,
+  0.2
+ ],
+ "burn_captions": true,
+ "words": [
+  [
+   " Oh",
+   8.12,
+   8.48
+  ],
+  [
+   " That",
+   12.84,
+   13.2
+  ],
+  [
+   " was",
+   13.2,
+   13.38
+  ],
+  [
+   " a",
+   13.38,
+   13.46
+  ],
+  [
+   " little",
+   13.46,
+   13.62
+  ],
+  [
+   " worse",
+   13.62,
+   13.9
+  ],
+  [
+   " than",
+   13.9,
+   14.08
+  ],
+  [
+   " getting",
+   14.08,
+   14.22
+  ],
+  [
+   " hit",
+   14.22,
+   14.42
+  ],
+  [
+   " by",
+   14.42,
+   14.6
+  ],
+  [
+   " a",
+   14.6,
+   14.7
+  ],
+  [
+   " bus",
+   14.7,
+   14.92
+  ]
+ ],
+ "cover_at": 5.0,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube"
+ ],
+ "notes": "Vinesauce Twitch clip \"Jason Signing Off\" (18 Dec, GTA VI category). Jason weaves between cars on a bicycle, rides into a parking-gate arm at ~6s, ragdolls through the air, WASTED at 9s. Payoff line at 13.3s: \"That was a little worse than getting hit by a bus\". Cut 0.5-15.8.",
+ "captions": {
+  "instagram": "Jason chose the bike... the parking gate chose violence \ud83d\udc80 Would you have dodged it?\n\n\ud83c\udfa5 @Vinesauce on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Physics #GTA6Funny #Vinesauce",
+  "tiktok": "",
+  "youtube_title": "This GTA 6 Gate Hit Harder Than a Bus \ud83d\udc80 #Shorts",
+  "youtube_shorts": "Jason chose the bike... the parking gate chose violence. Would you have dodged it? Clip: Vinesauce on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Physics #GTA6Funny #Vinesauce #Shorts"
+ }
+}

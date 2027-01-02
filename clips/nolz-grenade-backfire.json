@@ -1,0 +1,299 @@
+{
+  "id": "nolz-grenade-backfire",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/1524266395__NastyLaconicWoodpeckerYouDontSay-xCxj8r2plJiH7g5L.mp4",
+  "source_url": "https://www.twitch.tv/nolzwanted/clip/NastyLaconicWoodpeckerYouDontSay-xCxj8r2plJiH7g5L",
+  "source_range": null,
+  "creator": "nolzwanted",
+  "hook": "THIRD GRENADE IN GTA 6... IT DID NOT GO TO PLAN",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.35,
+      "x": 0.5,
+      "zoom": 1.12,
+      "y": 0
+    },
+    {
+      "start": 12.4,
+      "end": 29.0,
+      "x": 0.5,
+      "zoom": 1.12,
+      "y": 0
+    }
+  ],
+  "words": [
+    [
+      " for",
+      0.0,
+      0.56
+    ],
+    [
+      " a",
+      0.56,
+      0.64
+    ],
+    [
+      " grenade",
+      0.64,
+      0.96
+    ],
+    [
+      " sound",
+      0.96,
+      1.44
+    ],
+    [
+      " it's",
+      1.44,
+      2.7
+    ],
+    [
+      " time",
+      2.7,
+      2.9
+    ],
+    [
+      " for",
+      2.9,
+      3.06
+    ],
+    [
+      " the",
+      3.06,
+      3.2
+    ],
+    [
+      " cops",
+      3.2,
+      3.56
+    ],
+    [
+      " say",
+      3.56,
+      4.4
+    ],
+    [
+      " goodnight",
+      4.4,
+      4.82
+    ],
+    [
+      " oh",
+      4.82,
+      5.32
+    ],
+    [
+      " my",
+      5.32,
+      5.48
+    ],
+    [
+      " gosh",
+      5.48,
+      5.94
+    ],
+    [
+      " holy",
+      5.94,
+      7.82
+    ],
+    [
+      " crap",
+      7.82,
+      8.86
+    ],
+    [
+      " that",
+      8.86,
+      9.82
+    ],
+    [
+      " was",
+      9.82,
+      9.98
+    ],
+    [
+      " close",
+      9.98,
+      10.36
+    ],
+    [
+      " damn",
+      10.36,
+      12.34
+    ],
+    [
+      " time",
+      12.34,
+      13.54
+    ],
+    [
+      " for",
+      13.54,
+      13.66
+    ],
+    [
+      " the",
+      13.66,
+      13.84
+    ],
+    [
+      " cops",
+      13.84,
+      14.0
+    ],
+    [
+      " to",
+      14.0,
+      14.22
+    ],
+    [
+      " say",
+      14.22,
+      14.36
+    ],
+    [
+      " goodbye",
+      14.36,
+      14.64
+    ],
+    [
+      " oh",
+      14.64,
+      15.0
+    ],
+    [
+      " my",
+      15.0,
+      15.14
+    ],
+    [
+      " god",
+      15.14,
+      15.38
+    ],
+    [
+      " holy",
+      15.38,
+      16.14
+    ],
+    [
+      " crap",
+      17.71,
+      19.05
+    ],
+    [
+      " oh",
+      19.05,
+      19.83
+    ],
+    [
+      " my",
+      19.83,
+      20.01
+    ],
+    [
+      " Tom",
+      21.05,
+      21.49
+    ],
+    [
+      " for",
+      21.49,
+      21.93
+    ],
+    [
+      " the",
+      21.93,
+      22.05
+    ],
+    [
+      " cops",
+      22.05,
+      22.27
+    ],
+    [
+      " the",
+      22.27,
+      22.49
+    ],
+    [
+      " second",
+      22.49,
+      22.65
+    ],
+    [
+      " what",
+      22.65,
+      22.97
+    ],
+    [
+      " is",
+      22.97,
+      23.59
+    ],
+    [
+      " going",
+      23.59,
+      23.75
+    ],
+    [
+      " on",
+      23.75,
+      23.99
+    ],
+    [
+      " here",
+      23.99,
+      24.27
+    ],
+    [
+      " what",
+      24.27,
+      24.59
+    ],
+    [
+      " is",
+      24.59,
+      24.75
+    ],
+    [
+      " going",
+      24.75,
+      24.89
+    ],
+    [
+      " on",
+      24.89,
+      25.03
+    ]
+  ],
+  "burn_captions": true,
+  "facecam": [
+    0.0,
+    0.353,
+    0.232,
+    0.275
+  ],
+  "facecam_h": 640,
+  "gzoom": 1.08,
+  "notes": "Streamer: NolzWanted (twitch.tv/nolzwanted). GTA VI clip 29 Dec: throws grenades in a bridge control room at the cops ('time for the cops to say goodnight'); third one goes wrong and the player is wasted ('Lucia died'). 'damn' at 10.4 cut out with a segment gap; no other swears.",
+  "platforms": {
+    "instagram": true,
+    "tiktok": true,
+    "youtube": true
+  },
+  "cover_at": 24.0,
+  "captions": {
+    "instagram": "Third grenade in GTA 6... it did NOT go to plan \ud83d\ude2d\ud83d\udca5 Would you have stopped after the second?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Fails #GTA6Wasted #NolzWanted",
+    "tiktok": "",
+    "youtube_title": "Third Grenade in GTA 6... It Did NOT Go to Plan #Shorts",
+    "youtube_shorts": "Third grenade in GTA 6... it did NOT go to plan \ud83d\ude2d\ud83d\udca5 Would you have stopped after the second?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Fails #GTA6Wasted #NolzWanted #Shorts"
+  }
+}

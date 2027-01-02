@@ -1,0 +1,197 @@
+{
+ "id": "ishowspeed-lost-rocco-failed",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/1621210383__ColdShinyReindeerDoritosChip-zX-y8ZgdHuxAksvw.mp4",
+ "source_url": "https://www.twitch.tv/ishowspeed/clip/ColdShinyReindeerDoritosChip-zX-y8ZgdHuxAksvw",
+ "creator": "ishowspeed",
+ "hook": "THE GAME SAID HE LOST HIM...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 4.0,
+   "end": 30.0,
+   "x": 0.55
+  }
+ ],
+ "facecam": [
+  0.0,
+  0.43,
+  0.2,
+  0.215
+ ],
+ "burn_captions": false,
+ "words": [
+  [
+   " We're",
+   11.26,
+   11.66
+  ],
+  [
+   " not",
+   11.66,
+   12.06
+  ],
+  [
+   " talking",
+   12.06,
+   12.32
+  ],
+  [
+   " out",
+   12.32,
+   12.54
+  ],
+  [
+   " without",
+   12.54,
+   12.72
+  ],
+  [
+   " that",
+   12.72,
+   12.92
+  ],
+  [
+   " dog.",
+   12.92,
+   13.16
+  ],
+  [
+   " I",
+   21.66,
+   22.06
+  ],
+  [
+   " didn't",
+   22.06,
+   22.46
+  ],
+  [
+   " lose",
+   22.46,
+   25.22
+  ],
+  [
+   " him",
+   25.22,
+   25.4
+  ],
+  [
+   " though.",
+   25.4,
+   25.58
+  ],
+  [
+   " The",
+   26.06,
+   26.26
+  ],
+  [
+   " game",
+   26.26,
+   26.5
+  ],
+  [
+   " thought",
+   26.5,
+   26.8
+  ],
+  [
+   " I",
+   26.8,
+   26.92
+  ],
+  [
+   " lost",
+   26.92,
+   27.16
+  ],
+  [
+   " him.",
+   27.16,
+   27.32
+  ],
+  [
+   " I",
+   27.44,
+   27.66
+  ],
+  [
+   " knew",
+   27.66,
+   27.88
+  ],
+  [
+   " exactly",
+   27.88,
+   28.28
+  ],
+  [
+   " where",
+   28.28,
+   28.54
+  ],
+  [
+   " he",
+   28.54,
+   28.66
+  ],
+  [
+   " was",
+   28.66,
+   28.82
+  ],
+  [
+   " at.",
+   28.82,
+   28.96
+  ],
+  [
+   " He",
+   28.96,
+   29.38
+  ],
+  [
+   " was",
+   29.38,
+   29.54
+  ],
+  [
+   " on",
+   29.54,
+   29.68
+  ],
+  [
+   " a",
+   29.68,
+   29.8
+  ],
+  [
+   " sec",
+   29.8,
+   29.92
+  ],
+  [
+   "-",
+   29.92,
+   29.94
+  ]
+ ],
+ "cover_at": 16.0,
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "notes": "IShowSpeed (Twitch) GTA VI clip 21 Dec: chasing Rocco through a yacht/boat deck, mission FAILED 'you lost Rocco'; Speed: 'I didn't lose him though, the game thought I lost him'. Clip has burned-in captions.",
+ "captions": {
+  "instagram": "He was RIGHT behind Rocco... and GTA 6 still said he lost him 😭\n\nWas the game wrong? 👇\n\n🎥 @ishowspeed on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Funny #GTA6Missions #IShowSpeed",
+  "tiktok": "",
+  "youtube_title": "IShowSpeed Didn't Lose Him... GTA 6 Said Otherwise 😭 #Shorts",
+  "youtube_shorts": "IShowSpeed chases Rocco in GTA 6 and the game says MISSION FAILED... he says he never lost him 😭\n\n🎥 IShowSpeed on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Funny #GTA6Missions #IShowSpeed #Shorts"
+ }
+}

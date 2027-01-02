@@ -1,0 +1,168 @@
+{
+  "id": "swagg-npc-sniper-revenge",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/149550805__TenaciousBoldStingrayKevinTurtle-5ILYbQwk3c3YpWEo.mp4",
+  "source_url": "https://www.twitch.tv/swagg/clip/TenaciousBoldStingrayKevinTurtle-5ILYbQwk3c3YpWEo",
+  "creator": "swagg",
+  "hook": "NEVER SNIPE AN NPC IN *GTA 6*...",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 4.0,
+      "end": 33.0,
+      "x": 0.42
+    }
+  ],
+  "facecam": [
+    0.745,
+    0.285,
+    0.247,
+    0.26
+  ],
+  "facecam_h": 640,
+  "gzoom": 1.08,
+  "burn_captions": true,
+  "words": [
+    [
+      "Oh",
+      5.98,
+      7.0
+    ],
+    [
+      "Shit",
+      7.0,
+      7.52
+    ],
+    [
+      "stay",
+      7.52,
+      8.24
+    ],
+    [
+      "on",
+      8.24,
+      8.44
+    ],
+    [
+      "There",
+      11.780000000000001,
+      12.8
+    ],
+    [
+      "we",
+      12.8,
+      12.8
+    ],
+    [
+      "go,",
+      12.8,
+      14.02
+    ],
+    [
+      "there",
+      14.02,
+      14.34
+    ],
+    [
+      "we",
+      14.34,
+      14.48
+    ],
+    [
+      "go,",
+      14.48,
+      14.68
+    ],
+    [
+      "there",
+      14.68,
+      15.1
+    ],
+    [
+      "we",
+      15.1,
+      15.26
+    ],
+    [
+      "go,",
+      15.26,
+      15.48
+    ],
+    [
+      "there",
+      15.48,
+      16.04
+    ],
+    [
+      "we",
+      16.04,
+      16.18
+    ],
+    [
+      "go",
+      16.18,
+      16.42
+    ],
+    [
+      "Oh",
+      16.42,
+      18.26
+    ],
+    [
+      "that",
+      18.26,
+      20.84
+    ],
+    [
+      "fuckers",
+      20.84,
+      21.34
+    ],
+    [
+      "moving.",
+      21.34,
+      21.74
+    ],
+    [
+      "Oh",
+      22.22,
+      22.88
+    ],
+    [
+      "fuck.",
+      22.88,
+      23.72
+    ],
+    [
+      "Oh",
+      24.32,
+      25.34
+    ],
+    [
+      "fuck",
+      25.34,
+      26.26
+    ],
+    [
+      "Oh",
+      41.46,
+      42.86
+    ]
+  ],
+  "cover_at": 22.0,
+  "captions": {
+    "instagram": "Sniped an NPC from the tower... so the NPC CLIMBED UP for revenge \ud83d\ude33\ud83c\udfaf GTA 6 NPCs don't forget. Did you see that coming? \ud83d\udc47\n\ud83c\udfa5 @swagg on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6NPC #GTA6Funny #Swagg",
+    "tiktok": "Never snipe an NPC in GTA 6 \ud83d\ude33\ud83c\udfaf #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6NPC",
+    "youtube_title": "Never Snipe an NPC in GTA 6... \ud83d\ude33 #Shorts",
+    "youtube_shorts": "Sniped an NPC from the tower and it climbed up for revenge \ud83d\ude33 Clip: Swagg on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6NPC #Shorts"
+  },
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ]
+}

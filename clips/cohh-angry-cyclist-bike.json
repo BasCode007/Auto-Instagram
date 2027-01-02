@@ -1,0 +1,408 @@
+{
+ "id": "cohh-angry-cyclist-bike",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/cohh_cyclist_blur.mp4",
+ "source_url": "https://www.twitch.tv/cohhcarnage/clip/CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z",
+ "creator": "cohhcarnage",
+ "hook": "HE DEMANDED A *SINCERE* APOLOGY...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 18.0,
+   "x": 0.45
+  },
+  {
+   "start": 23.5,
+   "end": 38.8,
+   "x": 0.5
+  }
+ ],
+ "facecam": [
+  0.0,
+  0.4,
+  0.135,
+  0.235
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": false,
+ "words": [
+  [
+   " I",
+   0.0,
+   0.25
+  ],
+  [
+   " demand",
+   0.24,
+   1.12
+  ],
+  [
+   " a",
+   1.12,
+   1.48
+  ],
+  [
+   " sincere",
+   1.48,
+   2.26
+  ],
+  [
+   " apology.",
+   2.26,
+   3.18
+  ],
+  [
+   " Okay?",
+   3.66,
+   4.1
+  ],
+  [
+   " Sincere.",
+   4.64,
+   5.26
+  ],
+  [
+   " What",
+   6.24,
+   6.6
+  ],
+  [
+   " could",
+   6.6,
+   6.85
+  ],
+  [
+   " I",
+   6.68,
+   6.93
+  ],
+  [
+   " do?",
+   6.78,
+   7.03
+  ],
+  [
+   " Yeah,",
+   7.36,
+   7.61
+  ],
+  [
+   " maybe",
+   7.48,
+   7.73
+  ],
+  [
+   " you",
+   7.62,
+   7.87
+  ],
+  [
+   " just",
+   7.76,
+   8.01
+  ],
+  [
+   " need",
+   7.88,
+   8.13
+  ],
+  [
+   " to",
+   8.0,
+   8.25
+  ],
+  [
+   " take",
+   8.1,
+   8.35
+  ],
+  [
+   " a",
+   8.22,
+   8.47
+  ],
+  [
+   " breath.",
+   8.32,
+   8.57
+  ],
+  [
+   " All",
+   8.7,
+   8.95
+  ],
+  [
+   " right?",
+   8.8,
+   9.05
+  ],
+  [
+   " Oh,",
+   9.86,
+   10.58
+  ],
+  [
+   " you",
+   11.18,
+   11.54
+  ],
+  [
+   " think",
+   11.54,
+   11.8
+  ],
+  [
+   " I'm",
+   11.8,
+   12.26
+  ],
+  [
+   " overreacting?",
+   12.26,
+   12.86
+  ],
+  [
+   " You",
+   13.52,
+   13.92
+  ],
+  [
+   " think",
+   13.92,
+   14.28
+  ],
+  [
+   " I'm",
+   14.28,
+   15.06
+  ],
+  [
+   " overreacting",
+   15.06,
+   16.82
+  ],
+  [
+   " to",
+   16.82,
+   17.48
+  ],
+  [
+   " oppression?",
+   17.48,
+   18.12
+  ],
+  [
+   " Do",
+   23.82,
+   24.18
+  ],
+  [
+   " you",
+   24.18,
+   24.43
+  ],
+  [
+   " have",
+   24.34,
+   24.59
+  ],
+  [
+   " any",
+   24.5,
+   24.92
+  ],
+  [
+   " idea",
+   24.92,
+   25.36
+  ],
+  [
+   " what",
+   25.36,
+   25.61
+  ],
+  [
+   " it's",
+   25.58,
+   25.83
+  ],
+  [
+   " like",
+   25.78,
+   26.03
+  ],
+  [
+   " to",
+   25.98,
+   26.23
+  ],
+  [
+   " be",
+   26.16,
+   26.41
+  ],
+  [
+   " a",
+   26.32,
+   26.57
+  ],
+  [
+   " cyclist",
+   26.44,
+   27.1
+  ],
+  [
+   " in",
+   27.1,
+   27.35
+  ],
+  [
+   " Leonida?",
+   27.26,
+   27.74
+  ],
+  [
+   " No!",
+   28.26,
+   28.62
+  ],
+  [
+   " No,",
+   29.59,
+   29.92
+  ],
+  [
+   " you",
+   30.02,
+   30.27
+  ],
+  [
+   " can't...",
+   30.1,
+   30.9
+  ],
+  [
+   " You",
+   30.9,
+   31.16
+  ],
+  [
+   " can't",
+   31.16,
+   31.5
+  ],
+  [
+   " take",
+   31.5,
+   31.75
+  ],
+  [
+   " that!",
+   31.68,
+   31.96
+  ],
+  [
+   " You're",
+   32.58,
+   32.94
+  ],
+  [
+   " stealing",
+   32.94,
+   33.44
+  ],
+  [
+   " my",
+   33.44,
+   33.86
+  ],
+  [
+   " identity!",
+   33.86,
+   34.62
+  ],
+  [
+   " How",
+   35.62,
+   36.28
+  ],
+  [
+   " am",
+   36.28,
+   36.53
+  ],
+  [
+   " I",
+   36.4,
+   36.65
+  ],
+  [
+   " gonna",
+   36.5,
+   36.75
+  ],
+  [
+   " walk",
+   36.66,
+   36.94
+  ],
+  [
+   " home",
+   36.94,
+   37.26
+  ],
+  [
+   " in",
+   37.26,
+   37.51
+  ],
+  [
+   " these",
+   37.42,
+   37.67
+  ],
+  [
+   " shoes?",
+   37.6,
+   38.06
+  ],
+  [
+   " I",
+   58.2,
+   58.8
+  ],
+  [
+   " can't!",
+   58.8,
+   59.18
+  ],
+  [
+   " I",
+   59.46,
+   59.76
+  ],
+  [
+   " can't!",
+   59.76,
+   60.01
+  ]
+ ],
+ "cover_at": 3.0,
+ "captions": {
+  "instagram": "This GTA 6 cyclist demanded a SINCERE apology... so Jason took his bike 😭🚲 \"How am I gonna walk home in these shoes?!\" Who was in the wrong? 👇\n🎥 @cohhcarnage on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6NPC #RandomEncounter #CohhCarnage",
+  "tiktok": "He demanded a sincere apology... Jason took his bike instead 😭🚲 #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6NPC",
+  "youtube_title": "This GTA 6 Cyclist Wanted an APOLOGY 😭🚲 #Shorts",
+  "youtube_shorts": "The cyclist demanded a sincere apology... Jason took his bike instead 😭 \"How am I gonna walk home in these shoes?\" Who was wrong? Clip: CohhCarnage on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6NPC #Shorts"
+ },
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube"
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "id": "speed-crane-collapse",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/1350070553__InquisitiveAbrasiveGuanaco4Head-UutT6zZ7yGlmrMhf.mp4",
+ "source_url": "https://www.twitch.tv/ishowspeed/clip/InquisitiveAbrasiveGuanaco4Head-UutT6zZ7yGlmrMhf",
+ "source_range": null,
+ "creator": "IShowSpeed",
+ "hook": "SPEED WATCHED LUCIA RIDE THE CRANE DOWN...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 10.0,
+   "end": 12.8,
+   "x": 0.5,
+   "zoom": 1.12,
+   "y": 0.0
+  },
+  {
+   "start": 13.8,
+   "end": 45.5,
+   "x": 0.5,
+   "zoom": 1.12,
+   "y": 0.0
+  }
+ ],
+ "words": [
+  [
+   "Got",
+   0.85,
+   1.45
+  ],
+  [
+   "it.",
+   1.45,
+   1.71
+  ],
+  [
+   "I",
+   1.71,
+   2.17
+  ],
+  [
+   "got",
+   2.17,
+   2.35
+  ],
+  [
+   "it.",
+   2.35,
+   2.67
+  ],
+  [
+   "I",
+   2.67,
+   3.15
+  ],
+  [
+   "got",
+   3.15,
+   3.35
+  ],
+  [
+   "it.",
+   3.35,
+   3.61
+  ],
+  [
+   "I",
+   4.81,
+   5.45
+  ],
+  [
+   "got",
+   5.45,
+   6.05
+  ],
+  [
+   "it.",
+   6.05,
+   6.25
+  ],
+  [
+   "Oh",
+   11.1,
+   11.74
+  ],
+  [
+   "my",
+   11.74,
+   11.88
+  ],
+  [
+   "god",
+   11.88,
+   12.2
+  ],
+  [
+   "Lucy",
+   13.36,
+   14.0
+  ],
+  [
+   "Lucy",
+   16.2,
+   16.84
+  ],
+  [
+   "Lucy",
+   21.04,
+   21.68
+  ],
+  [
+   "What",
+   21.68,
+   22.58
+  ],
+  [
+   "the",
+   25.84,
+   26.08
+  ],
+  [
+   "hell",
+   26.08,
+   26.42
+  ],
+  [
+   "oh",
+   26.42,
+   27.26
+  ],
+  [
+   "my",
+   41.63,
+   41.81
+  ],
+  [
+   "days?",
+   41.81,
+   42.27
+  ],
+  [
+   "Oh",
+   42.95,
+   43.59
+  ],
+  [
+   "my",
+   43.59,
+   43.77
+  ],
+  [
+   "days,",
+   43.77,
+   44.09
+  ],
+  [
+   "baby.",
+   44.19,
+   44.47
+  ],
+  [
+   "I'm",
+   58.05,
+   58.69
+  ],
+  [
+   "coming.",
+   58.69,
+   58.91
+  ],
+  [
+   "No,",
+   59.19,
+   59.61
+  ],
+  [
+   "no,",
+   59.63,
+   59.81
+  ],
+  [
+   "no",
+   59.81,
+   59.99
+  ]
+ ],
+ "burn_captions": false,
+ "facecam": [
+  0.002,
+  0.428,
+  0.198,
+  0.218
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "notes": "Streamer: IShowSpeed (twitch.tv/ishowspeed), GTA VI story set piece 26 Dec: Lucia escapes a helicopter along a skyscraper crane jib at dusk; the helicopter explodes into the crane, the crane snaps off the tower and Lucia rides it down, landing hurt in the rubble. Speed: 'Oh my God... Lucy! Lucy!... Oh my days, baby... no, no, no'. Story spoiler (late-game). Cut 12.8-13.8 s (in-game subtitle 'Oh, shit!'). No gore (red-tinted landing, no blood close-up). Clip has burned-in captions (burn_captions false). Chat top-right outside the crop.",
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "cover_at": 7.0,
+ "captions": {
+  "instagram": "SPOILER ⚠️\nThe crane came down WITH Lucia on it 😳🏗️\nSpeed couldn't look away 💀\n\nWho else held their breath here? 👇\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Story #GTA6Spoilers #GTA6Reaction #IShowSpeed",
+  "tiktok": "",
+  "youtube_title": "Speed Reacts to Lucia's Crane Collapse in GTA 6 😳🏗️ #GTA6",
+  "youtube_shorts": "SPOILER ⚠️\nThe crane came down WITH Lucia on it 😳🏗️\nSpeed reacts to one of the craziest GTA 6 missions\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Story #GTA6Spoilers #GTA6Reaction #IShowSpeed #Shorts"
+ }
+}

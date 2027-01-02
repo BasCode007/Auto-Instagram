@@ -1,0 +1,88 @@
+{
+  "id": "kyootbot-health-potions",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/752943628__PlausibleHappyTapirThunBeast-sqXQtNXy7KaTqhyF.mp4",
+  "source_url": "https://www.twitch.tv/kyootbot/clip/PlausibleHappyTapirThunBeast-sqXQtNXy7KaTqhyF",
+  "creator": "kyootbot",
+  "hook": "SHE NEEDS MORE HEALTH POTIONS...",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.4,
+      "x": 0.35
+    },
+    {
+      "start": 5.4,
+      "end": 12.0,
+      "x": 0.5
+    }
+  ],
+  "facecam": [
+    0.72,
+    0.42,
+    0.26,
+    0.43
+  ],
+  "facecam_h": 640,
+  "gzoom": 1.08,
+  "burn_captions": false,
+  "words": [
+    [
+      " I",
+      5.339999999999999,
+      6.359999999999999
+    ],
+    [
+      " need",
+      6.359999999999999,
+      7.38
+    ],
+    [
+      " more",
+      7.38,
+      7.66
+    ],
+    [
+      " health",
+      7.66,
+      7.92
+    ],
+    [
+      " potions.",
+      7.92,
+      8.66
+    ],
+    [
+      " This",
+      10.940000000000001,
+      11.96
+    ],
+    [
+      " is",
+      11.96,
+      12.1
+    ],
+    [
+      " hard.",
+      12.1,
+      12.36
+    ]
+  ],
+  "cover_at": 4.5,
+  "captions": {
+    "instagram": "\"I need more health potions\" 😭 GTA 6 is not an RPG... Who else plays it like one? 👇\n🎥 @kyootbot on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Wasted #GTA6Funny #Kyootbot",
+    "tiktok": "\"I need more health potions\" 😭 GTA 6 is not an RPG... Who else plays it like one? 👇\n🎥 @kyootbot on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Wasted #GTA6Funny #Kyootbot",
+    "youtube_title": "She Needs More Health Potions in GTA 6 😭💀 #Shorts",
+    "youtube_shorts": "\"I need more health potions\" 😭 GTA 6 is not an RPG... Who else plays it like one? 👇\n🎥 @kyootbot on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Wasted #GTA6Funny #Kyootbot #Shorts"
+  },
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ]
+}

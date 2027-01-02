@@ -1,0 +1,152 @@
+{
+ "id": "luxie-scooter-wheelie-truck",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/116700647__CleverOptimisticVanillaArsonNoSexy-bHX9YBX4Uw0zMNNb.mp4",
+ "source_url": "https://www.twitch.tv/luxiegames/clip/CleverOptimisticVanillaArsonNoSexy-bHX9YBX4Uw0zMNNb",
+ "source_range": null,
+ "creator": "luxiegames",
+ "hook": "SHE TRIED A WHEELIE IN GTA 6 TRAFFIC...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 1.5,
+   "end": 22.0,
+   "x": 0.5,
+   "zoom": 1.12,
+   "y": 0
+  }
+ ],
+ "words": [
+  [
+   " Yeah,",
+   1.74,
+   2.36
+  ],
+  [
+   " I",
+   2.36,
+   3.92
+  ],
+  [
+   " don't",
+   3.92,
+   4.04
+  ],
+  [
+   " know",
+   4.04,
+   4.12
+  ],
+  [
+   " how",
+   4.12,
+   4.3
+  ],
+  [
+   " to",
+   4.3,
+   4.38
+  ],
+  [
+   " look",
+   4.38,
+   4.56
+  ],
+  [
+   " behind",
+   4.56,
+   4.82
+  ],
+  [
+   " me.",
+   4.82,
+   5.04
+  ],
+  [
+   " What",
+   5.1,
+   5.14
+  ],
+  [
+   " button",
+   5.14,
+   5.38
+  ],
+  [
+   " is",
+   5.38,
+   5.56
+  ],
+  [
+   " that?",
+   5.56,
+   5.8
+  ],
+  [
+   " He",
+   7.88,
+   8.18
+  ],
+  [
+   " can",
+   8.18,
+   8.32
+  ],
+  [
+   " pop",
+   8.32,
+   8.52
+  ],
+  [
+   " a",
+   8.52,
+   8.66
+  ],
+  [
+   " wheelie",
+   8.66,
+   9.22
+  ],
+  [
+   " in",
+   9.22,
+   9.32
+  ],
+  [
+   " this",
+   9.32,
+   9.48
+  ],
+  [
+   " bit",
+   9.48,
+   9.62
+  ]
+ ],
+ "burn_captions": false,
+ "facecam": [
+  0.0,
+  0.296,
+  0.2,
+  0.26
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "notes": "LuxieGames (Twitch uploader 116700647), GTA VI category clip \"threading the needle\". Scooter wheelie through an intersection, clips an SUV at 10-11 s and faceplants, gets back on and squeezes past a semi truck, rides off. No swears. Streamer's own captions burned in (burn_captions false). Facecam measured at 12 s (left). Overlaps the scooter/wheelie crash format of earlier previews (caseoh-wheelie-crash, moist-scooter-crash) - the truck squeeze is the new part.",
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "cover_at": 12.0,
+ "captions": {
+  "instagram": "\"He can pop a wheelie in this bit!\" \ud83d\ude2d\ud83d\udef5 The wheelie lasted 3 seconds, then she threaded the needle past a truck in GTA 6. Would you get back on?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Crash #GTA6Physics #GTA6Funny #LuxieGames",
+  "tiktok": "",
+  "youtube_title": "She Tried a Wheelie in GTA 6 Traffic \ud83d\ude2d\ud83d\udef5 #Shorts",
+  "youtube_shorts": "\"He can pop a wheelie in this bit!\" \ud83d\ude2d\ud83d\udef5 The wheelie lasted 3 seconds, then she threaded the needle past a truck in GTA 6. Would you get back on?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Crash #GTA6Physics #GTA6Funny #LuxieGames #Shorts"
+ }
+}

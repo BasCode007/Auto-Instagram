@@ -1,0 +1,117 @@
+{
+ "id": "darkviper-tiger-spawn",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/737262462__FurtiveFlirtyLapwingUWot-ZG3i8fEKEAq_gZ-7.mp4",
+ "source_url": "https://www.twitch.tv/darkviperau/clip/FurtiveFlirtyLapwingUWot-ZG3i8fEKEAq_gZ-7",
+ "source_range": null,
+ "creator": "DarkViperAU",
+ "hook": "A TIGER SPAWNED ON TOP OF HIM...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 12.9,
+   "x": 0.45,
+   "zoom": 1.12,
+   "y": 0.0
+  }
+ ],
+ "words": [
+  [
+   "It's",
+   0.5,
+   0.76
+  ],
+  [
+   "gotta",
+   0.76,
+   0.92
+  ],
+  [
+   "be",
+   0.92,
+   1.12
+  ],
+  [
+   "up",
+   1.12,
+   1.28
+  ],
+  [
+   "here.",
+   1.28,
+   1.48
+  ],
+  [
+   "Oh,",
+   2.58,
+   3.04
+  ],
+  [
+   "he's",
+   3.2,
+   3.58
+  ],
+  [
+   "spawned",
+   3.58,
+   4.08
+  ],
+  [
+   "in",
+   4.08,
+   4.14
+  ],
+  [
+   "on",
+   4.14,
+   4.38
+  ],
+  [
+   "top",
+   4.38,
+   4.6
+  ],
+  [
+   "of",
+   4.6,
+   4.74
+  ],
+  [
+   "me!",
+   4.74,
+   4.96
+  ],
+  [
+   "Rude.",
+   11.45,
+   11.91
+  ]
+ ],
+ "burn_captions": false,
+ "facecam": [
+  0.814,
+  0.185,
+  0.169,
+  0.19
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "notes": "Streamer: DarkViperAU (twitch.tv/darkviperau), GTA VI category clip 26 Dec: searching a penthouse at night, a pet tiger spawns right on top of the player and mauls them -> WASTED. 'Oh, he's spawned in on top of me!' ... 'Rude.' Clip has burned-in captions, so burn_captions false. Animal is the attacker (no harm to the animal), no blood. No swears.",
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "cover_at": 3.2,
+ "captions": {
+  "instagram": "\"It's gotta be up here...\" 🐅💀\nThe tiger spawned RIGHT on top of him 😭\n\nWould you have survived? 👇\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Wildlife #GTA6Wasted #DarkViperAU",
+  "tiktok": "",
+  "youtube_title": "A Tiger Spawned On Top of Him in GTA 6 🐅💀 #GTA6",
+  "youtube_shorts": "\"It's gotta be up here...\" 🐅💀\nThe tiger spawned RIGHT on top of him\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Wildlife #GTA6Wasted #DarkViperAU #Shorts"
+ }
+}

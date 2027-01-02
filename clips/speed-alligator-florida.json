@@ -1,0 +1,346 @@
+{
+ "id": "speed-alligator-florida",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/551328514__MuddyPerfectLatteTebowing-qucjtJ4LqJDb92BP.mp4",
+ "source_url": "https://www.twitch.tv/ishowspeed/clip/MuddyPerfectLatteTebowing-qucjtJ4LqJDb92BP",
+ "source_range": null,
+ "creator": "IShowSpeed",
+ "hook": "AN ALLIGATOR CAME OUT OF THE GRASS...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 9.8,
+   "x": 0.5,
+   "zoom": 1.12,
+   "y": 0.0
+  },
+  {
+   "start": 17.6,
+   "end": 20.5,
+   "x": 0.5,
+   "zoom": 1.12,
+   "y": 0.0
+  },
+  {
+   "start": 45.0,
+   "end": 48.6,
+   "x": 0.5,
+   "zoom": 1.12,
+   "y": 0.0
+  }
+ ],
+ "words": [
+  [
+   "Oh",
+   0.14,
+   0.58
+  ],
+  [
+   "shit!",
+   0.58,
+   0.88
+  ],
+  [
+   "Oh",
+   1.6,
+   1.98
+  ],
+  [
+   "my",
+   1.98,
+   2.08
+  ],
+  [
+   "gosh!",
+   2.08,
+   2.34
+  ],
+  [
+   "Oh!",
+   3.38,
+   3.78
+  ],
+  [
+   "Oh",
+   4.14,
+   4.3
+  ],
+  [
+   "shit!",
+   4.3,
+   4.5
+  ],
+  [
+   "Get",
+   4.6,
+   4.62
+  ],
+  [
+   "on!",
+   4.62,
+   4.7
+  ],
+  [
+   "Get",
+   4.76,
+   4.78
+  ],
+  [
+   "on!",
+   4.78,
+   4.9
+  ],
+  [
+   "No",
+   5.3,
+   5.7
+  ],
+  [
+   "way!",
+   5.7,
+   5.92
+  ],
+  [
+   "Oh",
+   6.68,
+   7.08
+  ],
+  [
+   "my",
+   7.08,
+   7.18
+  ],
+  [
+   "gosh!",
+   7.18,
+   7.42
+  ],
+  [
+   "Oh",
+   7.54,
+   7.6
+  ],
+  [
+   "my",
+   7.6,
+   7.6
+  ],
+  [
+   "god!",
+   7.6,
+   7.78
+  ],
+  [
+   "Oh",
+   8.82,
+   9.02
+  ],
+  [
+   "hell",
+   9.02,
+   9.22
+  ],
+  [
+   "no!",
+   9.22,
+   9.46
+  ],
+  [
+   "No!",
+   17.7,
+   17.96
+  ],
+  [
+   "No",
+   18.08,
+   18.4
+  ],
+  [
+   "way",
+   18.4,
+   18.54
+  ],
+  [
+   "bro!",
+   18.54,
+   18.72
+  ],
+  [
+   "Bro,",
+   20.48,
+   20.88
+  ],
+  [
+   "what",
+   20.96,
+   21.08
+  ],
+  [
+   "the",
+   21.08,
+   21.24
+  ],
+  [
+   "fuck",
+   21.24,
+   21.44
+  ],
+  [
+   "fuck",
+   21.44,
+   21.74
+  ],
+  [
+   "Just",
+   29.12,
+   29.18
+  ],
+  [
+   "died",
+   29.18,
+   29.36
+  ],
+  [
+   "to",
+   29.36,
+   29.5
+  ],
+  [
+   "an",
+   29.5,
+   29.64
+  ],
+  [
+   "alligator,",
+   29.64,
+   29.98
+  ],
+  [
+   "bro!",
+   30.18,
+   30.3
+  ],
+  [
+   "Almost",
+   33.06,
+   33.36
+  ],
+  [
+   "just",
+   33.36,
+   33.62
+  ],
+  [
+   "died",
+   33.62,
+   33.82
+  ],
+  [
+   "to",
+   33.82,
+   33.98
+  ],
+  [
+   "an",
+   33.98,
+   34.08
+  ],
+  [
+   "alligator!",
+   34.08,
+   34.48
+  ],
+  [
+   "Oh",
+   40.41,
+   40.67
+  ],
+  [
+   "my",
+   40.67,
+   40.87
+  ],
+  [
+   "gosh!",
+   40.87,
+   41.27
+  ],
+  [
+   "Bro,",
+   45.51,
+   45.77
+  ],
+  [
+   "you",
+   45.85,
+   45.89
+  ],
+  [
+   "gotta",
+   45.89,
+   46.07
+  ],
+  [
+   "be",
+   46.07,
+   46.29
+  ],
+  [
+   "careful",
+   46.29,
+   46.87
+  ],
+  [
+   "out",
+   46.87,
+   47.19
+  ],
+  [
+   "here",
+   47.19,
+   47.35
+  ],
+  [
+   "in",
+   47.35,
+   47.49
+  ],
+  [
+   "Florida,",
+   47.49,
+   47.77
+  ],
+  [
+   "bro!",
+   47.89,
+   48.05
+  ]
+ ],
+ "burn_captions": true,
+ "facecam": [
+  0.0,
+  0.425,
+  0.2,
+  0.225
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "notes": "Streamer: IShowSpeed (twitch.tv/ishowspeed). Clip 25 Dec ('Speed tries to pet an alligator in GTA 6'), GTA VI category: an alligator lunges out of the swamp grass, grabs Jason and chases him while Speed screams; Jason escapes. Cuts out every moment Jason shoots the alligator (weapon wheel and shots 10.3-17.6 s, again 24-42 s, blood): segments 0-9.8, 17.6-20.5, then 45-48.6 (44-45 shows the wounded alligator) s for 'You gotta be careful out here in Florida, bro!'. Swears ('shit' x2, 'what the f-') muted from words. No burned-in captions.",
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "cover_at": 2.4,
+ "captions": {
+  "instagram": "An alligator came out of the grass and grabbed him 🐊😱\n\"You gotta be careful out here in Florida\"\n\nWould you have survived? 👇\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Alligator #GTA6Funny #GTA6Wildlife #IShowSpeed",
+  "tiktok": "",
+  "youtube_title": "Speed vs a GTA 6 Alligator 🐊😱 #GTA6",
+  "youtube_shorts": "An alligator came out of the grass and grabbed him 🐊😱\n\"You gotta be careful out here in Florida\"\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Alligator #GTA6Funny #GTA6Wildlife #IShowSpeed #Shorts"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "id": "cohh-couch-stranger-kidnap",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/503136634__BlindingSmilingBurritoOMGScoots-oNlItsL6hZDwCOW1.mp4",
+ "source_url": "https://www.twitch.tv/cohhcarnage/clip/BlindingSmilingBurritoOMGScoots-oNlItsL6hZDwCOW1",
+ "creator": "cohhcarnage",
+ "hook": "HE JUST WANTED TO *HELP* A STRANGER...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 2.8,
+   "end": 13.4,
+   "x": 0.55
+  },
+  {
+   "start": 16.5,
+   "end": 25.5,
+   "x": 0.55
+  },
+  {
+   "start": 30.0,
+   "end": 39.0,
+   "x": 0.55
+  },
+  {
+   "start": 50.0,
+   "end": 56.0,
+   "x": 0.6
+  }
+ ],
+ "facecam": [
+  0.0,
+  0.4,
+  0.135,
+  0.235
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": false,
+ "words": [],
+ "cover_at": 19.0,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube"
+ ],
+ "notes": "CohhCarnage (Twitch), GTA VI category. Random encounter: stranger asks for help loading a couch, knocks Jason out, he wakes in a red room on camera. Opening 'son of a bitch' (0-2.8s) cut out.",
+ "captions": {
+  "instagram": "\"Finally a NORMAL thing in this game... just somebody needing help\" 😭🛋️ Then the stranger knocked Jason out and he woke up in a red room on camera 😳 Would you have helped? 👇\n🎥 @cohhcarnage on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #RandomEncounter #GTA6NPC #CohhCarnage",
+  "tiktok": "He just wanted to help with a couch... 😭🛋️ Would you have helped? #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #RandomEncounter #GTA6NPC",
+  "youtube_title": "Never Help Strangers in GTA 6 😳🛋️ #Shorts",
+  "youtube_shorts": "\"Finally a normal thing in this game\"... then the stranger knocked Jason out 😳 Would you have helped? Clip: CohhCarnage on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #RandomEncounter #GTA6NPC #Shorts"
+ }
+}

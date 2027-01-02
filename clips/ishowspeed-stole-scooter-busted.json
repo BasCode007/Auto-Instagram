@@ -1,0 +1,417 @@
+{
+ "id": "ishowspeed-stole-scooter-busted",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/574743424__EnthusiasticMildCheetahHassanChop-zKqggKkZNpdDdXSg.mp4",
+ "source_url": "https://www.twitch.tv/ishowspeed/clip/EnthusiasticMildCheetahHassanChop-zKqggKkZNpdDdXSg",
+ "creator": "ishowspeed",
+ "hook": "HE STOLE A MOBILITY SCOOTER...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 8.5,
+   "x": 0.45
+  },
+  {
+   "start": 41.0,
+   "end": 59.0,
+   "x": 0.45
+  }
+ ],
+ "facecam": [
+  0.0,
+  0.43,
+  0.2,
+  0.215
+ ],
+ "burn_captions": false,
+ "words": [
+  [
+   " I",
+   0.42,
+   0.7
+  ],
+  [
+   " feel",
+   0.7,
+   0.9
+  ],
+  [
+   " bad,",
+   0.9,
+   1.22
+  ],
+  [
+   " bro.",
+   1.26,
+   1.6
+  ],
+  [
+   " No,",
+   2.1,
+   2.38
+  ],
+  [
+   " I",
+   2.46,
+   2.52
+  ],
+  [
+   " ain't",
+   2.52,
+   2.56
+  ],
+  [
+   " gonna",
+   2.56,
+   2.62
+  ],
+  [
+   " have",
+   2.62,
+   3.24
+  ],
+  [
+   " it",
+   3.24,
+   3.38
+  ],
+  [
+   " back.",
+   3.38,
+   3.58
+  ],
+  [
+   " Have",
+   3.64,
+   3.76
+  ],
+  [
+   " it",
+   3.76,
+   3.82
+  ],
+  [
+   " back.",
+   3.82,
+   4.04
+  ],
+  [
+   " Have",
+   4.14,
+   4.24
+  ],
+  [
+   " it",
+   4.24,
+   4.32
+  ],
+  [
+   " back.",
+   4.32,
+   4.5
+  ],
+  [
+   " Have",
+   4.6,
+   4.68
+  ],
+  [
+   " it",
+   4.68,
+   4.76
+  ],
+  [
+   " back.",
+   4.76,
+   4.9
+  ],
+  [
+   " I'm",
+   5.02,
+   5.08
+  ],
+  [
+   " sorry",
+   5.08,
+   5.38
+  ],
+  [
+   " I'm",
+   6.06,
+   6.34
+  ],
+  [
+   " sorry.",
+   6.34,
+   6.6
+  ],
+  [
+   " I'm",
+   6.76,
+   6.78
+  ],
+  [
+   " sorry",
+   6.78,
+   7.12
+  ],
+  [
+   " need",
+   40.86,
+   41.06
+  ],
+  [
+   " you",
+   41.06,
+   41.22
+  ],
+  [
+   " to",
+   41.22,
+   41.34
+  ],
+  [
+   " stop",
+   41.34,
+   41.72
+  ],
+  [
+   " the",
+   41.72,
+   42.08
+  ],
+  [
+   " vehicle.",
+   42.08,
+   42.52
+  ],
+  [
+   " I'm",
+   43.06,
+   43.06
+  ],
+  [
+   " gonna",
+   43.06,
+   43.3
+  ],
+  [
+   " need",
+   43.3,
+   43.42
+  ],
+  [
+   " you",
+   43.42,
+   43.68
+  ],
+  [
+   " to",
+   43.68,
+   43.76
+  ],
+  [
+   " stop",
+   43.76,
+   43.92
+  ],
+  [
+   " or",
+   43.92,
+   44.32
+  ],
+  [
+   " I'll",
+   44.32,
+   44.52
+  ],
+  [
+   " hit",
+   44.52,
+   44.64
+  ],
+  [
+   " you",
+   44.64,
+   44.8
+  ],
+  [
+   " with",
+   44.8,
+   44.9
+  ],
+  [
+   " 4",
+   44.9,
+   45.14
+  ],
+  [
+   ",000.",
+   45.14,
+   45.42
+  ],
+  [
+   " Bro,",
+   45.48,
+   45.64
+  ],
+  [
+   " this",
+   45.7,
+   45.78
+  ],
+  [
+   " is",
+   45.78,
+   45.88
+  ],
+  [
+   " slow",
+   45.88,
+   46.12
+  ],
+  [
+   " ass",
+   46.12,
+   46.38
+  ],
+  [
+   " core,",
+   46.38,
+   46.78
+  ],
+  [
+   " right?",
+   47.02,
+   47.2
+  ],
+  [
+   " Oh",
+   47.78,
+   48.22
+  ],
+  [
+   " my",
+   48.22,
+   48.48
+  ],
+  [
+   " God.",
+   48.48,
+   48.96
+  ],
+  [
+   " Oh",
+   50.0,
+   50.12
+  ],
+  [
+   " fuck,",
+   50.12,
+   50.76
+  ],
+  [
+   " bro",
+   51.52,
+   51.64
+  ],
+  [
+   " this",
+   51.64,
+   51.78
+  ],
+  [
+   " is",
+   51.78,
+   51.86
+  ],
+  [
+   " slow",
+   51.86,
+   52.1
+  ],
+  [
+   " ass",
+   52.1,
+   52.36
+  ],
+  [
+   " core,",
+   52.36,
+   52.7
+  ],
+  [
+   " bro.",
+   52.9,
+   53.16
+  ],
+  [
+   " Bro",
+   54.32,
+   54.84
+  ],
+  [
+   " get",
+   54.84,
+   54.96
+  ],
+  [
+   " the",
+   54.96,
+   55.08
+  ],
+  [
+   " fuck",
+   55.08,
+   55.26
+  ],
+  [
+   " off",
+   55.26,
+   55.48
+  ],
+  [
+   " me,",
+   55.48,
+   55.72
+  ],
+  [
+   " no.",
+   56.56,
+   56.96
+  ],
+  [
+   " Oh",
+   58.0,
+   58.3
+  ],
+  [
+   " my",
+   58.3,
+   58.56
+  ],
+  [
+   " god.",
+   58.56,
+   58.82
+  ]
+ ],
+ "cover_at": 13.0,
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "notes": "IShowSpeed (Twitch) GTA VI clip 21 Dec: knocks an NPC off their mobility scooter ('I'm sorry, I feel bad bro'), later flees the cops on the scooter ('slow ass car') and gets busted. Two segments 0-8.5 + 41-59; starts at 41 to keep 'Oh shit Bro' (Speed's own burned-in captions, 37-40.5 s) off screen. Spoken swears muted. Words transcribed in 10 s chunks (alignment crash workaround).",
+ "captions": {
+  "instagram": "He said sorry... then stole the scooter anyway 💀 GTA 6\n\nWho's slower, the scooter or the cops? 👇\n\n🎥 @ishowspeed on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Fails #GTA6Police #IShowSpeed",
+  "tiktok": "",
+  "youtube_title": "IShowSpeed Stole a Mobility Scooter in GTA 6 💀 #Shorts",
+  "youtube_shorts": "IShowSpeed knocks someone off their mobility scooter in GTA 6, says sorry... then flees the cops on it 💀\n\n🎥 IShowSpeed on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Fails #GTA6Police #IShowSpeed #Shorts"
+ }
+}

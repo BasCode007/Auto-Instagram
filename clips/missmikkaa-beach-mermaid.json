@@ -1,0 +1,30 @@
+{
+ "id": "missmikkaa-beach-mermaid",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/604109024__GrotesqueShinyMousePhilosoraptor-ds1eAF0Ww132o2k2.mp4",
+ "source_url": "https://www.twitch.tv/missmikkaa/clip/GrotesqueShinyMousePhilosoraptor-ds1eAF0Ww132o2k2",
+ "creator": "MissMikkaa",
+ "hook": "SHE FOUND A MERMAID IN GTA 6...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {"start": 9.5, "end": 43.5, "x": 0.5}
+ ],
+ "facecam": [0.72, 0.48, 0.26, 0.27],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": true,
+ "words": [],
+ "cover_at": 30.5,
+ "platforms": ["instagram", "tiktok", "youtube"],
+ "notes": "MissMikkaa (Twitch), GTA VI category. Random encounter on a Leonida beach: a photographer shoos Jason away ('Mile Below club... you can watch'), then through binoculars the 'mermaid' model is a bearded guy in a tail. Mild innuendo only. Facecam cropped to head/shoulders to keep the outfit out. No swears in 9.5-43.5 s.",
+ "captions": {
+  "instagram": "She went looking for a mermaid in GTA 6 and found... HIM 🧜‍♂️😭 Rockstar's random encounters are unmatched. Would you have stayed to watch? 👇\n🎥 @missmikkaa on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #RandomEncounters #GTA6Strangers #MissMikkaa",
+  "tiktok": "She found a mermaid in GTA 6... it was HIM 🧜‍♂️😭 Would you have stayed to watch? #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #RandomEncounters #GTA6Strangers",
+  "youtube_title": "She Found a Mermaid in GTA 6... 🧜‍♂️😭 #Shorts",
+  "youtube_shorts": "She went looking for a mermaid in GTA 6 and found... him 🧜‍♂️😭 Would you have stayed to watch? Clip: MissMikkaa on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #RandomEncounters #GTA6Strangers #Shorts"
+ }
+}

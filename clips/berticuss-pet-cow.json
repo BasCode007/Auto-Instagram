@@ -1,0 +1,157 @@
+{
+ "id": "berticuss-pet-cow",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/506946946__HorribleBloodyChimpanzeeSoBayed-VGhdJOxsIp_AmyTi.mp4",
+ "source_url": "https://www.twitch.tv/berticuss/clip/HorribleBloodyChimpanzeeSoBayed-VGhdJOxsIp_AmyTi",
+ "source_range": null,
+ "creator": "Berticuss",
+ "hook": "TRIED TO PET A COW IN GTA 6...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 8.0,
+   "end": 30.0,
+   "x": 0.55,
+   "zoom": 1.12,
+   "y": 0.0
+  }
+ ],
+ "words": [
+  [
+   "Oh,",
+   4.75,
+   5.03
+  ],
+  [
+   "we",
+   9.38,
+   9.56
+  ],
+  [
+   "mean",
+   9.56,
+   9.68
+  ],
+  [
+   "only",
+   9.68,
+   9.96
+  ],
+  [
+   "600k.",
+   9.96,
+   10.76
+  ],
+  [
+   "Little",
+   14.46,
+   14.72
+  ],
+  [
+   "cow.",
+   14.72,
+   15.12
+  ],
+  [
+   "Ow.",
+   21.32,
+   21.54
+  ],
+  [
+   "I'm",
+   24.45,
+   24.65
+  ],
+  [
+   "going",
+   24.65,
+   24.71
+  ],
+  [
+   "to",
+   24.71,
+   24.81
+  ],
+  [
+   "take",
+   24.81,
+   24.91
+  ],
+  [
+   "it",
+   24.91,
+   24.97
+  ],
+  [
+   "back",
+   24.97,
+   25.11
+  ],
+  [
+   "and",
+   25.11,
+   25.21
+  ],
+  [
+   "take",
+   25.21,
+   25.33
+  ],
+  [
+   "it",
+   25.33,
+   25.41
+  ],
+  [
+   "back.",
+   25.41,
+   25.61
+  ],
+  [
+   "Don't",
+   26.49,
+   26.65
+  ],
+  [
+   "hurt",
+   26.65,
+   26.75
+  ],
+  [
+   "me.",
+   26.75,
+   26.91
+  ],
+  [
+   "No.",
+   38.78,
+   39.02
+  ]
+ ],
+ "burn_captions": true,
+ "facecam": [
+  0.0,
+  0.311,
+  0.172,
+  0.378
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "notes": "Streamer: Berticuss (twitch.tv/berticuss), GTA VI, 27-28 Dec. Player parks a bike at a countryside farm pond, walks up to the cattle to pet one ('Little cow'), the cow charges and knocks the player flat (~20-22 s), player gets up, says 'Don't hurt me' and hops the fence. The player never hits the animal (checked at 2 fps 12-24 s); animal attacking the player is allowed. No swears. Facecam: normal head-and-shoulders shot.",
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "cover_at": 12.5,
+ "captions": {
+  "instagram": "Just wanted to pet the cow 🐄😭\nGTA 6 farm animals do NOT play\n\nWould you have tried it? 👇\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Animals #GTA6Physics #Berticuss",
+  "tiktok": "",
+  "youtube_title": "Never Try to Pet a Cow in GTA 6 🐄😭 #GTA6",
+  "youtube_shorts": "Just wanted to pet the cow 🐄😭\nWould you have tried it? 👇\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Animals #GTA6Physics #Berticuss #Shorts"
+ }
+}

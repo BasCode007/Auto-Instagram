@@ -1,0 +1,112 @@
+{
+ "id": "criken-skyscraper-jump-landing",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/99245241__HeadstrongProductiveCiderPermaSmug-r-K4RNgQoJlkqyua.mp4",
+ "source_url": "https://www.twitch.tv/criken/clip/HeadstrongProductiveCiderPermaSmug-r-K4RNgQoJlkqyua",
+ "creator": "criken",
+ "hook": "SHE JUMPED OFF THE TALLEST TOWER...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 18.0,
+   "end": 43.0,
+   "x": 0.45
+  }
+ ],
+ "facecam": [
+  0.0,
+  0.555,
+  0.156,
+  0.26
+ ],
+ "burn_captions": true,
+ "words": [
+  [
+   " Um",
+   23.34,
+   24.04
+  ],
+  [
+   " Oh",
+   37.08,
+   37.48
+  ],
+  [
+   " Almost",
+   39.3,
+   39.7
+  ],
+  [
+   " took",
+   39.7,
+   39.88
+  ],
+  [
+   " the",
+   39.88,
+   40.02
+  ],
+  [
+   " landing.",
+   40.02,
+   40.22
+  ],
+  [
+   " Oh",
+   40.46,
+   40.52
+  ],
+  [
+   " my",
+   40.52,
+   40.7
+  ],
+  [
+   " god,",
+   40.7,
+   40.98
+  ],
+  [
+   " look",
+   40.98,
+   41.16
+  ],
+  [
+   " at",
+   41.16,
+   41.3
+  ],
+  [
+   " him",
+   41.3,
+   41.5
+  ],
+  [
+   " holy",
+   41.5,
+   42.5
+  ],
+  [
+   " shit",
+   42.5,
+   42.88
+  ]
+ ],
+ "cover_at": 10.0,
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "notes": "Criken (Twitch) GTA VI clip 21 Dec: Lucia jumps off the top of a Vice City skyscraper, hits the rocks by the water and 'almost took the landing'. 1 swear muted.",
+ "captions": {
+  "instagram": "She jumped off the tallest tower in Vice City... and ALMOST stuck the landing 💀 GTA 6\n\nWould you survive this? 👇\n\n🎥 @Criken on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Physics #GTA6Lucia #Criken",
+  "tiktok": "",
+  "youtube_title": "Jumping Off The Tallest Tower in GTA 6 💀 #Shorts",
+  "youtube_shorts": "Lucia jumps off the top of a Vice City skyscraper in GTA 6... and almost sticks the landing 💀\n\n🎥 Criken on Twitch\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6Physics #GTA6Lucia #Criken #Shorts"
+ }
+}

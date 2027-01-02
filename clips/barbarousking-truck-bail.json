@@ -1,0 +1,92 @@
+{
+  "id": "barbarousking-truck-bail",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/152346487__BenevolentHelplessGnatWutFace-yUQycA4LPgpb0sKY.mp4",
+  "source_url": "https://www.twitch.tv/barbarousking/clip/BenevolentHelplessGnatWutFace-yUQycA4LPgpb0sKY",
+  "creator": "BarbarousKing",
+  "hook": "JASON TOOK THE SHORTCUT...",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 13.0,
+      "x": 0.5
+    }
+  ],
+  "facecam": [
+    0.7,
+    0.56,
+    0.3,
+    0.44
+  ],
+  "burn_captions": true,
+  "words": [
+    [
+      " There's",
+      1.2,
+      2.16
+    ],
+    [
+      " a",
+      2.16,
+      2.26
+    ],
+    [
+      " triangle",
+      2.26,
+      2.72
+    ],
+    [
+      " boost?",
+      2.72,
+      3.22
+    ],
+    [
+      " I",
+      6.04,
+      7.0
+    ],
+    [
+      " feel",
+      7.0,
+      7.96
+    ],
+    [
+      " like",
+      7.96,
+      8.2
+    ],
+    [
+      " a",
+      8.2,
+      8.34
+    ],
+    [
+      " triangle",
+      8.34,
+      8.7
+    ],
+    [
+      " boost.",
+      8.7,
+      9.26
+    ]
+  ],
+  "cover_at": 5.5,
+  "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "notes": "BarbarousKing Twitch clip \"Triangle Boost\" (19 Dec, GTA VI category). Brian's truck is driving off; Jason bails out of the moving truck at ~4.5s and ragdolls down the road while the streamer bursts out laughing, then gets up and jogs on ('There's a triangle boost? I feel like a triangle boost'). No swears. Chat overlay top-left is cropped out by x 0.5. Cut 0.5-13.0.",
+  "captions": {
+    "instagram": "Jason really said I'll walk from here \ud83d\udc80 Would you have jumped?\n\n\ud83c\udfa5 @BarbarousKing on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Funny #GTA6Ragdoll #BarbarousKing",
+    "tiktok": "",
+    "youtube_title": "Jason Jumped Out of a Moving Truck in GTA 6 \ud83d\udc80 #Shorts",
+    "youtube_shorts": "Jason really said I'll walk from here. Would you have jumped? Clip: BarbarousKing on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Funny #GTA6Ragdoll #BarbarousKing #Shorts"
+  }
+}

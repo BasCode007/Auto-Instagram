@@ -1,0 +1,227 @@
+{
+ "id": "speed-npc-lookalike",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/148239877__InventiveImpartialFriseePJSugar-PtOYrM4bNTF8Jlej.mp4",
+ "source_url": "https://www.twitch.tv/ishowspeed/clip/InventiveImpartialFriseePJSugar-PtOYrM4bNTF8Jlej",
+ "source_range": null,
+ "creator": "IShowSpeed",
+ "hook": "CHAT SAYS THIS GTA 6 CLERK IS SPEED'S TWIN...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 5.6,
+   "end": 21.0,
+   "x": 0.58,
+   "zoom": 1.12,
+   "y": 0.0
+  }
+ ],
+ "words": [
+  [
+   "So",
+   7.25,
+   7.67
+  ],
+  [
+   "y",
+   7.67,
+   7.79
+  ],
+  [
+   "'all",
+   7.79,
+   7.85
+  ],
+  [
+   "saying",
+   7.85,
+   8.01
+  ],
+  [
+   "this",
+   8.01,
+   8.15
+  ],
+  [
+   "person",
+   8.15,
+   8.33
+  ],
+  [
+   "look",
+   8.33,
+   8.49
+  ],
+  [
+   "like",
+   8.49,
+   8.71
+  ],
+  [
+   "me",
+   8.71,
+   8.97
+  ],
+  [
+   "Y",
+   10.29,
+   10.71
+  ],
+  [
+   "'all",
+   10.71,
+   11.13
+  ],
+  [
+   "saying",
+   11.13,
+   11.37
+  ],
+  [
+   "this",
+   11.37,
+   11.53
+  ],
+  [
+   "person",
+   11.53,
+   11.77
+  ],
+  [
+   "look",
+   11.77,
+   11.95
+  ],
+  [
+   "like",
+   11.95,
+   12.19
+  ],
+  [
+   "me",
+   12.19,
+   12.49
+  ],
+  [
+   "like",
+   15.85,
+   16.63
+  ],
+  [
+   "stop",
+   16.63,
+   16.91
+  ],
+  [
+   "playing",
+   16.91,
+   17.35
+  ],
+  [
+   "with",
+   17.35,
+   17.53
+  ],
+  [
+   "me,",
+   17.53,
+   17.65
+  ],
+  [
+   "bro.",
+   17.67,
+   17.91
+  ],
+  [
+   "It's",
+   18.33,
+   18.75
+  ],
+  [
+   "too",
+   18.75,
+   18.91
+  ],
+  [
+   "early",
+   18.91,
+   19.29
+  ],
+  [
+   "in",
+   19.29,
+   19.51
+  ],
+  [
+   "the",
+   19.51,
+   19.57
+  ],
+  [
+   "morning",
+   19.57,
+   19.79
+  ],
+  [
+   "for",
+   19.79,
+   19.99
+  ],
+  [
+   "y",
+   19.99,
+   20.11
+  ],
+  [
+   "'all",
+   20.11,
+   20.17
+  ],
+  [
+   "to",
+   20.17,
+   20.25
+  ],
+  [
+   "be",
+   20.25,
+   20.35
+  ],
+  [
+   "playing",
+   20.35,
+   20.73
+  ],
+  [
+   "bro",
+   20.73,
+   21.11
+  ]
+ ],
+ "burn_captions": false,
+ "facecam": [
+  0.002,
+  0.428,
+  0.2,
+  0.22
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "notes": "Streamer: IShowSpeed (twitch.tv/ishowspeed), GTA VI 27 Dec: Speed zooms in on a convenience-store clerk NPC that chat says looks like them; Speed: 'So y'all saying this person look like me? ... stop playing with me, bro. It's too early in the morning'. No swears. Starts at 5.6 s to cut the opening shot of Lucia in a backless top (kept out of hook/cover). Clip has burned-in captions (burn_captions false). Not a spoiler.",
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "cover_at": 5.0,
+ "captions": {
+  "instagram": "Chat said this GTA 6 store clerk is Speed's twin 😭\nSpeed was NOT having it 💀\n\nDo they look alike? 👇\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6NPC #GTA6Reaction #IShowSpeed",
+  "tiktok": "",
+  "youtube_title": "Speed Finds Their Lookalike in GTA 6 😭 #GTA6",
+  "youtube_shorts": "Chat said this GTA 6 store clerk is Speed's twin 😭\nDo they look alike? 👇\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Funny #GTA6NPC #GTA6Reaction #IShowSpeed #Shorts"
+ }
+}

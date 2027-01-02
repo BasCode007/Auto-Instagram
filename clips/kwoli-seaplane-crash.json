@@ -1,0 +1,102 @@
+{
+  "id": "kwoli-seaplane-crash",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/1612424612__FriendlyFancyLatteVoteNay-vRsvSLjtMxZ0lKj5.mp4",
+  "source_url": "https://www.twitch.tv/kwoli/clip/FriendlyFancyLatteVoteNay-vRsvSLjtMxZ0lKj5",
+  "source_range": null,
+  "creator": "Kwoli",
+  "hook": "SHE TRIED TO LAND A SEAPLANE IN GTA 6...",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 16.5,
+      "x": 0.5,
+      "zoom": 1.12,
+      "y": 0
+    }
+  ],
+  "words": [
+    [
+      " I'm",
+      1.82,
+      2.26
+    ],
+    [
+      " ready",
+      2.26,
+      2.5
+    ],
+    [
+      " I",
+      2.5,
+      6.0
+    ],
+    [
+      " was",
+      6.0,
+      6.4
+    ],
+    [
+      " close",
+      14.72,
+      15.0
+    ],
+    [
+      " I",
+      15.0,
+      15.3
+    ],
+    [
+      " was",
+      15.3,
+      15.4
+    ],
+    [
+      " really",
+      15.4,
+      15.54
+    ],
+    [
+      " really",
+      15.54,
+      15.72
+    ],
+    [
+      " close",
+      15.72,
+      16.06
+    ],
+    [
+      " I",
+      16.06,
+      16.66
+    ]
+  ],
+  "burn_captions": false,
+  "facecam": [
+    0.74,
+    0.4,
+    0.26,
+    0.3
+  ],
+  "facecam_h": 640,
+  "gzoom": 1.08,
+  "notes": "Kwoli (GTA VI category, 31 Dec). Seaplane flight over the islands, nose-dives into the sea, WASTED, laughs \"I was really close\". Clip has burned-in captions -> burn_captions false. No swears.",
+  "platforms": {
+    "instagram": true,
+    "tiktok": true,
+    "youtube": true
+  },
+  "cover_at": 8.0,
+  "captions": {
+    "instagram": "She was SO close to landing this seaplane in GTA 6 \ud83d\ude2d\u2708\ufe0f \"I was really really close\"\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Plane #GTA6Fails #GTA6Wasted #Kwoli",
+    "tiktok": "",
+    "youtube_title": "She Was SO Close to Landing the Seaplane in GTA 6 \ud83d\ude2d\u2708\ufe0f #Shorts",
+    "youtube_shorts": "She was SO close to landing this seaplane in GTA 6 \ud83d\ude2d\u2708\ufe0f \"I was really really close\"\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Plane #GTA6Fails #GTA6Wasted #Kwoli #Shorts"
+  }
+}

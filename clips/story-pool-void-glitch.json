@@ -1,0 +1,74 @@
+{
+ "id": "story-pool-void-glitch",
+ "pillar": "narrated story",
+ "kind": "reel",
+ "source": "twitch-clips/39295881__CoyNurturingOpossumPRChase-Vb6GSxWwiQFMgwgI.mp4",
+ "source_url": null,
+ "source_range": null,
+ "creator": null,
+ "hook": "HE FELL THROUGH THE *MAP* IN GTA 6",
+ "layout": "full",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 4.5,
+   "end": 9.7,
+   "x": 0.5
+  },
+  {
+   "start": 10.0,
+   "end": 14.0,
+   "x": 0.5
+  },
+  {
+   "start": 39.0,
+   "end": 42.5,
+   "x": 0.5
+  },
+  {
+   "start": 47.0,
+   "end": 51.0,
+   "x": 0.5
+  },
+  {
+   "start": 56.0,
+   "end": 57.5,
+   "x": 0.5
+  }
+ ],
+ "words": [],
+ "burn_captions": false,
+ "caption_y": 1640,
+ "voiceover": {
+  "audio": "https://assets.vidiq.com/voiceovers/ca76f78c-d497-41e8-890c-459d833fda35/08b0495f-5799-4498-b586-b6589142e358.mp3",
+  "voice": "Liam (vidIQ)",
+  "game_volume": 0
+ },
+ "script": [
+  "He tried to climb out of this pool in GTA 6, and the game just let go.",
+  "Straight through the floor, falling into the void under the map.",
+  "Then he's looking up at the whole world from underneath.",
+  "Back on the road like nothing happened. Then, wasted. Would you have escaped?"
+ ],
+ "facts": [
+  "Character on flamingo float climbs pool edge (4-9 s)",
+  "Clips through the pool floor and falls in a black void (10-15 s)",
+  "Silhouette view looking up at the ground from underneath (39-44 s)",
+  "Running on the road again (47-53 s)",
+  "Wasted screen (56-59 s)"
+ ],
+ "notes": "Narrated glitch Short. Source Vargskelethor Twitch clip CoyNurturingOpossumPRChase (GTA VI, 631 views), no facecam on stream; game audio 0 (stream audio had swears); 20 s pitch-black void stretch cut. Voice only, no streamer name, no credit line. Voiceover 28 credits.",
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "captions": {
+  "instagram": "He tried to climb out of a pool in GTA 6... and fell straight through the map 😳🕳️ Would you have escaped? 👇\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Glitch #GTA6Physics #UnderTheMap",
+  "tiktok": "Fell through the map in GTA 6 😳🕳️ Would you have escaped? #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Glitch #GTA6Physics #UnderTheMap",
+  "youtube_title": "He Fell Through the Map in GTA 6 😳 #Shorts",
+  "youtube_shorts": "Climbing out of a pool sent him through the floor and into the void under the map 😳 Would you have escaped?\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Glitch #GTA6Physics #UnderTheMap #Shorts"
+ }
+}

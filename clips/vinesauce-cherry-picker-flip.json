@@ -1,0 +1,202 @@
+{
+  "id": "vinesauce-cherry-picker-flip",
+  "pillar": "reaction",
+  "kind": "reel",
+  "source": "twitch-clips/742060414__DreamyEnthusiasticPepperoniTBTacoRight-1A2omhJLw1_mT4II.mp4",
+  "source_url": "https://www.twitch.tv/vinesauce/clip/DreamyEnthusiasticPepperoniTBTacoRight-1A2omhJLw1_mT4II",
+  "source_range": null,
+  "creator": "Vinesauce",
+  "hook": "THE CHERRY PICKER TRUCK WOULD NOT STAY UP IN GTA 6...",
+  "layout": "stack",
+  "fps": 60,
+  "no_letterbox": true,
+  "preset": "medium",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 33.0,
+      "x": 0.55,
+      "zoom": 1.12,
+      "y": 0
+    }
+  ],
+  "words": [
+    [
+      " This",
+      6.45,
+      6.93
+    ],
+    [
+      " is",
+      6.93,
+      7.01
+    ],
+    [
+      " bullshit.",
+      7.01,
+      7.57
+    ],
+    [
+      " This",
+      8.59,
+      9.19
+    ],
+    [
+      " is",
+      9.19,
+      9.37
+    ],
+    [
+      " bullshit.",
+      9.37,
+      9.83
+    ],
+    [
+      " And",
+      10.37,
+      10.59
+    ],
+    [
+      " now",
+      10.59,
+      11.63
+    ],
+    [
+      " we're",
+      11.63,
+      11.85
+    ],
+    [
+      " stuck.",
+      11.85,
+      12.11
+    ],
+    [
+      " We're",
+      13.03,
+      13.45
+    ],
+    [
+      " not",
+      13.45,
+      13.61
+    ],
+    [
+      " though.",
+      13.61,
+      13.95
+    ],
+    [
+      " Get",
+      19.46,
+      19.66
+    ],
+    [
+      " the",
+      19.66,
+      19.86
+    ],
+    [
+      " fuck",
+      19.86,
+      20.0
+    ],
+    [
+      " away!",
+      20.0,
+      20.34
+    ],
+    [
+      " Did",
+      20.76,
+      20.92
+    ],
+    [
+      " someone",
+      20.92,
+      21.1
+    ],
+    [
+      " just",
+      21.1,
+      21.28
+    ],
+    [
+      " go",
+      21.28,
+      21.4
+    ],
+    [
+      " flying?",
+      21.4,
+      21.88
+    ],
+    [
+      " Let's",
+      23.44,
+      24.04
+    ],
+    [
+      " see",
+      24.04,
+      24.12
+    ],
+    [
+      " how",
+      24.12,
+      24.22
+    ],
+    [
+      " this",
+      24.22,
+      24.4
+    ],
+    [
+      " goes.",
+      24.4,
+      24.7
+    ],
+    [
+      " Get",
+      25.1,
+      25.42
+    ],
+    [
+      " another",
+      25.42,
+      25.6
+    ],
+    [
+      " cop",
+      25.6,
+      25.9
+    ],
+    [
+      " here!",
+      25.9,
+      26.18
+    ]
+  ],
+  "burn_captions": true,
+  "facecam": [
+    0.017,
+    0.556,
+    0.157,
+    0.2
+  ],
+  "facecam_h": 640,
+  "gzoom": 1.08,
+  "notes": "Vinesauce (GTA VI category, 31 Dec, \"Return of the Cherry Picker\"). A cherry-picker bucket truck keeps flipping on a bridge: rolls on its side, stands upright on its boom, flips over cars; \"Did someone just go flying?\" Swears at 6.5/8.6/19.5 s muted via words. Cut before the normal driving (34 s+).",
+  "platforms": {
+    "instagram": true,
+    "tiktok": true,
+    "youtube": true
+  },
+  "cover_at": 21.0,
+  "captions": {
+    "instagram": "GTA 6 physics said NO to this cherry picker \ud83d\udc80 Who else would've rolled it too?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Funny #GTA6Fails #Vinesauce",
+    "tiktok": "",
+    "youtube_title": "This Cherry Picker Truck Would NOT Stay Up in GTA 6 \ud83d\udc80 #Shorts",
+    "youtube_shorts": "GTA 6 physics said NO to this cherry picker \ud83d\udc80 Who else would've rolled it too?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Physics #GTA6Funny #GTA6Fails #Vinesauce #Shorts"
+  }
+}

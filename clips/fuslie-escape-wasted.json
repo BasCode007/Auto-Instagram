@@ -1,0 +1,473 @@
+{
+ "id": "fuslie-escape-wasted",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/59763387__ExquisiteHardPepperPartyTime-Sz1ENIHGYz3Md-XE.mp4",
+ "source_url": "https://www.twitch.tv/fuslie/clip/ExquisiteHardPepperPartyTime-Sz1ENIHGYz3Md-XE",
+ "creator": "fuslie",
+ "hook": "SO CLOSE TO ESCAPING...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 24.4,
+   "end": 40.6,
+   "x": 0.5
+  }
+ ],
+ "facecam": [
+  0.0,
+  0.04,
+  0.135,
+  0.345
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": false,
+ "words": [
+  [
+   " I'm",
+   4.26,
+   4.66
+  ],
+  [
+   " genuinely",
+   4.66,
+   4.9
+  ],
+  [
+   " hitting",
+   4.9,
+   5.24
+  ],
+  [
+   " the",
+   5.24,
+   5.42
+  ],
+  [
+   " trucks.",
+   5.42,
+   5.64
+  ],
+  [
+   " Okay,",
+   6.9,
+   7.3
+  ],
+  [
+   " I'm",
+   7.3,
+   7.7
+  ],
+  [
+   " out",
+   7.7,
+   7.84
+  ],
+  [
+   " of",
+   7.84,
+   7.9
+  ],
+  [
+   " here.",
+   7.9,
+   8.08
+  ],
+  [
+   " Okay,",
+   11.42,
+   11.82
+  ],
+  [
+   " okay,",
+   12.12,
+   12.32
+  ],
+  [
+   " just",
+   12.64,
+   12.76
+  ],
+  [
+   " shoot",
+   12.76,
+   12.96
+  ],
+  [
+   " that",
+   12.96,
+   13.12
+  ],
+  [
+   " gun.",
+   13.12,
+   13.24
+  ],
+  [
+   " Just",
+   13.48,
+   13.56
+  ],
+  [
+   " shoot",
+   13.56,
+   13.74
+  ],
+  [
+   " that",
+   13.74,
+   13.9
+  ],
+  [
+   " gun.",
+   13.9,
+   14.04
+  ],
+  [
+   " I'm",
+   16.86,
+   17.26
+  ],
+  [
+   " so",
+   17.26,
+   17.46
+  ],
+  [
+   " dead.",
+   17.46,
+   17.68
+  ],
+  [
+   " I'm",
+   18.0,
+   18.2
+  ],
+  [
+   " actually",
+   18.2,
+   18.52
+  ],
+  [
+   " so",
+   18.52,
+   18.9
+  ],
+  [
+   " dead.",
+   18.9,
+   19.12
+  ],
+  [
+   " Go,",
+   19.88,
+   20.28
+  ],
+  [
+   " go,",
+   20.48,
+   20.82
+  ],
+  [
+   " go.",
+   21.02,
+   21.18
+  ],
+  [
+   " Run,",
+   21.38,
+   21.5
+  ],
+  [
+   " run,",
+   21.72,
+   21.72
+  ],
+  [
+   " run,",
+   21.96,
+   22.04
+  ],
+  [
+   " run,",
+   22.04,
+   22.38
+  ],
+  [
+   " run,",
+   22.4,
+   22.8
+  ],
+  [
+   " run,",
+   22.8,
+   23.12
+  ],
+  [
+   " run,",
+   23.12,
+   23.36
+  ],
+  [
+   " run,",
+   23.36,
+   23.54
+  ],
+  [
+   " run,",
+   23.62,
+   23.72
+  ],
+  [
+   " run,",
+   23.74,
+   23.74
+  ],
+  [
+   " run.",
+   23.9,
+   23.9
+  ],
+  [
+   " I'm",
+   24.42,
+   24.74
+  ],
+  [
+   " so",
+   24.74,
+   24.82
+  ],
+  [
+   " dead.",
+   24.82,
+   25.06
+  ],
+  [
+   " I'm",
+   25.22,
+   25.22
+  ],
+  [
+   " so",
+   25.22,
+   25.34
+  ],
+  [
+   " dead.",
+   25.34,
+   25.5
+  ],
+  [
+   " I'm",
+   25.64,
+   25.74
+  ],
+  [
+   " burning",
+   25.74,
+   25.9
+  ],
+  [
+   " away",
+   25.9,
+   26.2
+  ],
+  [
+   " from",
+   26.2,
+   26.2
+  ],
+  [
+   " you.",
+   26.2,
+   26.54
+  ],
+  [
+   " Okay,",
+   30.02,
+   30.5
+  ],
+  [
+   " what's",
+   30.5,
+   30.98
+  ],
+  [
+   " the",
+   30.98,
+   31.14
+  ],
+  [
+   " heal",
+   31.14,
+   31.32
+  ],
+  [
+   " button?",
+   31.32,
+   31.44
+  ],
+  [
+   " See",
+   31.44,
+   31.6
+  ],
+  [
+   " ya.",
+   31.6,
+   31.84
+  ],
+  [
+   " Ha",
+   32.44,
+   32.56
+  ],
+  [
+   " ha",
+   32.56,
+   33.44
+  ],
+  [
+   " ha",
+   33.44,
+   34.12
+  ],
+  [
+   " ha",
+   34.12,
+   34.22
+  ],
+  [
+   " ha.",
+   34.22,
+   34.64
+  ],
+  [
+   " Holy",
+   35.02,
+   35.28
+  ],
+  [
+   " fuck.",
+   35.28,
+   35.72
+  ],
+  [
+   " Okay,",
+   36.28,
+   36.72
+  ],
+  [
+   " shit.",
+   36.8,
+   37.02
+  ],
+  [
+   " Okay,",
+   38.5,
+   38.96
+  ],
+  [
+   " what's",
+   39.04,
+   39.36
+  ],
+  [
+   " the",
+   39.36,
+   39.48
+  ],
+  [
+   " heal",
+   39.48,
+   39.7
+  ],
+  [
+   " button?",
+   39.7,
+   39.98
+  ],
+  [
+   " What",
+   40.22,
+   40.36
+  ],
+  [
+   " is",
+   40.36,
+   40.54
+  ],
+  [
+   " the",
+   40.54,
+   40.64
+  ],
+  [
+   " heal",
+   40.64,
+   40.8
+  ],
+  [
+   " button?",
+   40.8,
+   41.04
+  ],
+  [
+   " I",
+   41.2,
+   41.3
+  ],
+  [
+   " think",
+   41.3,
+   41.5
+  ],
+  [
+   " I",
+   41.5,
+   41.74
+  ],
+  [
+   " need",
+   41.74,
+   41.88
+  ],
+  [
+   " to...",
+   41.88,
+   42.54
+  ],
+  [
+   " Take",
+   43.18,
+   43.66
+  ],
+  [
+   " him",
+   43.66,
+   43.88
+  ],
+  [
+   " out!",
+   43.88,
+   44.16
+  ]
+ ],
+ "cover_at": 26.0,
+ "captions": {
+  "instagram": "So close to escaping in GTA 6... then WASTED 😭💀 \"What's the heal button?!\" Would you have made it? 👇\n🎥 @fuslie on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Wasted #GTA6Funny #Fuslie",
+  "tiktok": "So close to escaping... then WASTED 😭💀 #GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Wasted #GTA6Funny",
+  "youtube_title": "So Close to Escaping in GTA 6... 😭💀 #Shorts",
+  "youtube_shorts": "Almost made it out... then WASTED 😭 \"What's the heal button?\" Would you have made it? Clip: Fuslie on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Wasted #GTA6Funny #Shorts"
+ },
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube"
+ ]
+}

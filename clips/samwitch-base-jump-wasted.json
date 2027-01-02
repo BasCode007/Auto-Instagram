@@ -1,0 +1,89 @@
+{
+ "id": "samwitch-base-jump-wasted",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/1040873244__NimbleAgileRingSuperVinlin-W_mItDSiHAN8dAid.mp4",
+ "source_url": "https://www.twitch.tv/samwitch/clip/NimbleAgileRingSuperVinlin-W_mItDSiHAN8dAid",
+ "creator": "Samwitch",
+ "hook": "GTA 6 BASE JUMP GONE WRONG...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 17.0,
+   "x": 0.45
+  }
+ ],
+ "facecam": [
+  0.807,
+  0.209,
+  0.193,
+  0.339
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "burn_captions": true,
+ "words": [
+  [
+   " It",
+   11.460000000000004,
+   12.220000000000002
+  ],
+  [
+   " was",
+   12.220000000000002,
+   12.98
+  ],
+  [
+   " like",
+   12.98,
+   13.36
+  ],
+  [
+   " the",
+   13.36,
+   13.66
+  ],
+  [
+   " corner,",
+   13.66,
+   14.4
+  ],
+  [
+   " the",
+   14.76,
+   15.54
+  ],
+  [
+   " corner",
+   15.54,
+   16.34
+  ],
+  [
+   " of",
+   16.34,
+   16.72
+  ],
+  [
+   " it.",
+   16.72,
+   16.92
+  ]
+ ],
+ "cover_at": 8.0,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube"
+ ],
+ "notes": "Samwitch (Twitch, GTA VI category, 15 Dec). Base jump off a Vice City tower, parachute clips the building edge, Wasted. Facecam measured at 14 s.",
+ "captions": {
+  "instagram": "Base jumping off a Vice City skyscraper in GTA 6... the parachute had other plans \ud83d\udc80 Would you have pulled it sooner? \ud83d\udc47\n\ud83c\udfa5 @samwitch on Twitch\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Wasted #BaseJump #Samwitch",
+  "tiktok": "",
+  "youtube_title": "GTA 6 Base Jump Gone Wrong \ud83d\udc80 #Shorts",
+  "youtube_shorts": "Base jumping off a Vice City skyscraper in GTA 6... the parachute had other plans \ud83d\udc80 Would you have pulled it sooner? Clip: Samwitch on Twitch.\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Fails #GTA6Wasted #BaseJump #Shorts"
+ }
+}
