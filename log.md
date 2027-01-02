@@ -4466,3 +4466,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - NolzWanted "lol l" held (creator already has 8 previews waiting).
 - JasonTheWeen (3), Ludwig, Stable Ronaldo (2) = Just Chatting; TheBurntPeanut = Tarkov; Jynxzi, Kai, Lacy, xQc and the rest off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 2 Jan: 5.
+
+## 2 Jan 03:50 (wa6)
+- 30 new clips listed. GTA VI category checked:
+  - Zyro "love swinging it about" (55 s): towing a buggy on a trailer for a delivery, runs a red light, swings the trailer across lanes, it breaks loose and flips in traffic; gets out to look at it. Built **PREVIEW 80: clips/zyro-tow-trailer-pileup.json** (2.6-30.0 s = 27.4 s; 'piss' at 1.4 s cut by the start point, swears at 44 s+ outside the cut; streamer's burned captions kept, burn_captions false; facecam [0.790,0.126,0.208,0.278] measured at 20 s; cover at 20 s = flipped buggy). Render checked on a frame strip. Sent.
+  - EpicVoyages (30 s): static shot of Jason and Lucia on a parked motorbike, no action - skipped.
+  - TvgNobrega (Portuguese), KarelessKitty "Dream Man" (romance by title) skipped.
+- CaseOh "IT STUCK" = Games + Demos. JasonTheWeen, Jynxzi, Kai, Lacy, Ludwig, Stable Ronaldo (white-room IRL), TheBurntPeanut off-GTA by title.
+- Counts: narrated 1, reactions 15 posted + 80 awaiting approval, fact 0. Credits used on 2 Jan: 5.

@@ -1,0 +1,157 @@
+{
+ "id": "zyro-tow-trailer-pileup",
+ "pillar": "reaction",
+ "kind": "reel",
+ "source": "twitch-clips/226529006__OptimisticCleverBaguetteAliens-QOYm5uvJoJftz1Zw.mp4",
+ "source_url": "https://www.twitch.tv/zyro/clip/OptimisticCleverBaguetteAliens-QOYm5uvJoJftz1Zw",
+ "source_range": null,
+ "creator": "zyro",
+ "hook": "HE SWUNG THE TRAILER ON THE HIGHWAY IN GTA 6...",
+ "layout": "stack",
+ "fps": 60,
+ "no_letterbox": true,
+ "preset": "medium",
+ "segments": [
+  {
+   "start": 2.6,
+   "end": 30.0,
+   "x": 0.5,
+   "zoom": 1.12,
+   "y": 0
+  }
+ ],
+ "words": [
+  [
+   " Go,",
+   2.76,
+   3.14
+  ],
+  [
+   " go,",
+   3.26,
+   3.4
+  ],
+  [
+   " go,",
+   3.5,
+   3.72
+  ],
+  [
+   " go,",
+   3.72,
+   3.9
+  ],
+  [
+   " go",
+   3.9,
+   4.34
+  ],
+  [
+   " Run",
+   4.34,
+   4.34
+  ],
+  [
+   " the",
+   4.34,
+   4.62
+  ],
+  [
+   " red",
+   4.62,
+   4.72
+  ],
+  [
+   " light,",
+   4.72,
+   4.9
+  ],
+  [
+   " run",
+   4.94,
+   5.06
+  ],
+  [
+   " the",
+   5.06,
+   5.3
+  ],
+  [
+   " red",
+   5.3,
+   5.42
+  ],
+  [
+   " light,",
+   5.42,
+   5.6
+  ],
+  [
+   " go",
+   5.64,
+   5.8
+  ],
+  [
+   " I",
+   5.8,
+   6.02
+  ],
+  [
+   " love",
+   8.68,
+   9.46
+  ],
+  [
+   " swinging",
+   9.46,
+   9.76
+  ],
+  [
+   " it",
+   9.76,
+   9.92
+  ],
+  [
+   " about",
+   9.92,
+   10.12
+  ],
+  [
+   " though",
+   10.12,
+   10.44
+  ],
+  [
+   " Oh",
+   16.28,
+   16.66
+  ],
+  [
+   " no",
+   16.66,
+   16.92
+  ]
+ ],
+ "burn_captions": false,
+ "facecam": [
+  0.79,
+  0.126,
+  0.208,
+  0.278
+ ],
+ "facecam_h": 640,
+ "gzoom": 1.08,
+ "notes": "Zyro (Twitch uploader 226529006), GTA VI category clip \"love swinging it about\". Towing a buggy on a trailer for a delivery, runs a red light, swings the trailer across lanes at 13-14 s, it breaks loose and flips in traffic; gets out to look at the upside-down buggy. 'piss' at 1.4-1.8 s cut by starting at 2.6 s; swears at 44 s+ are outside the segment. Streamer's own captions are burned in (burn_captions false). Facecam measured at 20 s (top right).",
+ "platforms": {
+  "instagram": true,
+  "tiktok": true,
+  "youtube": true
+ },
+ "cover_at": 20.0,
+ "captions": {
+  "instagram": "\"I love swinging it about though\" \ud83d\ude2d\ud83d\ude9a One red light later the delivery was upside down in GTA 6. Would you still get paid?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Crash #GTA6Physics #GTA6Funny #Zyro",
+  "tiktok": "",
+  "youtube_title": "He Swung the Trailer on the Highway in GTA 6 \ud83d\ude2d\ud83d\ude9a #Shorts",
+  "youtube_shorts": "\"I love swinging it about though\" \ud83d\ude2d\ud83d\ude9a One red light later the delivery was upside down in GTA 6. Would you still get paid?\n\n#GTA6 #GTAVI #GTA6Clips #ViceCity #GrandTheftAuto #GTA6Gameplay #Gaming #GamingClips #RockstarGames #Leonida #GTA6Crash #GTA6Physics #GTA6Funny #Zyro #Shorts"
+ }
+}
