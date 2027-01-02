@@ -4450,3 +4450,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - Daily engagement check (vidiq_user_videos, public, 5 credits): newest public Shorts are still the 6-8 Dec batch, 0-7 views each (unchanged since 1 Jan). Nothing newer is public.
 - vidiq_balance (free): 1,985 credits (1,855 renewable + 130 add-on), renews 18 Jan 2027.
 - Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 2 Jan: 5.
+
+## 2 Jan 01:50 (wa4)
+- 30 new clips listed. GTA VI category checked (NolzWanted, 2):
+  - "W Spawn point": cheat-spawned Sea Sparrow helicopter in a tunnel, 8 s of pause menu in the middle, crashes - same vehicle/idea as preview 70 - skipped.
+  - "360 part 2": BMX on a sky-high ramp, bails, falls, WASTED - same sky-ramp/fall format as previews 69 and 79 - skipped.
+  - NolzWanted already has 8 previews awaiting approval; holding further NolzWanted clips unless clearly new.
+- Meicha (New Year), erobb221 (17 s) skipped by title. JasonTheWeen (4) = Just Chatting, Kai (2) = Movie Night; rest of Jynxzi, Kai, Ludwig, Stable Ronaldo, TheBurntPeanut, xQc off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 2 Jan: 5.
