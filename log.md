@@ -4500,3 +4500,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 12 new clips listed. GTA VI category: SimoneSantoroLive "scoreggina" (Italian, 14 s) skipped by title.
 - JasonTheWeen, Kai, TheBurntPeanut (Tarkov), xQc, Jynxzi, Ludwig, Stable Ronaldo off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 81 awaiting approval, fact 0. Credits used on 2 Jan: 5.
+
+## 2 Jan 08:50 (wb2)
+- 11 new clips listed. GTA VI category checked:
+  - DarkViperAU "game breaking bug" (30 s): walk through a penthouse, then NPCs grappling on a gym mat ("Finish him") - the bug isn't readable on screen, no payoff - skipped.
+  - TeaWithMandy "Jason: On my way" (30 s): Lucia waits while AI Jason slowly drives up and parks; streamer laughing, but no visual payoff - skipped.
+  - Sackzi (French), LoochyTV (shooting "vatos" by title - ethnic-term/violence) skipped.
+- JasonTheWeen, Lacy, ohnePixel (CS), xQc, Jynxzi, Ludwig, Stable Ronaldo off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 81 awaiting approval, fact 0. Credits used on 2 Jan: 5.
