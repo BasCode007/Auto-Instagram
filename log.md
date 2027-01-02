@@ -4479,3 +4479,12 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - 30 new clips listed, none from the GTA VI category (no new category clips past the skip list this hour).
 - Checked: Lacy "a" (997 views) and "GEEG" = Just Chatting, "idk"/"fat guy" = Fortnite; TheBurntPeanut = Tarkov. JasonTheWeen (NYC IRL), Jynxzi, Kai, Ludwig, Stable Ronaldo, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 80 awaiting approval, fact 0. Credits used on 2 Jan: 5.
+
+## 2 Jan 05:50 (wa8)
+- ~50 new clips listed (Lacy, Stable Ronaldo, CaseOh, JasonTheWeen batches). GTA VI checked:
+  - Speed "speed" (1:00, GTA VI): dark night police shootout with drones, no reaction audio, blood on a car - skipped.
+  - catsen "Casual Yeet" (32 s): dark rooftop, 17 s of pause menu, throws a body off the building - skipped.
+  - catsen "blah", sashagrey (adult channel) skipped.
+- CaseOh = Trees Hate You / Games + Demos (one labelled Sexual Themes). Lacy, Stable Ronaldo (white-room IRL), JasonTheWeen (NYC IRL), TheBurntPeanut, Jynxzi, Ludwig, xQc off-GTA by title. No new previews.
+- Note: the round output's tail -30 hid the category lines when many channel clips were listed; re-listed all files this round. Use a larger tail from now on.
+- Counts: narrated 1, reactions 15 posted + 80 awaiting approval, fact 0. Credits used on 2 Jan: 5.
