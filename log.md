@@ -4488,3 +4488,10 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
 - CaseOh = Trees Hate You / Games + Demos (one labelled Sexual Themes). Lacy, Stable Ronaldo (white-room IRL), JasonTheWeen (NYC IRL), TheBurntPeanut, Jynxzi, Ludwig, xQc off-GTA by title. No new previews.
 - Note: the round output's tail -30 hid the category lines when many channel clips were listed; re-listed all files this round. Use a larger tail from now on.
 - Counts: narrated 1, reactions 15 posted + 80 awaiting approval, fact 0. Credits used on 2 Jan: 5.
+
+## 2 Jan 06:50 (wa9)
+- 28 new clips listed. GTA VI category checked:
+  - LuxieGames "threading the needle" (30 s): scooter wheelie through an intersection, clips an SUV and faceplants, gets back on and squeezes past a semi truck. Built **PREVIEW 81: clips/luxie-scooter-wheelie-truck.json** (1.5-22.0 s = 20.5 s; no swears; burned captions kept, burn_captions false; facecam [0.0,0.296,0.2,0.26] measured at 12 s; cover at 12 s = faceplant). Render checked on a frame strip. Sent with a note that it overlaps the scooter/wheelie-crash format of earlier previews.
+  - catsen "LMAO" (29 s): dark office hostage standoff with a gun, WASTED - skipped.
+- CaseOh (other games), Speed (Bahamas IRL), JasonTheWeen, Lacy, TheBurntPeanut (Tarkov), xQc off-GTA by title.
+- Counts: narrated 1, reactions 15 posted + 81 awaiting approval, fact 0. Credits used on 2 Jan: 5.
