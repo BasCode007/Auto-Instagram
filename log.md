@@ -4495,3 +4495,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - catsen "LMAO" (29 s): dark office hostage standoff with a gun, WASTED - skipped.
 - CaseOh (other games), Speed (Bahamas IRL), JasonTheWeen, Lacy, TheBurntPeanut (Tarkov), xQc off-GTA by title.
 - Counts: narrated 1, reactions 15 posted + 81 awaiting approval, fact 0. Credits used on 2 Jan: 5.
+
+## 2 Jan 07:50 (wb1)
+- 12 new clips listed. GTA VI category: SimoneSantoroLive "scoreggina" (Italian, 14 s) skipped by title.
+- JasonTheWeen, Kai, TheBurntPeanut (Tarkov), xQc, Jynxzi, Ludwig, Stable Ronaldo off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 81 awaiting approval, fact 0. Credits used on 2 Jan: 5.
