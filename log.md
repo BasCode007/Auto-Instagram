@@ -4508,3 +4508,8 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - Sackzi (French), LoochyTV (shooting "vatos" by title - ethnic-term/violence) skipped.
 - JasonTheWeen, Lacy, ohnePixel (CS), xQc, Jynxzi, Ludwig, Stable Ronaldo off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 81 awaiting approval, fact 0. Credits used on 2 Jan: 5.
+
+## 2 Jan 09:50 (wb3)
+- 18 new clips listed. GTA VI category: Kalei "haha" (32 s): dark gym, character in a thong bikini shown from behind throughout, explicit sexual dialogue - banned content, skipped.
+- xQc "driving on stream 2" = Just Chatting. JasonTheWeen, Lacy, ohnePixel (CS), Jynxzi, Ludwig, Stable Ronaldo off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 81 awaiting approval, fact 0. Credits used on 2 Jan: 5.
