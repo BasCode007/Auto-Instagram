@@ -4458,3 +4458,11 @@ approved 4 at 12:47Z: speed-ufo-alien moist-scooter-crash moist-npc-chase moist-
   - NolzWanted already has 8 previews awaiting approval; holding further NolzWanted clips unless clearly new.
 - Meicha (New Year), erobb221 (17 s) skipped by title. JasonTheWeen (4) = Just Chatting, Kai (2) = Movie Night; rest of Jynxzi, Kai, Ludwig, Stable Ronaldo, TheBurntPeanut, xQc off-GTA by title. No new previews.
 - Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 2 Jan: 5.
+
+## 2 Jan 02:50 (wa5)
+- 30 new clips listed. GTA VI category checked:
+  - dorozea "Doro plane driving" (33 s): "The Last Mile" delivery mission, plane clips a building, FAILED. Only one line from the streamer and the facecam is dark/small - no usable reaction, skipped.
+  - Lexy "Shenanigans the whole bit" (40 s): 30 s of a held selfie pose in a garage with police-scanner lines, no payoff - skipped.
+  - NolzWanted "lol l" held (creator already has 8 previews waiting).
+- JasonTheWeen (3), Ludwig, Stable Ronaldo (2) = Just Chatting; TheBurntPeanut = Tarkov; Jynxzi, Kai, Lacy, xQc and the rest off-GTA by title. No new previews.
+- Counts: narrated 1, reactions 15 posted + 79 awaiting approval, fact 0. Credits used on 2 Jan: 5.
