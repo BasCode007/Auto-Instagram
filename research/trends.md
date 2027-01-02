@@ -387,3 +387,11 @@ Takeaways for us:
 - "GTA 6 secret ending!!" 560k at 3.0% engagement (340k); "Focus Mode Explained" 547k (379k); "GTA 6 Physics" (RPM Gaming) 546k (450k).
 - NEW: "GTA 6 Characters Singing: Demons" (GTA Tunes, 56 s) 63k in ~18 h; "GTA 4 + GTA 5 + Red Dead 2 = GTA 6?" (Mappedia, 30 s map comparison) 21k in ~14 h.
 - Takeaway: (1) a "Ranking the best GTA 6 moments" compilation from approved reactions is the strongest proven format this week; (2) endings/secret-ending and mechanic explainers (focus mode) keep climbing - fits the narrated batch; (3) physics Shorts steady. Every claim must be shown in real GTA 6 footage.
+
+## 2 Jan 12:50 UTC (vidiq_trending_videos, Shorts, "GTA 6", English, recentVph, since 26 Dec, 5 credits)
+- "GTA 6 Aura" (Gyro Edits) 5.72M (5.09M yesterday), 30k comments - other page's edit, not ours.
+- "IShowSpeed in GTA 6" (MrPossible, 81 s) crossed 1.05M (203k on 31 Dec), 18k vph - streamer-in-GTA-6 reactions are the biggest gameplay-based format right now; we have Speed reaction previews waiting for approval.
+- NEW: "The real GTA 6 ending" (214-sub channel, 67 s) 150k at 4.4% engagement; "GTA 6 Ending Moment" edit 21k; "Saddest Moment in GTA 6" (13 s) 61k - endings/emotional story moments keep pulling from tiny channels.
+- NEW: "Best GTA 6 Gun Builds (part 2)" (26 s) 57k in ~13 h; "Where Is Every GTA Hero In GTA 6?" (74 s) 28k at 3.7% engagement; "Every GTA 6 Lookalike" 43k.
+- Money-glitch clickbait (63 s) 81k at 3.8% - unverified claims, not for us. "Kanjoos badx" gameplay (Hindi/English mix) 437k.
+- Takeaway: (1) post the Speed/Kai reactions while streamer-in-GTA-6 is at 1M+; (2) an endings/"saddest moment" narrated story Short fits the pending narrated batch; (3) a "where is every GTA hero" lore Short only if shown in real footage. Every claim must be shown in real GTA 6 footage.
